@@ -1,0 +1,529 @@
+Häufigkeit	Deutsch	Englisch	Markiert
+312	Aufgabe	task, exercise, question	0
+305	Deutsch	German / Germany (word family)	0
+235	Bund	federation (Bundestag, Bundesrat, federal …)	0
+110	Seite	page, side	0
+69	Welche	which	0
+61	Arbeit	work (employer, employee, unemployment …)	0
+57	Staat	state, nation	0
+56	Jahr	year	0
+51	Wahl	election, choice (voting right, elections …)	1
+37	Bürger	citizen (mayor, citizens' initiative …)	0
+37	Partei	(political) party	0
+32	Bild	picture, image	0
+28	Gesetz	law	0
+28	Recht	right, law	0
+27	Kind	child	0
+27	Regierung	government	0
+23	gehört	belongs (to)	0
+23	Grund	reason	0
+23	Land	country	0
+21	Mensch	human being, person	0
+20	bedeutet	means	0
+20	frei	free (freedom, voluntary …)	0
+20	Minister	minister (ministry …)	0
+19	Parlament	parliament	0
+18	Richter	judge	0
+17	Meinung	opinion	0
+17	wählen	to vote, to choose	0
+15	Abgeordnete	member of parliament, delegates	0
+15	gehe	(I) go	0
+15	Nation	nation (National Socialism …)	0
+14	Eltern	parents	0
+14	Religion	religion (freedom of religion …)	0
+14	Wann	when	0
+13	Einwohner	resident	0
+13	Gericht	court	0
+13	gibt	gives	0
+12	Demokratische	democratic	0
+12	meisten	most	0
+12	Person	person	0
+12	Schule	school	0
+12	soziale	social	0
+12	Weltkrieg	world war	0
+11	gewählt	elected, chosen	0
+11	heißt	is called	0
+11	leben	to live; life	0
+11	tun	to do	0
+11	Zeit	time	0
+10	Politik	politics (politician, political …)	0
+10	Reich	empire, realm	0
+10	Sowjetunion	Soviet Union	0
+10	USA	USA	0
+10	Verein	club, association	0
+10	Wirtschaft	economy	0
+10	zusammen	together	0
+9	alt	old	0
+9	andere	other	0
+9	Christlich	Christian	0
+9	erste	first	0
+9	EU	EU (European Union)	0
+9	Gebiet	area, territory	0
+9	Israel	Israel	0
+9	jüdische	Jewish	0
+9	Länder	countries, federal states	0
+9	machen	to make, to do	0
+9	nennt	names, calls	0
+9	Stelle	position, place, office	0
+9	Teil	part	0
+9	Verfassung	constitution	0
+8	Behörde	public authority, agency	0
+8	bekommt	receives, gets	0
+8	Besatzungszone	occupation zone	0
+8	eigene	own	0
+8	Gemeinde	municipality, community	0
+8	gleich	equal, same (equality …)	0
+8	Großbritannien	Great Britain	0
+8	heutige	today's, current	0
+8	Mitglied	member	0
+8	Presse	press (freedom of the press …)	0
+8	Republik	republic	0
+8	Stimme	vote, voice	0
+8	Warschau	Warsaw (Warsaw Pact)	0
+7	Abkürzung	abbreviation	0
+7	Beruf	profession, occupation	0
+7	Chef	boss	0
+7	Demokratie	democracy	0
+7	früher	earlier, in the past	0
+7	Geld	money	0
+7	Hitler	Hitler	0
+7	Kanzler	chancellor	0
+7	kleine	small	0
+7	Mann	man	0
+7	Monarchie	monarchy	0
+7	Pakt	pact	0
+7	Polizei	police	0
+7	Sachsen	Saxony (Saxony-Anhalt …)	0
+7	Verträge	treaties, contracts	0
+7	Wähler	voter	0
+7	wählt	votes, elects	0
+7	öffentlich	public(ly)	0
+6	bezahlt	paid	0
+6	Brauch	custom, tradition	0
+6	dafür	for it, in favor	0
+6	dazu	to it, in addition	0
+6	Demonstration	demonstration, protest	0
+6	Diktatur	dictatorship	0
+6	Dritte	third (Third Reich …)	0
+6	Ehrenamt	volunteer work, honorary office	0
+6	Einheit	unity (German Unity Day …)	0
+6	Ende	end	0
+6	Familie	family	0
+6	Fraktion	parliamentary group	0
+6	Freund	friend	0
+6	gab	gave; there was	0
+6	Gewalt	violence; power (separation of powers)	0
+6	Helmut	Helmut (first name: Kohl, Schmidt)	0
+6	Hessen	Hesse (federal state)	0
+6	Kirche	church	0
+6	krank	ill, sick (health insurance …)	0
+6	Mauer	wall (Berlin Wall)	0
+6	mindestens	at least	0
+6	neue	new	0
+6	Polen	Poland	0
+6	sicher	safe, certain (insurance, security …)	0
+6	weiter	further	0
+5	aktive	active	0
+5	Auto	car	0
+5	Beginn	beginning	0
+5	bestimmt	determines; certain	0
+5	bestraft	punished	0
+5	Besuch	visit	0
+5	Brief	letter (secrecy of correspondence …)	0
+5	CDU	CDU (Christian Democratic Union)	0
+5	CSU	CSU (Christian Social Union)	0
+5	deshalb	therefore	0
+5	entscheiden	to decide	0
+5	entscheidet	decides	0
+5	Exekutive	executive (branch)	0
+5	falsch	wrong, false	0
+5	fest	fixed, firm; festival	0
+5	geben	to give	0
+5	Gehalt	salary	0
+5	geht	goes	0
+5	gilt	applies, is valid	0
+5	Haus	house	0
+5	Jugendliche	young people, adolescents	0
+5	Mehrheit	majority	0
+5	Nachbarland	neighboring country	0
+5	Nachfrage	demand; inquiry	0
+5	NATO	NATO	0
+5	nichts	nothing	0
+5	ob	whether	0
+5	Ordnungsamt	public order office	0
+5	schreibe	(I) write	0
+5	Sitz	seat	0
+5	Sozialversicherung	social insurance	0
+5	Spanien	Spain	0
+5	steht	stands; is written	0
+5	Warum	why	0
+5	wieder	again	0
+4	Adenauer	Adenauer (first Federal Chancellor)	0
+4	Adolf	Adolf (first name)	0
+4	allgemein	general	0
+4	Alliierte	Allies	0
+4	Angebot	offer, supply	0
+4	Bau	building, construction	0
+4	Bayern	Bavaria	0
+4	Begriff	term, concept	0
+4	Beispiel	example	0
+4	Beitritt	accession, joining	0
+4	bekommen	to receive, to get	0
+4	Brandenburg	Brandenburg (federal state)	0
+4	Brandt	Brandt (Willy Brandt, chancellor)	0
+4	Buslinie	bus line	0
+4	Bündnis	alliance (Alliance 90/The Greens)	0
+4	dadurch	thereby, as a result	0
+4	damit	so that; with it	0
+4	direkt	direct(ly)	0
+4	drei	three	0
+4	ehemalige	former	0
+4	erhalten	to receive; to preserve	0
+4	Erziehung	upbringing, education	0
+4	feiert	celebrates	0
+4	Fernseher	television set	0
+4	Finanzamt	tax office	0
+4	Firma	company, firm	0
+4	Flagge	flag	0
+4	Führerschein	driver's license	0
+4	Gastarbeiter	guest worker	0
+4	gegründet	founded	0
+4	glauben	to believe (faith …)	0
+4	Grünen	the Greens (party)	0
+4	Hürde	hurdle (5% threshold)	0
+4	Juden	Jews	0
+4	Judikative	judiciary (branch)	0
+4	Konrad	Konrad (first name: Adenauer)	0
+4	kontrolliert	controls, checks	0
+4	lebt	lives	0
+4	Legislative	legislature (branch)	0
+4	Lehrer	teacher	0
+4	leicht	easy, slight	0
+4	Macht	power	0
+4	Marktwirtschaft	market economy	0
+4	Millionen	millions	0
+4	Mutter	mother	0
+4	politisch	political	0
+4	Portugal	Portugal	0
+4	Präsident	president	0
+4	Rechnung	bill, invoice	0
+4	Regieren	governing	0
+4	Rentner	pensioner	0
+4	selbst	oneself; even	0
+4	SPD	SPD (Social Democratic Party)	0
+4	sprach	spoke	0
+4	spricht	speaks	0
+4	Stadt	city, town	0
+4	Stand	status; as of (date)	0
+4	Thüringen	Thuringia (federal state)	0
+4	Tochter	daughter	0
+4	Verbot	ban, prohibition	0
+4	verheiratet	married	0
+4	Verkehr	traffic, transport	0
+4	viel	much, a lot	0
+4	vier	four	0
+4	Willy	Willy (first name: Brandt)	0
+4	während	during, while	0
+4	ändert	changes	0
+3	Abitur	high school diploma (university entrance)	0
+3	abschaffen	to abolish	0
+3	amerikanische	American	0
+3	angeklagt	accused, charged	0
+3	Anzeige	(police) report; advertisement	0
+3	benachteiligt	disadvantaged, discriminated against	0
+3	besetzt	occupied	0
+3	bezahlen	to pay	0
+3	bezeichnet	designates, describes as	0
+3	Bulgarien	Bulgaria	0
+3	demonstrieren	to demonstrate, to protest	0
+3	Diskriminierung	discrimination	0
+3	dunkle	dark	0
+3	Erfahrung	experience	0
+3	erlaubt	allowed, permitted	0
+3	Erwachsene	adults	0
+3	führen	to lead	0
+3	fünf	five	0
+3	Garantie	guarantee, warranty	0
+3	gehören	to belong	0
+3	gemeint	meant	0
+3	genannt	named, called	0
+3	Gerhard	Gerhard (first name: Schröder)	0
+3	große	big, large	0
+3	größten	biggest, largest	0
+3	gründe	(I) found, establish	0
+3	gut	good	0
+3	halten	to hold; to keep	0
+3	Haut	skin (skin color)	0
+3	heiraten	to marry	0
+3	helfen	to help	0
+3	heute	today	0
+3	hohe	high	0
+3	Holocaust	Holocaust	0
+3	Italien	Italy	0
+3	jemand	someone	0
+3	Jugendamt	youth welfare office	0
+3	Juni	June	0
+3	kam	came	0
+3	Kohl	Kohl (Helmut Kohl, chancellor)	0
+3	König	king	0
+3	Kündigung	termination, dismissal, notice	0
+3	lasse	(I) let, have (something done)	0
+3	lernen	to learn	0
+3	Linke	The Left (party); left	0
+3	London	London	0
+3	Luft	air	0
+3	Mai	May	0
+3	Mecklenburg-Vorpommern	Mecklenburg-Western Pomerania	0
+3	meint	means, thinks	0
+3	Militär	military	0
+3	möglich	possible	0
+3	Niemand	nobody	0
+3	Nordrhein-Westfalen	North Rhine-Westphalia	0
+3	Norwegen	Norway	0
+3	offen	open(ly)	0
+3	Opposition	opposition	0
+3	Paris	Paris	0
+3	Partner	partner	0
+3	Programm	program	0
+3	regelmäßig	regular(ly)	0
+3	religiöse	religious	0
+3	Renten	pensions (pension insurance …)	0
+3	Saarland	Saarland (federal state)	0
+3	Scheidung	divorce	0
+3	Schloss	castle, palace	0
+3	schlägt	proposes; hits	0
+3	Schmidt	Schmidt (Helmut Schmidt, chancellor)	0
+3	Schröder	Schröder (Gerhard Schröder, chancellor)	0
+3	Schutz	protection	0
+3	Soldaten	soldiers	0
+3	Sozialistische	socialist	0
+3	Sportverein	sports club	0
+3	Steuererklärung	tax return	0
+3	Straße	street, road	0
+3	Synagoge	synagogue	0
+3	Tag	day	0
+3	Unternehmen	company, enterprise	0
+3	Vater	father	0
+3	verantwortlich	responsible	0
+3	verlieren	to lose	0
+3	vertritt	represents	0
+3	Verwaltung	administration	0
+3	Wappen	coat of arms	0
+3	Wechsel	change, switch	0
+3	zuständig	responsible, in charge	0
+3	Zwang	coercion, compulsion	0
+3	zwischen	between	0
+3	äußern	to express, to voice	0
+2	Abendgymnasium	evening high school	0
+2	abgeben	to hand in, to cast (a vote)	0
+2	Abstimmungen	votes, ballots	0
+2	allein	alone	0
+2	Amt	office, agency	0
+2	Amtsgericht	local/district court	0
+2	angestellt	employed	0
+2	Angst	fear	0
+2	anmelden	to register	0
+2	Anne	Anne (first name: Anne Frank)	0
+2	Ansprechpartner	contact person	0
+2	Anspruch	claim, entitlement	0
+2	Anwesenheitskontrolle	attendance check	0
+2	Armee	army	0
+2	Arzt	doctor, physician	0
+2	Ausland	foreign countries, abroad	0
+2	Ausländer	foreigner	0
+2	Außenminister	foreign minister	0
+2	Baden-Württemberg	Baden-Württemberg (federal state)	0
+2	befinden	to be located	0
+2	behandelt	treated	0
+2	beigetreten	joined, acceded	0
+2	Beiträge	contributions	0
+2	bekannt	known, famous	0
+2	Benachrichtigung	notification	0
+2	berühmte	famous	0
+2	Bescheid	official notice; Bescheid wissen = to know	0
+2	beschäftigt	employed; busy	0
+2	besondere	special	0
+2	Betriebsprüfer	company auditor	0
+2	Bevölkerung	population	0
+2	bewirbt	applies (for)	0
+2	Bewohner	resident, occupant	0
+2	Bonn	Bonn (former capital)	0
+2	Botschafter	ambassador	0
+2	bunte	colorful	0
+2	damalige	of that time, then-	0
+2	dauert	lasts, takes (time)	0
+2	Diskussion	discussion	0
+2	Ehegatten	spouses	0
+2	Ehepaar	married couple	0
+2	Ehepartner	spouse, marriage partner	0
+2	Eier	eggs	0
+2	einhalten	to observe, to comply with	0
+2	Einhaltung	compliance, observance	0
+2	einig	united; in agreement	0
+2	einmal	once	0
+2	Einwilligung	consent	0
+2	einzelne	individual, single	0
+2	empfangen	to receive	0
+2	Engelbert	Engelbert (first name)	0
+2	Englisch	English	0
+2	Erhard	Erhard (Ludwig Erhard, chancellor)	0
+2	erinnert	reminds; remembers	0
+2	Erlaubnis	permission, permit	0
+2	Erststimmen	first votes (in federal elections)	0
+2	FDP	FDP (Free Democratic Party)	0
+2	Flugzeug	airplane	0
+2	Fragen	questions	0
+2	friedlich	peaceful(ly)	0
+2	Funktion	function	0
+2	Fürstentum	principality	0
+2	gar	at all (gar nicht = not at all)	0
+2	gebaut	built	0
+2	Gebet	prayer	0
+2	Geburt	birth	0
+2	Gedenktag	remembrance day	0
+2	gemeinsam	together, jointly	0
+2	Genehmigung	approval, permit	0
+2	Geschäfte	shops; business dealings	0
+2	Gesundheitsamt	public health office	0
+2	geteilt	divided	0
+2	getrennt	separated	0
+2	Gewerkschaften	trade unions	0
+2	geöffnet	open(ed)	0
+2	Gott	God	0
+2	Griechenland	Greece	0
+2	Gründung	founding, establishment	0
+2	Haftpflicht	liability (insurance)	0
+2	Hamburg	Hamburg	0
+2	Hauptaufgabe	main task	0
+2	Hauptschule	secondary school (basic track)	0
+2	hieß	was called	0
+2	hilft	helps	0
+2	Hochschule	university, college	0
+2	häufigsten	most frequent	0
+2	immer	always	0
+2	Interessenverbände	interest groups, lobbies	0
+2	Islam	Islam	0
+2	Japan	Japan	0
+2	jetzige	current, present	0
+2	Juli	July	0
+2	junge	young	0
+2	Koalition	coalition	0
+2	kommen	to come	0
+2	kommt	comes	0
+2	kommunistische	communist	0
+2	Kostüme	costumes	0
+2	Krieg	war	0
+2	Kritik	criticism	0
+2	kritisieren	to criticize	0
+2	Kultur	culture	0
+2	Kürbisse	pumpkins	0
+2	lange	long (time)	0
+2	Leistung	performance; benefit, service	0
+2	Leiter	leader, head; ladder	0
+2	letzten	last	0
+2	Lohnsteuer	wage/income tax	0
+2	Ludwig	Ludwig (first name: Erhard)	0
+2	Luxemburg	Luxembourg	0
+2	Maik	Maik (first name)	0
+2	Masken	masks	0
+2	Mieter	tenant	0
+2	Migranten	migrants (m.)	0
+2	Migrantinnen	migrants (f.)	0
+2	Mindestanteil	minimum share/percentage	0
+2	Moschee	mosque	0
+2	Männer	men	0
+2	München	Munich	0
+2	Nachbarn	neighbors	0
+2	nachholen	to catch up on, to make up for	0
+2	Nazi	Nazi	0
+2	Niedersachsen	Lower Saxony (federal state)	0
+2	normalerweise	normally, usually	0
+2	November	November	0
+2	offiziell	official(ly)	0
+2	oft	often	0
+2	Oktober	October	0
+2	Opfer	victim(s), sacrifice	0
+2	Organ	organ, (state) body	0
+2	Passkontrolle	passport control	0
+2	Pfarramt	parish office	0
+2	Pfingsten	Pentecost, Whitsun	0
+2	Pflegeversicherung	long-term care insurance	0
+2	Planwirtschaft	planned economy	0
+2	Premierminister	prime minister	0
+2	Privatuniversität	private university	0
+2	Problemen	problems	0
+2	Prozess	trial; process	0
+2	Regeln	rules	0
+2	Reineke	Reineke (surname; Reineke Fuchs)	0
+2	reisen	to travel	0
+2	Restaurant	restaurant	0
+2	richtet	judges; directs	0
+2	richtig	correct, right	0
+2	Rollstuhl	wheelchair	0
+2	Rumänien	Romania	0
+2	rund	around, approximately; round	0
+2	Römischen	Roman (Treaties of Rome)	0
+2	sagen	to say	0
+2	Schichtarbeiter	shift worker	0
+2	Schleswig-Holstein	Schleswig-Holstein (federal state)	0
+2	schmücken	to decorate	0
+2	schnell	fast, quick(ly)	0
+2	Schulabschluss	school-leaving qualification	0
+2	Schulpolitik	education policy	0
+2	schwarz-rot-gold	black-red-gold (German flag)	0
+2	Schwarzarbeiter	illicit/undeclared worker	0
+2	Schweden	Sweden	0
+2	Schweigepflicht	duty of confidentiality	0
+2	schwieriger	more difficult	0
+2	Schöffe	lay judge (m.)	0
+2	Schöffin	lay judge (f.)	0
+2	Schüler	pupil, student	0
+2	Senator	senator	0
+2	Soldatinnen	(female) soldiers	0
+2	spenden	to donate	0
+2	spielen	to play	0
+2	Sportler	athlete	0
+2	Stasi	Stasi (GDR secret police)	0
+2	Stellvertreter	deputy, representative	0
+2	Steuern	taxes	0
+2	Steuerzahler	taxpayer	0
+2	Stimmabgabe	casting of votes	0
+2	Strafe	punishment, penalty	0
+2	Straftäter	offender, criminal	0
+2	Straßburg	Strasbourg	0
+2	Städte	cities	0
+2	Sybille	Sybille (first name)	0
+2	Tannenbaum	fir/Christmas tree	0
+2	Tod	death	0
+2	tragen	to carry; to wear	0
+2	Tschechien	Czech Republic	0
+2	tätig	active, working	0
+2	Tür	door	0
+2	Türkei	Turkey	0
+2	Uhr	clock; o'clock	0
+2	unantastbar	inviolable (human dignity)	0
+2	Ungarn	Hungary	0
+2	Universität	university	0
+2	Unternehmer	entrepreneur	0
+2	verbieten	to forbid, to ban	0
+2	Verbrechen	crime	0
+2	verhaftet	arrested	0
+2	Vernichtung	extermination, destruction	0
+2	Versammlungsfreiheit	freedom of assembly	0
+2	verschiedene	different, various	0
+2	Versicherung	insurance	0
+2	versorgt	provided for, cared for	0
+2	Versorgung	supply, provision, care	0
+2	vertreten	to represent	0
+2	verändert	changed	0
+2	Vietnam	Vietnam	0
+2	volljährig	of legal age (18+)	0
+2	Vorschlag	proposal, suggestion	0
+2	Weihnachten	Christmas	0
+2	wende	(I) turn (to); die Wende = the 1989 turnaround	0
+2	West-Berlin	West Berlin	0
+2	wichtig	important	0
+2	Wochen	weeks	0
+2	Wohnort	place of residence	0
+2	Wohnung	apartment, flat	0
+2	Womit	with what	0
