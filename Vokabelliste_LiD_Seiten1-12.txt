@@ -8,35 +8,35 @@ Häufigkeit	Deutsch	Englisch	Markiert
 57	Staat	state, nation	0
 56	Jahr	year	0
 51	Wahl	election, choice (voting right, elections …)	1
-37	Bürger	citizen (mayor, citizens' initiative …)	0
+37	Bürger	citizen (mayor, citizens' initiative …)	1
 37	Partei	(political) party	0
 32	Bild	picture, image	0
-28	Gesetz	law	0
-28	Recht	right, law	0
+28	Gesetz	law	1
+28	Recht	right, law	1
 27	Kind	child	0
-27	Regierung	government	0
-23	gehört	belongs (to)	0
-23	Grund	reason	0
+27	Regierung	government	1
+23	gehört	belongs (to)	1
+23	Grund	reason	1
 23	Land	country	0
 21	Mensch	human being, person	0
-20	bedeutet	means	0
+20	bedeutet	means	1
 20	frei	free (freedom, voluntary …)	0
-20	Minister	minister (ministry …)	0
-19	Parlament	parliament	0
-18	Richter	judge	0
-17	Meinung	opinion	0
-17	wählen	to vote, to choose	0
-15	Abgeordnete	member of parliament, delegates	0
+20	Minister	minister (ministry …)	1
+19	Parlament	parliament	1
+18	Richter	judge	1
+17	Meinung	opinion	1
+17	wählen	to vote, to choose	1
+15	Abgeordnete	member of parliament, delegates	1
 15	gehe	(I) go	0
 15	Nation	nation (National Socialism …)	0
 14	Eltern	parents	0
 14	Religion	religion (freedom of religion …)	0
 14	Wann	when	0
-13	Einwohner	resident	0
-13	Gericht	court	0
+13	Einwohner	resident	1
+13	Gericht	court	1
 13	gibt	gives	0
 12	Demokratische	democratic	0
-12	meisten	most	0
+12	meisten	most	1
 12	Person	person	0
 12	Schule	school	0
 12	soziale	social	0
