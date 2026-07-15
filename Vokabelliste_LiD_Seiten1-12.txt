@@ -7,107 +7,98 @@ Häufigkeit	Deutsch	Englisch	Markiert
 61	Arbeit	work (employer, employee, unemployment …)	0
 57	Staat	state, nation	0
 56	Jahr	year	0
-51	Wahl	election, choice (voting right, elections …)	1
-37	Bürger	citizen (mayor, citizens' initiative …)	1
+51	Wahl	election, choice (voting right, elections …)	0
+37	Bürger	citizen (mayor, citizens' initiative …)	0
 37	Partei	(political) party	0
 32	Bild	picture, image	0
-28	Gesetz	law	1
-28	Recht	right, law	1
+28	Gesetz	law	0
+28	Recht	right, law	0
 27	Kind	child	0
-27	Regierung	government	1
-23	gehört	belongs (to)	1
-23	Grund	reason	1
+27	Regierung	government	0
+23	gehört	belongs (to)	0
+23	Grund	reason	0
 23	Land	country	0
 21	Mensch	human being, person	0
-20	bedeutet	means	1
+20	bedeutet	means	0
 20	frei	free (freedom, voluntary …)	0
-20	Minister	minister (ministry …)	1
-19	Parlament	parliament	1
-18	Richter	judge	1
-17	Meinung	opinion	1
-17	wählen	to vote, to choose	1
+20	Minister	minister (ministry …)	0
+19	Parlament	parliament	0
+18	Richter	judge	0
+17	Meinung	opinion	0
+17	wählen	to vote, to choose	0
 15	Abgeordnete	member of parliament, delegates	1
 15	gehe	(I) go	0
 15	Nation	nation (National Socialism …)	0
 14	Eltern	parents	0
 14	Religion	religion (freedom of religion …)	0
 14	Wann	when	0
-13	Einwohner	resident	1
+13	Einwohner	resident	0
 13	Gericht	court	1
 13	gibt	gives	0
 12	Demokratische	democratic	0
-12	meisten	most	1
+12	meisten	most	0
 12	Person	person	0
 12	Schule	school	0
 12	soziale	social	0
-12	Weltkrieg	world war	0
-11	gewählt	elected, chosen	0
+12	Weltkrieg	world war	1
+11	gewählt	elected, chosen	1
 11	heißt	is called	0
 11	leben	to live; life	0
-11	tun	to do	0
+11	tun	to do	1
 11	Zeit	time	0
 10	Politik	politics (politician, political …)	0
-10	Reich	empire, realm	0
-10	Sowjetunion	Soviet Union	0
-10	USA	USA	0
-10	Verein	club, association	0
-10	Wirtschaft	economy	0
+10	Reich	empire, realm	1
+10	Sowjetunion	Soviet Union	1
+10	Verein	club, association	1
+10	Wirtschaft	economy	1
 10	zusammen	together	0
-9	alt	old	0
-9	andere	other	0
+9	andere	other	1
 9	Christlich	Christian	0
-9	erste	first	0
-9	EU	EU (European Union)	0
-9	Gebiet	area, territory	0
-9	Israel	Israel	0
-9	jüdische	Jewish	0
+9	Gebiet	area, territory	1
+9	jüdische	Jewish	1
 9	Länder	countries, federal states	0
-9	machen	to make, to do	0
-9	nennt	names, calls	0
-9	Stelle	position, place, office	0
-9	Teil	part	0
-9	Verfassung	constitution	0
-8	Behörde	public authority, agency	0
-8	bekommt	receives, gets	0
-8	Besatzungszone	occupation zone	0
-8	eigene	own	0
-8	Gemeinde	municipality, community	0
-8	gleich	equal, same (equality …)	0
-8	Großbritannien	Great Britain	0
-8	heutige	today's, current	0
-8	Mitglied	member	0
-8	Presse	press (freedom of the press …)	0
+9	nennt	calls	1
+9	Stelle	place	1
+9	Teil	part	1
+9	Verfassung	constitution	1
+8	Behörde	public authority, agency	1
+8	bekommt	receives, gets	1
+8	Besatzungszone	occupation zone	1
+8	eigene	own	1
+8	Gemeinde	municipality, community	1
+8	gleich	equal, same (equality …)	1
+8	Großbritannien	Great Britain	1
+8	heutige	today's, current	1
+8	Mitglied	member	1
+8	Presse	press (freedom of the press …)	1
 8	Republik	republic	0
-8	Stimme	vote, voice	0
-8	Warschau	Warsaw (Warsaw Pact)	0
-7	Abkürzung	abbreviation	0
+8	Stimme	vote, voice	1
+8	Warschau	Warsaw (Warsaw Pact)	1
+7	Abkürzung	abbreviation	1
 7	Beruf	profession, occupation	0
 7	Chef	boss	0
-7	Demokratie	democracy	0
 7	früher	earlier, in the past	0
-7	Geld	money	0
-7	Hitler	Hitler	0
-7	Kanzler	chancellor	0
+7	Geld	money	1
+7	Kanzler	chancellor	1
 7	kleine	small	0
 7	Mann	man	0
 7	Monarchie	monarchy	0
 7	Pakt	pact	0
-7	Polizei	police	0
-7	Sachsen	Saxony (Saxony-Anhalt …)	0
-7	Verträge	treaties, contracts	0
+7	Sachsen	Saxony (Saxony-Anhalt …)	1
+7	Verträge	treaties, contracts	1
 7	Wähler	voter	0
-7	wählt	votes, elects	0
-7	öffentlich	public(ly)	0
-6	bezahlt	paid	0
-6	Brauch	custom, tradition	0
-6	dafür	for it, in favor	0
-6	dazu	to it, in addition	0
+7	wählt	votes, elects	1
+7	öffentlich	public(ly)	1
+6	bezahlt	paid	1
+6	Brauch	custom, tradition	1
+6	dafür	for it, in favor	1
+6	dazu	to it, in addition	1
 6	Demonstration	demonstration, protest	0
-6	Diktatur	dictatorship	0
-6	Dritte	third (Third Reich …)	0
-6	Ehrenamt	volunteer work, honorary office	0
-6	Einheit	unity (German Unity Day …)	0
-6	Ende	end	0
+6	Diktatur	dictatorship	1
+6	Dritte	third (Third Reich …)	1
+6	Ehrenamt	volunteer work, honorary office	1
+6	Einheit	unity (German Unity Day …)	1
+6	Ende	end	1
 6	Familie	family	0
 6	Fraktion	parliamentary group	0
 6	Freund	friend	0
