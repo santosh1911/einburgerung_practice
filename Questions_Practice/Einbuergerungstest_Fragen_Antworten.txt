@@ -1,0 +1,4205 @@
+EINBUERGERUNGSTEST / "Leben in Deutschland" - Fragen 1-300 (Stand 07.05.2025)
+German original + English translation. Correct answer given in the LOESUNG line.
+This file is also the data store for the practice app: it edits the STATUS lines.
+STATUS: marked=<yes|no>; difficult=<yes|no>  (do not reorder the fields)
+======================================================================
+
+=== FRAGE 1 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …
+FRAGE_EN: In Germany, people are allowed to openly say something against the government because …
+A_DE: hier Religionsfreiheit gilt.
+A_EN: freedom of religion applies here.
+B_DE: die Menschen Steuern zahlen.
+B_EN: people pay taxes.
+C_DE: die Menschen das Wahlrecht haben.
+C_EN: people have the right to vote.
+D_DE: hier Meinungsfreiheit gilt.
+D_EN: freedom of opinion applies here.
+LOESUNG: d - hier Meinungsfreiheit gilt. / freedom of opinion applies here.
+
+=== FRAGE 2 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am …
+FRAGE_EN: In Germany, parents can decide until their child's 14th birthday whether the child takes part in … at school.
+A_DE: Geschichtsunterricht teilnimmt.
+A_EN: history lessons
+B_DE: Religionsunterricht teilnimmt.
+B_EN: religion lessons
+C_DE: Politikunterricht teilnimmt.
+C_EN: politics lessons
+D_DE: Sprachunterricht teilnimmt.
+D_EN: language lessons
+LOESUNG: b - Religionsunterricht teilnimmt. / religion lessons
+
+=== FRAGE 3 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Deutschland ist ein Rechtsstaat. Was ist damit gemeint?
+FRAGE_EN: Germany is a state governed by the rule of law (Rechtsstaat). What does that mean?
+A_DE: Alle Einwohnerinnen/Einwohner und der Staat müssen sich an die Gesetze halten.
+A_EN: All residents and the state must abide by the laws.
+B_DE: Der Staat muss sich nicht an die Gesetze halten.
+B_EN: The state does not have to abide by the laws.
+C_DE: Nur Deutsche müssen die Gesetze befolgen.
+C_EN: Only Germans must obey the laws.
+D_DE: Die Gerichte machen die Gesetze.
+D_EN: The courts make the laws.
+LOESUNG: a - Alle Einwohnerinnen/Einwohner und der Staat müssen sich an die Gesetze halten. / All residents and the state must abide by the laws.
+
+=== FRAGE 4 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Recht gehört zu den Grundrechten in Deutschland?
+FRAGE_EN: Which right is one of the basic rights in Germany?
+A_DE: Waffenbesitz
+A_EN: possession of weapons
+B_DE: Faustrecht
+B_EN: the law of the jungle (might makes right)
+C_DE: Meinungsfreiheit
+C_EN: freedom of opinion
+D_DE: Selbstjustiz
+D_EN: vigilante justice
+LOESUNG: c - Meinungsfreiheit / freedom of opinion
+
+=== FRAGE 5 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wahlen in Deutschland sind frei. Was bedeutet das?
+FRAGE_EN: Elections in Germany are free. What does that mean?
+A_DE: Man darf Geld annehmen, wenn man dafür eine bestimmte Kandidatin/einen bestimmten Kandidaten wählt.
+A_EN: You may accept money for voting for a certain candidate.
+B_DE: Nur Personen, die noch nie im Gefängnis waren, dürfen wählen.
+B_EN: Only people who have never been in prison may vote.
+C_DE: Die Wählerin/der Wähler darf bei der Wahl weder beeinflusst noch zu einer bestimmten Stimmabgabe gezwungen werden und keine Nachteile durch die Wahl haben.
+C_EN: Voters may neither be influenced nor forced to cast a certain vote, and must not suffer disadvantages because of their vote.
+D_DE: Alle wahlberechtigten Personen müssen wählen.
+D_EN: All eligible persons must vote.
+LOESUNG: c - Die Wählerin/der Wähler darf bei der Wahl weder beeinflusst noch zu einer bestimmten Stimmabgabe gezwungen werden und keine Nachteile durch die Wahl haben. / Voters may neither be influenced nor forced to cast a certain vote, and must not suffer disadvantages because of their vote.
+
+=== FRAGE 6 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie heißt die deutsche Verfassung?
+FRAGE_EN: What is the German constitution called?
+A_DE: Volksgesetz
+A_EN: People's Law (Volksgesetz)
+B_DE: Bundesgesetz
+B_EN: Federal Law (Bundesgesetz)
+C_DE: Deutsches Gesetz
+C_EN: German Law (Deutsches Gesetz)
+D_DE: Grundgesetz
+D_EN: Basic Law (Grundgesetz)
+LOESUNG: d - Grundgesetz / Basic Law (Grundgesetz)
+
+=== FRAGE 7 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Recht gehört zu den Grundrechten, die nach der deutschen Verfassung garantiert werden? Das Recht auf …
+FRAGE_EN: Which right is one of the basic rights guaranteed by the German constitution? The right to …
+A_DE: Glaubens- und Gewissensfreiheit
+A_EN: freedom of belief and conscience
+B_DE: Unterhaltung
+B_EN: entertainment
+C_DE: Arbeit
+C_EN: work
+D_DE: Wohnung
+D_EN: housing
+LOESUNG: a - Glaubens- und Gewissensfreiheit / freedom of belief and conscience
+
+=== FRAGE 8 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was steht nicht im Grundgesetz von Deutschland?
+FRAGE_EN: What is not written in the Basic Law of Germany?
+A_DE: Die Würde des Menschen ist unantastbar.
+A_EN: Human dignity is inviolable.
+B_DE: Alle sollen gleich viel Geld haben.
+B_EN: Everyone should have the same amount of money.
+C_DE: Jeder Mensch darf seine Meinung sagen.
+C_EN: Every person may express their opinion.
+D_DE: Alle sind vor dem Gesetz gleich.
+D_EN: Everyone is equal before the law.
+LOESUNG: b - Alle sollen gleich viel Geld haben. / Everyone should have the same amount of money.
+
+=== FRAGE 9 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Grundrecht gilt in Deutschland nur für Ausländerinnen/Ausländer? Das Grundrecht auf …
+FRAGE_EN: Which basic right applies in Germany only to foreigners? The basic right to …
+A_DE: Schutz der Familie
+A_EN: protection of the family
+B_DE: Menschenwürde
+B_EN: human dignity
+C_DE: Asyl
+C_EN: asylum
+D_DE: Meinungsfreiheit
+D_EN: freedom of opinion
+LOESUNG: c - Asyl / asylum
+
+=== FRAGE 10 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist mit dem deutschen Grundgesetz vereinbar?
+FRAGE_EN: What is compatible with the German Basic Law?
+A_DE: die Prügelstrafe
+A_EN: corporal punishment
+B_DE: die Folter
+B_EN: torture
+C_DE: die Todesstrafe
+C_EN: the death penalty
+D_DE: die Geldstrafe
+D_EN: fines (monetary penalties)
+LOESUNG: d - die Geldstrafe / fines (monetary penalties)
+
+=== FRAGE 11 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wie wird die Verfassung der Bundesrepublik Deutschland genannt?
+FRAGE_EN: What is the constitution of the Federal Republic of Germany called?
+A_DE: Grundgesetz
+A_EN: Basic Law (Grundgesetz)
+B_DE: Bundesverfassung
+B_EN: Federal Constitution
+C_DE: Gesetzbuch
+C_EN: Code of Law
+D_DE: Verfassungsvertrag
+D_EN: Constitutional Treaty
+LOESUNG: a - Grundgesetz / Basic Law (Grundgesetz)
+
+=== FRAGE 12 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?
+FRAGE_EN: A party in the German Bundestag wants to abolish freedom of the press. Is that possible?
+A_DE: Ja, wenn mehr als die Hälfte der Abgeordneten im Bundestag dafür sind.
+A_EN: Yes, if more than half of the members of the Bundestag are in favor.
+B_DE: Ja, aber dazu müssen zwei Drittel der Abgeordneten im Bundestag dafür sein.
+B_EN: Yes, but two thirds of the members of the Bundestag must be in favor.
+C_DE: Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.
+C_EN: No, because freedom of the press is a basic right. It cannot be abolished.
+D_DE: Nein, denn nur der Bundesrat kann die Pressefreiheit abschaffen.
+D_EN: No, because only the Bundesrat can abolish freedom of the press.
+LOESUNG: c - Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden. / No, because freedom of the press is a basic right. It cannot be abolished.
+
+=== FRAGE 13 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Im Parlament steht der Begriff "Opposition" für …
+FRAGE_EN: In parliament, the term "opposition" stands for …
+A_DE: die regierenden Parteien.
+A_EN: the governing parties.
+B_DE: die Fraktion mit den meisten Abgeordneten.
+B_EN: the parliamentary group with the most members.
+C_DE: alle Parteien, die bei der letzten Wahl die 5%-Hürde erreichen konnten.
+C_EN: all parties that reached the 5% threshold in the last election.
+D_DE: alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören.
+D_EN: all members of parliament who do not belong to the governing party/parties.
+LOESUNG: d - alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören. / all members of parliament who do not belong to the governing party/parties.
+
+=== FRAGE 14 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Meinungsfreiheit in Deutschland heißt, dass ich …
+FRAGE_EN: Freedom of opinion in Germany means that I …
+A_DE: Passanten auf der Straße beschimpfen darf.
+A_EN: may insult passers-by on the street.
+B_DE: meine Meinung im Internet äußern kann.
+B_EN: can express my opinion on the internet.
+C_DE: Nazi-, Hamas- oder Islamischer Staat-Symbole öffentlich tragen darf.
+C_EN: may publicly wear Nazi, Hamas, or Islamic State symbols.
+D_DE: meine Meinung nur dann äußern darf, solange ich der Regierung nicht widerspreche.
+D_EN: may only express my opinion as long as I do not contradict the government.
+LOESUNG: b - meine Meinung im Internet äußern kann. / can express my opinion on the internet.
+
+=== FRAGE 15 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was verbietet das deutsche Grundgesetz?
+FRAGE_EN: What does the German Basic Law prohibit?
+A_DE: Militärdienst
+A_EN: military service
+B_DE: Zwangsarbeit
+B_EN: forced labor
+C_DE: freie Berufswahl
+C_EN: free choice of profession
+D_DE: Arbeit im Ausland
+D_EN: working abroad
+LOESUNG: b - Zwangsarbeit / forced labor
+
+=== FRAGE 16 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann ist die Meinungsfreiheit in Deutschland eingeschränkt?
+FRAGE_EN: When is freedom of opinion restricted in Germany?
+A_DE: bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen
+A_EN: when publicly spreading false claims about individual persons
+B_DE: bei Meinungsäußerungen über die Bundesregierung
+B_EN: when expressing opinions about the federal government
+C_DE: bei Diskussionen über Religionen
+C_EN: in discussions about religions
+D_DE: bei Kritik am Staat
+D_EN: when criticizing the state
+LOESUNG: a - bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen / when publicly spreading false claims about individual persons
+
+=== FRAGE 17 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Die deutschen Gesetze verbieten …
+FRAGE_EN: German laws prohibit …
+A_DE: Meinungsfreiheit der Einwohnerinnen und Einwohner.
+A_EN: freedom of opinion of residents.
+B_DE: Petitionen der Bürgerinnen und Bürger.
+B_EN: petitions by citizens.
+C_DE: Versammlungsfreiheit der Einwohnerinnen und Einwohner.
+C_EN: freedom of assembly of residents.
+D_DE: Ungleichbehandlung der Bürgerinnen und Bürger durch den Staat.
+D_EN: unequal treatment of citizens by the state.
+LOESUNG: d - Ungleichbehandlung der Bürgerinnen und Bürger durch den Staat. / unequal treatment of citizens by the state.
+
+=== FRAGE 18 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Grundrecht ist in Artikel 1 des Grundgesetzes der Bundesrepublik Deutschland garantiert?
+FRAGE_EN: Which basic right is guaranteed in Article 1 of the Basic Law of the Federal Republic of Germany?
+A_DE: die Unantastbarkeit der Menschenwürde
+A_EN: the inviolability of human dignity
+B_DE: das Recht auf Leben
+B_EN: the right to life
+C_DE: Religionsfreiheit
+C_EN: freedom of religion
+D_DE: Meinungsfreiheit
+D_EN: freedom of opinion
+LOESUNG: a - die Unantastbarkeit der Menschenwürde / the inviolability of human dignity
+
+=== FRAGE 19 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was versteht man unter dem Recht der "Freizügigkeit" in Deutschland?
+FRAGE_EN: What is meant by the right of "freedom of movement" (Freizügigkeit) in Germany?
+A_DE: Man darf sich seinen Wohnort selbst aussuchen.
+A_EN: You may choose your own place of residence.
+B_DE: Man kann seinen Beruf wechseln.
+B_EN: You can change your profession.
+C_DE: Man darf sich für eine andere Religion entscheiden.
+C_EN: You may decide on a different religion.
+D_DE: Man darf sich in der Öffentlichkeit nur leicht bekleidet bewegen.
+D_EN: You may move about in public only lightly dressed.
+LOESUNG: a - Man darf sich seinen Wohnort selbst aussuchen. / You may choose your own place of residence.
+
+=== FRAGE 20 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Partei in Deutschland verfolgt das Ziel, eine Diktatur zu errichten. Sie ist dann …
+FRAGE_EN: A party in Germany pursues the goal of establishing a dictatorship. It is then …
+A_DE: tolerant.
+A_EN: tolerant.
+B_DE: rechtsstaatlich orientiert.
+B_EN: oriented toward the rule of law.
+C_DE: gesetzestreu.
+C_EN: law-abiding.
+D_DE: verfassungswidrig.
+D_EN: unconstitutional.
+LOESUNG: d - verfassungswidrig. / unconstitutional.
+
+=== FRAGE 21 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches ist das Wappen der Bundesrepublik Deutschland?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: Which is the coat of arms of the Federal Republic of Germany?
+A_DE: Bild 1
+A_EN: Image 1
+B_DE: Bild 2
+B_EN: Image 2
+C_DE: Bild 3
+C_EN: Image 3
+D_DE: Bild 4
+D_EN: Image 4
+LOESUNG: a - Bild 1 / Image 1
+
+=== FRAGE 22 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was für eine Staatsform hat Deutschland?
+FRAGE_EN: What form of state does Germany have?
+A_DE: Monarchie
+A_EN: monarchy
+B_DE: Diktatur
+B_EN: dictatorship
+C_DE: Republik
+C_EN: republic
+D_DE: Fürstentum
+D_EN: principality
+LOESUNG: c - Republik / republic
+
+=== FRAGE 23 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland sind die meisten Erwerbstätigen …
+FRAGE_EN: In Germany, most employed people are …
+A_DE: in kleinen Familienunternehmen beschäftigt.
+A_EN: employed in small family businesses.
+B_DE: ehrenamtlich für ein Bundesland tätig.
+B_EN: working voluntarily for a federal state.
+C_DE: selbstständig mit einer eigenen Firma tätig.
+C_EN: self-employed with their own company.
+D_DE: bei einer Firma oder Behörde beschäftigt.
+D_EN: employed by a company or public authority.
+LOESUNG: d - bei einer Firma oder Behörde beschäftigt. / employed by a company or public authority.
+
+=== FRAGE 24 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viele Bundesländer hat die Bundesrepublik Deutschland?
+FRAGE_EN: How many federal states does the Federal Republic of Germany have?
+A_DE: 14
+A_EN: 14
+B_DE: 15
+B_EN: 15
+C_DE: 16
+C_EN: 16
+D_DE: 17
+D_EN: 17
+LOESUNG: c - 16 / 16
+
+=== FRAGE 25 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist kein Bundesland der Bundesrepublik Deutschland?
+FRAGE_EN: Which is not a federal state of the Federal Republic of Germany?
+A_DE: Elsass-Lothringen
+A_EN: Alsace-Lorraine
+B_DE: Nordrhein-Westfalen
+B_EN: North Rhine-Westphalia
+C_DE: Mecklenburg-Vorpommern
+C_EN: Mecklenburg-Western Pomerania
+D_DE: Sachsen-Anhalt
+D_EN: Saxony-Anhalt
+LOESUNG: a - Elsass-Lothringen / Alsace-Lorraine
+
+=== FRAGE 26 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Deutschland ist …
+FRAGE_EN: Germany is …
+A_DE: eine kommunistische Republik.
+A_EN: a communist republic.
+B_DE: ein demokratischer und sozialer Bundesstaat.
+B_EN: a democratic and social federal state.
+C_DE: eine kapitalistische und soziale Monarchie.
+C_EN: a capitalist and social monarchy.
+D_DE: ein sozialer und sozialistischer Bundesstaat.
+D_EN: a social and socialist federal state.
+LOESUNG: b - ein demokratischer und sozialer Bundesstaat. / a democratic and social federal state.
+
+=== FRAGE 27 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Deutschland ist …
+FRAGE_EN: Germany is …
+A_DE: ein sozialistischer Staat.
+A_EN: a socialist state.
+B_DE: ein Bundesstaat.
+B_EN: a federal state.
+C_DE: eine Diktatur.
+C_EN: a dictatorship.
+D_DE: eine Monarchie.
+D_EN: a monarchy.
+LOESUNG: b - ein Bundesstaat. / a federal state.
+
+=== FRAGE 28 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer wählt in Deutschland die Abgeordneten zum Bundestag?
+FRAGE_EN: Who elects the members of the Bundestag in Germany?
+A_DE: das Militär
+A_EN: the military
+B_DE: die Wirtschaft
+B_EN: the economy (business)
+C_DE: das wahlberechtigte Volk
+C_EN: the people eligible to vote
+D_DE: die Verwaltung
+D_EN: the administration
+LOESUNG: c - das wahlberechtigte Volk / the people eligible to vote
+
+=== FRAGE 29 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Tier ist das Wappentier der Bundesrepublik Deutschland?
+FRAGE_EN: Which animal is the heraldic animal of the Federal Republic of Germany?
+A_DE: Löwe
+A_EN: lion
+B_DE: Adler
+B_EN: eagle
+C_DE: Bär
+C_EN: bear
+D_DE: Pferd
+D_EN: horse
+LOESUNG: b - Adler / eagle
+
+=== FRAGE 30 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist kein Merkmal unserer Demokratie?
+FRAGE_EN: What is not a characteristic of our democracy?
+A_DE: regelmäßige Wahlen
+A_EN: regular elections
+B_DE: Pressezensur
+B_EN: press censorship
+C_DE: Meinungsfreiheit
+C_EN: freedom of opinion
+D_DE: verschiedene Parteien
+D_EN: different parties
+LOESUNG: b - Pressezensur / press censorship
+
+=== FRAGE 31 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland …
+FRAGE_EN: The cooperation of parties to form a government is called … in Germany.
+A_DE: Einheit.
+A_EN: unity
+B_DE: Koalition.
+B_EN: coalition
+C_DE: Ministerium.
+C_EN: ministry
+D_DE: Fraktion.
+D_EN: parliamentary group (Fraktion)
+LOESUNG: b - Koalition. / coalition
+
+=== FRAGE 32 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist keine staatliche Gewalt in Deutschland?
+FRAGE_EN: What is not a state power in Germany?
+A_DE: Gesetzgebung
+A_EN: legislation
+B_DE: Regierung
+B_EN: government
+C_DE: Presse
+C_EN: the press
+D_DE: Rechtsprechung
+D_EN: jurisdiction (the judiciary)
+LOESUNG: c - Presse / the press
+
+=== FRAGE 33 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Welche Aussage ist richtig? In Deutschland …
+FRAGE_EN: Which statement is correct? In Germany …
+A_DE: sind Staat und Religionsgemeinschaften voneinander getrennt.
+A_EN: state and religious communities are separated from each other.
+B_DE: bilden die Religionsgemeinschaften den Staat.
+B_EN: the religious communities form the state.
+C_DE: ist der Staat abhängig von den Religionsgemeinschaften.
+C_EN: the state is dependent on the religious communities.
+D_DE: bilden Staat und Religionsgemeinschaften eine Einheit.
+D_EN: state and religious communities form a unity.
+LOESUNG: a - sind Staat und Religionsgemeinschaften voneinander getrennt. / state and religious communities are separated from each other.
+
+=== FRAGE 34 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist Deutschland nicht?
+FRAGE_EN: What is Germany not?
+A_DE: eine Demokratie
+A_EN: a democracy
+B_DE: ein Rechtsstaat
+B_EN: a state under the rule of law
+C_DE: eine Monarchie
+C_EN: a monarchy
+D_DE: ein Sozialstaat
+D_EN: a welfare state
+LOESUNG: c - eine Monarchie / a monarchy
+
+=== FRAGE 35 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Womit finanziert der deutsche Staat die Sozialversicherung?
+FRAGE_EN: How does the German state finance social insurance?
+A_DE: Kirchensteuer
+A_EN: church tax
+B_DE: Sozialabgaben
+B_EN: social security contributions
+C_DE: Spendengeldern
+C_EN: donations
+D_DE: Vereinsbeiträgen
+D_EN: club membership fees
+LOESUNG: b - Sozialabgaben / social security contributions
+
+=== FRAGE 36 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Maßnahme schafft in Deutschland soziale Sicherheit?
+FRAGE_EN: Which measure creates social security in Germany?
+A_DE: die Krankenversicherung
+A_EN: health insurance
+B_DE: die Autoversicherung
+B_EN: car insurance
+C_DE: die Gebäudeversicherung
+C_EN: building insurance
+D_DE: die Haftpflichtversicherung
+D_EN: liability insurance
+LOESUNG: a - die Krankenversicherung / health insurance
+
+=== FRAGE 37 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wie werden die Regierungschefinnen/Regierungschefs der meisten Bundesländer in Deutschland genannt?
+FRAGE_EN: What are the heads of government of most federal states in Germany called?
+A_DE: Erste Ministerin/Erster Minister
+A_EN: First Minister
+B_DE: Premierministerin/Premierminister
+B_EN: Prime Minister (Premierminister)
+C_DE: Senatorin/Senator
+C_EN: Senator
+D_DE: Ministerpräsidentin/Ministerpräsident
+D_EN: Minister President (Ministerpräsident)
+LOESUNG: d - Ministerpräsidentin/Ministerpräsident / Minister President (Ministerpräsident)
+
+=== FRAGE 38 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundesrepublik Deutschland ist ein demokratischer und sozialer …
+FRAGE_EN: The Federal Republic of Germany is a democratic and social …
+A_DE: Staatenverbund.
+A_EN: association of states.
+B_DE: Bundesstaat.
+B_EN: federal state.
+C_DE: Staatenbund.
+C_EN: confederation of states.
+D_DE: Zentralstaat.
+D_EN: centralized state.
+LOESUNG: b - Bundesstaat. / federal state.
+
+=== FRAGE 39 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was hat jedes deutsche Bundesland?
+FRAGE_EN: What does every German federal state have?
+A_DE: eine eigene Außenministerin/einen eigenen Außenminister
+A_EN: its own foreign minister
+B_DE: eine eigene Währung
+B_EN: its own currency
+C_DE: eine eigene Armee
+C_EN: its own army
+D_DE: eine eigene Regierung
+D_EN: its own government
+LOESUNG: d - eine eigene Regierung / its own government
+
+=== FRAGE 40 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Mit welchen Worten beginnt die deutsche Nationalhymne?
+FRAGE_EN: With which words does the German national anthem begin?
+A_DE: Völker, hört die Signale …
+A_EN: Peoples, hear the signals …
+B_DE: Einigkeit und Recht und Freiheit …
+B_EN: Unity and justice and freedom …
+C_DE: Freude schöner Götterfunken …
+C_EN: Joy, beautiful spark of the gods …
+D_DE: Deutschland einig Vaterland …
+D_EN: Germany, united fatherland …
+LOESUNG: b - Einigkeit und Recht und Freiheit … / Unity and justice and freedom …
+
+=== FRAGE 41 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Warum gibt es in einer Demokratie mehr als eine Partei?
+FRAGE_EN: Why is there more than one party in a democracy?
+A_DE: weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden
+A_EN: because this way the different opinions of the citizens are represented
+B_DE: damit Bestechung in der Politik begrenzt wird
+B_EN: so that bribery in politics is limited
+C_DE: um politische Demonstrationen zu verhindern
+C_EN: to prevent political demonstrations
+D_DE: um wirtschaftlichen Wettbewerb anzuregen
+D_EN: to stimulate economic competition
+LOESUNG: a - weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden / because this way the different opinions of the citizens are represented
+
+=== FRAGE 42 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wer beschließt in Deutschland ein neues Gesetz?
+FRAGE_EN: Who passes a new law in Germany?
+A_DE: die Regierung
+A_EN: the government
+B_DE: das Parlament
+B_EN: the parliament
+C_DE: die Gerichte
+C_EN: the courts
+D_DE: die Polizei
+D_EN: the police
+LOESUNG: b - das Parlament / the parliament
+
+=== FRAGE 43 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann kann in Deutschland eine Partei verboten werden?
+FRAGE_EN: When can a party be banned in Germany?
+A_DE: wenn ihr Wahlkampf zu teuer ist
+A_EN: if its election campaign is too expensive
+B_DE: wenn sie gegen die Verfassung kämpft
+B_EN: if it fights against the constitution
+C_DE: wenn sie Kritik am Staatsoberhaupt äußert
+C_EN: if it criticizes the head of state
+D_DE: wenn ihr Programm eine neue Richtung vorschlägt
+D_EN: if its program proposes a new direction
+LOESUNG: b - wenn sie gegen die Verfassung kämpft / if it fights against the constitution
+
+=== FRAGE 44 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wen kann man als Bürgerin/Bürger in Deutschland nicht direkt wählen?
+FRAGE_EN: Whom can citizens in Germany not elect directly?
+A_DE: Abgeordnete des EU-Parlaments
+A_EN: members of the EU Parliament
+B_DE: Die Bundespräsidentin/den Bundespräsidenten
+B_EN: the Federal President
+C_DE: Landtagsabgeordnete
+C_EN: members of the state parliament (Landtag)
+D_DE: Bundestagsabgeordnete
+D_EN: members of the Bundestag
+LOESUNG: b - Die Bundespräsidentin/den Bundespräsidenten / the Federal President
+
+=== FRAGE 45 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Zu welcher Versicherung gehört die Pflegeversicherung?
+FRAGE_EN: To which insurance does long-term care insurance belong?
+A_DE: Sozialversicherung
+A_EN: social insurance
+B_DE: Unfallversicherung
+B_EN: accident insurance
+C_DE: Hausratsversicherung
+C_EN: household contents insurance
+D_DE: Haftpflicht- und Feuerversicherung
+D_EN: liability and fire insurance
+LOESUNG: a - Sozialversicherung / social insurance
+
+=== FRAGE 46 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört dazu?
+FRAGE_EN: The German state has many tasks. Which task is one of them?
+A_DE: Er baut Straßen und Schulen.
+A_EN: It builds roads and schools.
+B_DE: Er verkauft Lebensmittel und Kleidung.
+B_EN: It sells food and clothing.
+C_DE: Er versorgt alle Einwohnerinnen und Einwohner kostenlos mit Zeitungen.
+C_EN: It supplies all residents with free newspapers.
+D_DE: Er produziert Autos und Busse.
+D_EN: It produces cars and buses.
+LOESUNG: a - Er baut Straßen und Schulen. / It builds roads and schools.
+
+=== FRAGE 47 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?
+FRAGE_EN: The German state has many tasks. Which task is not one of them?
+A_DE: Er bezahlt für alle Staatsangehörigen Urlaubsreisen.
+A_EN: It pays for vacation trips for all citizens.
+B_DE: Er zahlt Kindergeld.
+B_EN: It pays child benefit.
+C_DE: Er unterstützt Museen.
+C_EN: It supports museums.
+D_DE: Er fördert Sportlerinnen und Sportler.
+D_EN: It supports athletes.
+LOESUNG: a - Er bezahlt für alle Staatsangehörigen Urlaubsreisen. / It pays for vacation trips for all citizens.
+
+=== FRAGE 48 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?
+FRAGE_EN: Which body is not one of Germany's constitutional bodies?
+A_DE: der Bundesrat
+A_EN: the Bundesrat
+B_DE: die Bundespräsidentin/der Bundespräsident
+B_EN: the Federal President
+C_DE: die Bürgerversammlung
+C_EN: the citizens' assembly
+D_DE: die Regierung
+D_EN: the government
+LOESUNG: c - die Bürgerversammlung / the citizens' assembly
+
+=== FRAGE 49 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer bestimmt in Deutschland die Schulpolitik?
+FRAGE_EN: Who determines school policy in Germany?
+A_DE: die Lehrer und Lehrerinnen
+A_EN: the teachers
+B_DE: die Bundesländer
+B_EN: the federal states
+C_DE: das Familienministerium
+C_EN: the Ministry of Family Affairs
+D_DE: die Universitäten
+D_EN: the universities
+LOESUNG: b - die Bundesländer / the federal states
+
+=== FRAGE 50 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Die Wirtschaftsform in Deutschland nennt man …
+FRAGE_EN: The economic system in Germany is called …
+A_DE: freie Zentralwirtschaft.
+A_EN: free central economy.
+B_DE: soziale Marktwirtschaft.
+B_EN: social market economy.
+C_DE: gelenkte Zentralwirtschaft.
+C_EN: controlled central economy.
+D_DE: Planwirtschaft.
+D_EN: planned economy.
+LOESUNG: b - soziale Marktwirtschaft. / social market economy.
+
+=== FRAGE 51 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Zu einem demokratischen Rechtsstaat gehört es nicht, dass …
+FRAGE_EN: It is not part of a democratic state under the rule of law that …
+A_DE: Menschen sich kritisch über die Regierung äußern können.
+A_EN: people can express themselves critically about the government.
+B_DE: Bürger friedlich demonstrieren gehen dürfen.
+B_EN: citizens are allowed to demonstrate peacefully.
+C_DE: Menschen von einer Privatpolizei ohne Grund verhaftet werden.
+C_EN: people are arrested by a private police force without reason.
+D_DE: jemand ein Verbrechen begeht und deshalb verhaftet wird.
+D_EN: someone commits a crime and is therefore arrested.
+LOESUNG: c - Menschen von einer Privatpolizei ohne Grund verhaftet werden. / people are arrested by a private police force without reason.
+
+=== FRAGE 52 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was bedeutet "Volkssouveränität"? Alle Staatsgewalt geht vom ...
+FRAGE_EN: What does "popular sovereignty" mean? All state power emanates from the …
+A_DE: Volke aus.
+A_EN: people.
+B_DE: Bundestag aus.
+B_EN: Bundestag.
+C_DE: preußischen König aus.
+C_EN: Prussian king.
+D_DE: Bundesverfassungsgericht aus.
+D_EN: Federal Constitutional Court.
+LOESUNG: a - Volke aus. / people.
+
+=== FRAGE 53 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet "Rechtsstaat" in Deutschland?
+FRAGE_EN: What does "Rechtsstaat" (rule of law) mean in Germany?
+A_DE: Der Staat hat Recht.
+A_EN: The state is right.
+B_DE: Es gibt nur rechte Parteien.
+B_EN: There are only right-wing parties.
+C_DE: Die Bürgerinnen und Bürger entscheiden über Gesetze.
+C_EN: The citizens decide on laws.
+D_DE: Der Staat muss die Gesetze einhalten.
+D_EN: The state must abide by the laws.
+LOESUNG: d - Der Staat muss die Gesetze einhalten. / The state must abide by the laws.
+
+=== FRAGE 54 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Was ist keine staatliche Gewalt in Deutschland?
+FRAGE_EN: What is not a state power in Germany?
+A_DE: Legislative
+A_EN: legislative
+B_DE: Judikative
+B_EN: judiciary
+C_DE: Exekutive
+C_EN: executive
+D_DE: Direktive
+D_EN: directive
+LOESUNG: d - Direktive / directive
+
+=== FRAGE 55 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was zeigt dieses Bild?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: What does this picture show?
+A_DE: den Bundestagssitz in Berlin
+A_EN: the seat of the Bundestag in Berlin
+B_DE: das Bundesverfassungsgericht in Karlsruhe
+B_EN: the Federal Constitutional Court in Karlsruhe
+C_DE: das Bundesratsgebäude in Berlin
+C_EN: the Bundesrat building in Berlin
+D_DE: das Bundeskanzleramt in Berlin
+D_EN: the Federal Chancellery in Berlin
+LOESUNG: a - den Bundestagssitz in Berlin / the seat of the Bundestag in Berlin
+
+=== FRAGE 56 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Welches Amt gehört in Deutschland zur Gemeindeverwaltung?
+FRAGE_EN: Which office belongs to the municipal administration in Germany?
+A_DE: Pfarramt
+A_EN: parish office
+B_DE: Ordnungsamt
+B_EN: public order office (Ordnungsamt)
+C_DE: Finanzamt
+C_EN: tax office
+D_DE: Auswärtiges Amt
+D_EN: Foreign Office
+LOESUNG: b - Ordnungsamt / public order office (Ordnungsamt)
+
+=== FRAGE 57 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?
+FRAGE_EN: Who is usually elected President of the German Bundestag?
+A_DE: die/der älteste Abgeordnete im Parlament
+A_EN: the oldest member of parliament
+B_DE: die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes
+B_EN: the Minister President of the largest federal state
+C_DE: eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler
+C_EN: a former Federal Chancellor
+D_DE: eine Abgeordnete/ein Abgeordneter der stärksten Fraktion
+D_EN: a member of the strongest parliamentary group
+LOESUNG: d - eine Abgeordnete/ein Abgeordneter der stärksten Fraktion / a member of the strongest parliamentary group
+
+=== FRAGE 58 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?
+FRAGE_EN: Who appoints the ministers of the federal government in Germany?
+A_DE: die Präsidentin/der Präsident des Bundesverfassungsgerichtes
+A_EN: the President of the Federal Constitutional Court
+B_DE: die Bundespräsidentin/der Bundespräsident
+B_EN: the Federal President
+C_DE: die Bundesratspräsidentin/der Bundesratspräsident
+C_EN: the President of the Bundesrat
+D_DE: die Bundestagspräsidentin/der Bundestagspräsident
+D_EN: the President of the Bundestag
+LOESUNG: b - die Bundespräsidentin/der Bundespräsident / the Federal President
+
+=== FRAGE 59 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?
+FRAGE_EN: How many years ago was there a Jewish community on the territory of present-day Germany for the first time?
+A_DE: vor etwa 300 Jahren
+A_EN: about 300 years ago
+B_DE: vor etwa 700 Jahren
+B_EN: about 700 years ago
+C_DE: vor etwa 1150 Jahren
+C_EN: about 1150 years ago
+D_DE: vor etwa 1700 Jahren
+D_EN: about 1700 years ago
+LOESUNG: d - vor etwa 1700 Jahren / about 1700 years ago
+
+=== FRAGE 60 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: In Deutschland gehören der Bundestag und der Bundesrat zur …
+FRAGE_EN: In Germany, the Bundestag and the Bundesrat belong to the …
+A_DE: Exekutive.
+A_EN: executive.
+B_DE: Legislative.
+B_EN: legislative.
+C_DE: Direktive.
+C_EN: directive.
+D_DE: Judikative.
+D_EN: judiciary.
+LOESUNG: b - Legislative. / legislative.
+
+=== FRAGE 61 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was bedeutet "Volkssouveränität"?
+FRAGE_EN: What does "popular sovereignty" mean?
+A_DE: Die Königin/der König herrscht über das Volk.
+A_EN: The king/queen rules over the people.
+B_DE: Das Bundesverfassungsgericht steht über der Verfassung.
+B_EN: The Federal Constitutional Court stands above the constitution.
+C_DE: Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus.
+C_EN: The interest groups exercise sovereignty together with the government.
+D_DE: Die Staatsgewalt geht vom Volke aus.
+D_EN: State power emanates from the people.
+LOESUNG: d - Die Staatsgewalt geht vom Volke aus. / State power emanates from the people.
+
+=== FRAGE 62 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das …
+FRAGE_EN: When the parliament of a German federal state is elected, this is called …
+A_DE: Kommunalwahl
+A_EN: local election (Kommunalwahl)
+B_DE: Landtagswahl
+B_EN: state parliament election (Landtagswahl)
+C_DE: Europawahl
+C_EN: European election
+D_DE: Bundestagswahl
+D_EN: federal election (Bundestagswahl)
+LOESUNG: b - Landtagswahl / state parliament election (Landtagswahl)
+
+=== FRAGE 63 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was gehört in Deutschland nicht zur Exekutive?
+FRAGE_EN: What is not part of the executive in Germany?
+A_DE: die Polizei
+A_EN: the police
+B_DE: die Gerichte
+B_EN: the courts
+C_DE: das Finanzamt
+C_EN: the tax office
+D_DE: die Ministerien
+D_EN: the ministries
+LOESUNG: b - die Gerichte / the courts
+
+=== FRAGE 64 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundesrepublik Deutschland ist heute gegliedert in …
+FRAGE_EN: The Federal Republic of Germany is today divided into …
+A_DE: vier Besatzungszonen.
+A_EN: four occupation zones.
+B_DE: einen Oststaat und einen Weststaat.
+B_EN: an eastern state and a western state.
+C_DE: 16 Kantone.
+C_EN: 16 cantons.
+D_DE: Bund, Länder und Kommunen.
+D_EN: federation, states, and municipalities.
+LOESUNG: d - Bund, Länder und Kommunen. / federation, states, and municipalities.
+
+=== FRAGE 65 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Es gehört nicht zu den Aufgaben des Deutschen Bundestages, …
+FRAGE_EN: It is not one of the tasks of the German Bundestag to …
+A_DE: Gesetze zu entwerfen.
+A_EN: draft laws.
+B_DE: die Bundesregierung zu kontrollieren.
+B_EN: control the federal government.
+C_DE: die Bundeskanzlerin/den Bundeskanzler zu wählen.
+C_EN: elect the Federal Chancellor.
+D_DE: das Bundeskabinett zu bilden.
+D_EN: form the federal cabinet.
+LOESUNG: d - das Bundeskabinett zu bilden. / form the federal cabinet.
+
+=== FRAGE 66 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Welche Städte haben die größten jüdischen Gemeinden in Deutschland?
+FRAGE_EN: Which cities have the largest Jewish communities in Germany?
+A_DE: Berlin und München
+A_EN: Berlin and Munich
+B_DE: Hamburg und Essen
+B_EN: Hamburg and Essen
+C_DE: Nürnberg und Stuttgart
+C_EN: Nuremberg and Stuttgart
+D_DE: Worms und Speyer
+D_EN: Worms and Speyer
+LOESUNG: a - Berlin und München / Berlin and Munich
+
+=== FRAGE 67 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?
+FRAGE_EN: What is above all a task of the federal states in Germany?
+A_DE: Verteidigungspolitik
+A_EN: defense policy
+B_DE: Außenpolitik
+B_EN: foreign policy
+C_DE: Wirtschaftspolitik
+C_EN: economic policy
+D_DE: Schulpolitik
+D_EN: school (education) policy
+LOESUNG: d - Schulpolitik / school (education) policy
+
+=== FRAGE 68 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Warum kontrolliert der Staat in Deutschland das Schulwesen?
+FRAGE_EN: Why does the state control the school system in Germany?
+A_DE: weil es in Deutschland nur staatliche Schulen gibt
+A_EN: because there are only state schools in Germany
+B_DE: weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen
+B_EN: because all pupils must have a school-leaving qualification
+C_DE: weil es in den Bundesländern verschiedene Schulen gibt
+C_EN: because there are different schools in the federal states
+D_DE: weil es nach dem Grundgesetz seine Aufgabe ist
+D_EN: because according to the Basic Law it is its task
+LOESUNG: d - weil es nach dem Grundgesetz seine Aufgabe ist / because according to the Basic Law it is its task
+
+=== FRAGE 69 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe?
+FRAGE_EN: The Federal Republic of Germany has a three-level administrative structure. What is the lowest political level called?
+A_DE: Stadträte
+A_EN: city councils
+B_DE: Landräte
+B_EN: district administrators
+C_DE: Gemeinden
+C_EN: municipalities (Gemeinden)
+D_DE: Bezirksämter
+D_EN: district offices
+LOESUNG: c - Gemeinden / municipalities (Gemeinden)
+
+=== FRAGE 70 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: German Federal President Gustav Heinemann hands Helmut Schmidt the certificate of appointment as German Federal Chancellor in 1974. What is one of the tasks of the German Federal President?
+A_DE: Sie/Er führt die Regierungsgeschäfte.
+A_EN: He/she conducts government business.
+B_DE: Sie/Er kontrolliert die Regierungspartei.
+B_EN: He/she controls the governing party.
+C_DE: Sie/Er wählt die Ministerinnen/Minister aus.
+C_EN: He/she selects the ministers.
+D_DE: Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor.
+D_EN: He/she proposes the Chancellor for election.
+LOESUNG: d - Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor. / He/she proposes the Chancellor for election.
+
+=== FRAGE 71 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …
+FRAGE_EN: Where does the German Federal Chancellor spend most of his/her time? Most often he/she is …
+A_DE: in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden.
+A_EN: in Bonn, because the Federal Chancellery and the Bundestag are located there.
+B_DE: auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen.
+B_EN: at Meseberg Palace, the guest house of the federal government, to receive state guests.
+C_DE: auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen.
+C_EN: at Bellevue Palace, the official seat of the Federal President, to receive state guests.
+D_DE: in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.
+D_EN: in Berlin, because the Federal Chancellery and the Bundestag are located there.
+LOESUNG: d - in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden. / in Berlin, because the Federal Chancellery and the Bundestag are located there.
+
+=== FRAGE 72 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?
+FRAGE_EN: What is the name of the current Federal Chancellor of Germany?
+A_DE: Gerhard Schröder
+A_EN: Gerhard Schröder
+B_DE: Angela Merkel
+B_EN: Angela Merkel
+C_DE: Ursula von der Leyen
+C_EN: Ursula von der Leyen
+D_DE: Friedrich Merz
+D_EN: Friedrich Merz
+LOESUNG: d - Friedrich Merz / Friedrich Merz
+
+=== FRAGE 73 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit …
+FRAGE_EN: The two largest parliamentary groups in the German Bundestag are currently called …
+A_DE: CDU/CSU und AfD.
+A_EN: CDU/CSU and AfD.
+B_DE: Die Linke und Bündnis 90/Die Grünen.
+B_EN: The Left and Alliance 90/The Greens.
+C_DE: Bündnis 90/Die Grünen und SPD.
+C_EN: Alliance 90/The Greens and SPD.
+D_DE: Die Linke und CDU/CSU.
+D_EN: The Left and CDU/CSU.
+LOESUNG: a - CDU/CSU und AfD. / CDU/CSU and AfD.
+
+=== FRAGE 74 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wie heißt das Parlament für ganz Deutschland?
+FRAGE_EN: What is the parliament for all of Germany called?
+A_DE: Bundesversammlung
+A_EN: Federal Assembly (Bundesversammlung)
+B_DE: Volkskammer
+B_EN: People's Chamber (Volkskammer)
+C_DE: Bundestag
+C_EN: Bundestag
+D_DE: Bundesgerichtshof
+D_EN: Federal Court of Justice (Bundesgerichtshof)
+LOESUNG: c - Bundestag / Bundestag
+
+=== FRAGE 75 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wie heißt Deutschlands heutiges Staatsoberhaupt?
+FRAGE_EN: What is the name of Germany's current head of state?
+A_DE: Frank-Walter Steinmeier
+A_EN: Frank-Walter Steinmeier
+B_DE: Bärbel Bas
+B_EN: Bärbel Bas
+C_DE: Bodo Ramelow
+C_EN: Bodo Ramelow
+D_DE: Joachim Gauck
+D_EN: Joachim Gauck
+LOESUNG: a - Frank-Walter Steinmeier / Frank-Walter Steinmeier
+
+=== FRAGE 76 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung CDU in Deutschland?
+FRAGE_EN: What does the abbreviation CDU mean in Germany?
+A_DE: Christliche Deutsche Union
+A_EN: Christian German Union
+B_DE: Club Deutscher Unternehmer
+B_EN: Club of German Entrepreneurs
+C_DE: Christlicher Deutscher Umweltschutz
+C_EN: Christian German Environmental Protection
+D_DE: Christlich Demokratische Union
+D_EN: Christian Democratic Union
+LOESUNG: d - Christlich Demokratische Union / Christian Democratic Union
+
+=== FRAGE 77 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was ist die Bundeswehr?
+FRAGE_EN: What is the Bundeswehr?
+A_DE: die deutsche Polizei
+A_EN: the German police
+B_DE: ein deutscher Hafen
+B_EN: a German harbor
+C_DE: eine deutsche Bürgerinitiative
+C_EN: a German citizens' initiative
+D_DE: die deutsche Armee
+D_EN: the German army
+LOESUNG: d - die deutsche Armee / the German army
+
+=== FRAGE 78 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung SPD?
+FRAGE_EN: What does the abbreviation SPD mean?
+A_DE: Sozialistische Partei Deutschlands
+A_EN: Socialist Party of Germany
+B_DE: Sozialpolitische Partei Deutschlands
+B_EN: Socio-Political Party of Germany
+C_DE: Sozialdemokratische Partei Deutschlands
+C_EN: Social Democratic Party of Germany
+D_DE: Sozialgerechte Partei Deutschlands
+D_EN: Socially Just Party of Germany
+LOESUNG: c - Sozialdemokratische Partei Deutschlands / Social Democratic Party of Germany
+
+=== FRAGE 79 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung FDP in Deutschland?
+FRAGE_EN: What does the abbreviation FDP mean in Germany?
+A_DE: Friedliche Demonstrative Partei
+A_EN: Peaceful Demonstrative Party
+B_DE: Freie Deutschland Partei
+B_EN: Free Germany Party
+C_DE: Führende Demokratische Partei
+C_EN: Leading Democratic Party
+D_DE: Freie Demokratische Partei
+D_EN: Free Democratic Party
+LOESUNG: d - Freie Demokratische Partei / Free Democratic Party
+
+=== FRAGE 80 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?
+FRAGE_EN: Which court in Germany is responsible for the interpretation of the Basic Law?
+A_DE: Oberlandesgericht
+A_EN: Higher Regional Court
+B_DE: Amtsgericht
+B_EN: Local Court
+C_DE: Bundesverfassungsgericht
+C_EN: Federal Constitutional Court
+D_DE: Verwaltungsgericht
+D_EN: Administrative Court
+LOESUNG: c - Bundesverfassungsgericht / Federal Constitutional Court
+
+=== FRAGE 81 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?
+FRAGE_EN: Who elects the Federal Chancellor in Germany?
+A_DE: der Bundesrat
+A_EN: the Bundesrat
+B_DE: die Bundesversammlung
+B_EN: the Federal Assembly
+C_DE: das Volk
+C_EN: the people
+D_DE: der Bundestag
+D_EN: the Bundestag
+LOESUNG: d - der Bundestag / the Bundestag
+
+=== FRAGE 82 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer leitet das deutsche Bundeskabinett?
+FRAGE_EN: Who heads the German federal cabinet?
+A_DE: die Bundestagspräsidentin/der Bundestagspräsident
+A_EN: the President of the Bundestag
+B_DE: die Bundespräsidentin/der Bundespräsident
+B_EN: the Federal President
+C_DE: die Bundesratspräsidentin/der Bundesratspräsident
+C_EN: the President of the Bundesrat
+D_DE: die Bundeskanzlerin/der Bundeskanzler
+D_EN: the Federal Chancellor
+LOESUNG: d - die Bundeskanzlerin/der Bundeskanzler / the Federal Chancellor
+
+=== FRAGE 83 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?
+FRAGE_EN: Who elects the German Federal Chancellor?
+A_DE: das Volk
+A_EN: the people
+B_DE: die Bundesversammlung
+B_EN: the Federal Assembly
+C_DE: der Bundestag
+C_EN: the Bundestag
+D_DE: die Bundesregierung
+D_EN: the federal government
+LOESUNG: c - der Bundestag / the Bundestag
+
+=== FRAGE 84 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …
+FRAGE_EN: What is the main task of the German Federal President? He/she …
+A_DE: regiert das Land.
+A_EN: governs the country.
+B_DE: entwirft die Gesetze.
+B_EN: drafts the laws.
+C_DE: repräsentiert das Land.
+C_EN: represents the country.
+D_DE: überwacht die Einhaltung der Gesetze.
+D_EN: monitors compliance with the laws.
+LOESUNG: c - repräsentiert das Land. / represents the country.
+
+=== FRAGE 85 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer bildet den deutschen Bundesrat?
+FRAGE_EN: Who forms the German Bundesrat?
+A_DE: die Abgeordneten des Bundestages
+A_EN: the members of the Bundestag
+B_DE: die Ministerinnen und Minister der Bundesregierung
+B_EN: the ministers of the federal government
+C_DE: die Regierungsvertreter der Bundesländer
+C_EN: the government representatives of the federal states
+D_DE: die Parteimitglieder
+D_EN: the party members
+LOESUNG: c - die Regierungsvertreter der Bundesländer / the government representatives of the federal states
+
+=== FRAGE 86 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?
+FRAGE_EN: Who elects the Federal President in Germany?
+A_DE: die Bundesversammlung
+A_EN: the Federal Assembly (Bundesversammlung)
+B_DE: der Bundesrat
+B_EN: the Bundesrat
+C_DE: das Bundesparlament
+C_EN: the federal parliament
+D_DE: das Bundesverfassungsgericht
+D_EN: the Federal Constitutional Court
+LOESUNG: a - die Bundesversammlung / the Federal Assembly (Bundesversammlung)
+
+=== FRAGE 87 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?
+FRAGE_EN: Who is the head of state of the Federal Republic of Germany?
+A_DE: die Bundeskanzlerin/der Bundeskanzler
+A_EN: the Federal Chancellor
+B_DE: die Bundespräsidentin/der Bundespräsident
+B_EN: the Federal President
+C_DE: die Bundesratspräsidentin/der Bundesratspräsident
+C_EN: the President of the Bundesrat
+D_DE: die Bundestagspräsidentin/der Bundestagspräsident
+D_EN: the President of the Bundestag
+LOESUNG: b - die Bundespräsidentin/der Bundespräsident / the Federal President
+
+=== FRAGE 88 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Die parlamentarische Opposition im Deutschen Bundestag …
+FRAGE_EN: The parliamentary opposition in the German Bundestag …
+A_DE: kontrolliert die Regierung.
+A_EN: controls (scrutinizes) the government.
+B_DE: entscheidet, wer Bundesministerin/Bundesminister wird.
+B_EN: decides who becomes a federal minister.
+C_DE: bestimmt, wer im Bundesrat sitzt.
+C_EN: determines who sits in the Bundesrat.
+D_DE: schlägt die Regierungschefinnen/Regierungschefs der Länder vor.
+D_EN: proposes the heads of government of the states.
+LOESUNG: a - kontrolliert die Regierung. / controls (scrutinizes) the government.
+
+=== FRAGE 89 ===
+STATUS: marked=yes; difficult=no
+FRAGE_DE: Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?
+FRAGE_EN: What do you call the association of members of a party in parliament in Germany?
+A_DE: Verband
+A_EN: association (Verband)
+B_DE: Ältestenrat
+B_EN: Council of Elders
+C_DE: Fraktion
+C_EN: parliamentary group (Fraktion)
+D_DE: Opposition
+D_EN: opposition
+LOESUNG: c - Fraktion / parliamentary group (Fraktion)
+
+=== FRAGE 90 ===
+STATUS: marked=yes; difficult=yes
+FRAGE_DE: Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch …
+FRAGE_EN: The German federal states participate in federal legislation through …
+A_DE: den Bundesrat.
+A_EN: the Bundesrat.
+B_DE: die Bundesversammlung.
+B_EN: the Federal Assembly.
+C_DE: den Bundestag.
+C_EN: the Bundestag.
+D_DE: die Bundesregierung.
+D_EN: the federal government.
+LOESUNG: a - den Bundesrat. / the Bundesrat.
+
+=== FRAGE 91 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …
+FRAGE_EN: In Germany, a change of government in a federal state can affect federal politics. Governing becomes …
+A_DE: schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.
+A_EN: more difficult if the majority in the Bundestag changes as a result.
+B_DE: leichter, wenn dadurch neue Parteien in den Bundesrat kommen.
+B_EN: easier if new parties enter the Bundesrat as a result.
+C_DE: schwieriger, wenn dadurch die Mehrheit im Bundesrat verändert wird.
+C_EN: more difficult if the majority in the Bundesrat is changed as a result.
+D_DE: leichter, wenn es sich um ein reiches Bundesland handelt.
+D_EN: easier if it is a wealthy federal state.
+LOESUNG: c - schwieriger, wenn dadurch die Mehrheit im Bundesrat verändert wird. / more difficult if the majority in the Bundesrat is changed as a result.
+
+=== FRAGE 92 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung CSU in Deutschland?
+FRAGE_EN: What does the abbreviation CSU mean in Germany?
+A_DE: Christlich Sichere Union
+A_EN: Christian Secure Union
+B_DE: Christlich Süddeutsche Union
+B_EN: Christian South German Union
+C_DE: Christlich Sozialer Unternehmerverband
+C_EN: Christian Social Entrepreneurs' Association
+D_DE: Christlich Soziale Union
+D_EN: Christian Social Union
+LOESUNG: d - Christlich Soziale Union / Christian Social Union
+
+=== FRAGE 93 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Je mehr "Zweitstimmen" eine Partei bei einer Bundestagswahl bekommt, desto …
+FRAGE_EN: The more "second votes" a party receives in a federal election, the …
+A_DE: weniger Erststimmen kann sie haben.
+A_EN: fewer first votes it can have.
+B_DE: mehr Direktkandidaten der Partei ziehen ins Parlament ein.
+B_EN: more direct candidates of the party enter parliament.
+C_DE: größer ist das Risiko, eine Koalition bilden zu müssen.
+C_EN: greater the risk of having to form a coalition.
+D_DE: mehr Sitze erhält die Partei im Parlament.
+D_EN: more seats the party receives in parliament.
+LOESUNG: d - mehr Sitze erhält die Partei im Parlament. / more seats the party receives in parliament.
+
+=== FRAGE 94 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?
+FRAGE_EN: From what age may one take part in the election of the German Bundestag?
+A_DE: 16
+A_EN: 16
+B_DE: 18
+B_EN: 18
+C_DE: 21
+C_EN: 21
+D_DE: 23
+D_EN: 23
+LOESUNG: b - 18 / 18
+
+=== FRAGE 95 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was gilt für die meisten Kinder in Deutschland?
+FRAGE_EN: What applies to most children in Germany?
+A_DE: Wahlpflicht
+A_EN: compulsory voting
+B_DE: Schulpflicht
+B_EN: compulsory schooling
+C_DE: Schweigepflicht
+C_EN: duty of confidentiality
+D_DE: Religionspflicht
+D_EN: compulsory religion
+LOESUNG: b - Schulpflicht / compulsory schooling
+
+=== FRAGE 96 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie kann jemand, der den Holocaust leugnet, bestraft werden?
+FRAGE_EN: How can someone who denies the Holocaust be punished?
+A_DE: Kürzung sozialer Leistungen
+A_EN: reduction of social benefits
+B_DE: bis zu 100 Sozialstunden
+B_EN: up to 100 hours of community service
+C_DE: gar nicht, Holocaustleugnung ist erlaubt
+C_EN: not at all, Holocaust denial is allowed
+D_DE: mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe
+D_EN: with imprisonment of up to five years or a fine
+LOESUNG: d - mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe / with imprisonment of up to five years or a fine
+
+=== FRAGE 97 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist?
+FRAGE_EN: What do you automatically pay in Germany when you are permanently employed?
+A_DE: Sozialversicherung
+A_EN: social insurance
+B_DE: Sozialhilfe
+B_EN: social welfare
+C_DE: Kindergeld
+C_EN: child benefit
+D_DE: Wohngeld
+D_EN: housing benefit
+LOESUNG: a - Sozialversicherung / social insurance
+
+=== FRAGE 98 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
+FRAGE_EN: If members of the German Bundestag change their parliamentary group, …
+A_DE: dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.
+A_EN: they may no longer take part in the sessions of parliament.
+B_DE: kann die Regierung ihre Mehrheit verlieren.
+B_EN: the government can lose its majority.
+C_DE: muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben.
+C_EN: the Federal President must first give his/her consent.
+D_DE: dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen.
+D_EN: the voters of these members may vote again.
+LOESUNG: b - kann die Regierung ihre Mehrheit verlieren. / the government can lose its majority.
+
+=== FRAGE 99 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer bezahlt in Deutschland die Sozialversicherungen?
+FRAGE_EN: Who pays for social insurance in Germany?
+A_DE: Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer
+A_EN: employers and employees
+B_DE: nur Arbeitnehmerinnen/Arbeitnehmer
+B_EN: only employees
+C_DE: alle Staatsangehörigen
+C_EN: all citizens
+D_DE: nur Arbeitgeberinnen/Arbeitgeber
+D_EN: only employers
+LOESUNG: a - Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer / employers and employees
+
+=== FRAGE 100 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was gehört nicht zur gesetzlichen Sozialversicherung?
+FRAGE_EN: What is not part of statutory social insurance?
+A_DE: die Lebensversicherung
+A_EN: life insurance
+B_DE: die gesetzliche Rentenversicherung
+B_EN: statutory pension insurance
+C_DE: die Arbeitslosenversicherung
+C_EN: unemployment insurance
+D_DE: die Pflegeversicherung
+D_EN: long-term care insurance
+LOESUNG: a - die Lebensversicherung / life insurance
+
+=== FRAGE 101 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Gewerkschaften sind Interessenverbände der …
+FRAGE_EN: Trade unions are interest groups of …
+A_DE: Jugendlichen.
+A_EN: young people.
+B_DE: Arbeitnehmerinnen und Arbeitnehmer.
+B_EN: employees.
+C_DE: Rentnerinnen und Rentner.
+C_EN: pensioners.
+D_DE: Arbeitgeberinnen und Arbeitgeber.
+D_EN: employers.
+LOESUNG: b - Arbeitnehmerinnen und Arbeitnehmer. / employees.
+
+=== FRAGE 102 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem, wirtschaftlichem, kulturellem, geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem …
+FRAGE_EN: What can you be honored with in the Federal Republic of Germany if you have made a special achievement in the political, economic, cultural, intellectual, or social field? With the …
+A_DE: Bundesverdienstkreuz
+A_EN: Federal Cross of Merit (Bundesverdienstkreuz)
+B_DE: Bundesadler
+B_EN: Federal Eagle
+C_DE: Vaterländischen Verdienstorden
+C_EN: Patriotic Order of Merit
+D_DE: Ehrentitel "Held der Deutschen Demokratischen Republik"
+D_EN: honorary title "Hero of the German Democratic Republic"
+LOESUNG: a - Bundesverdienstkreuz / Federal Cross of Merit (Bundesverdienstkreuz)
+
+=== FRAGE 103 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was wird in Deutschland als "Ampelkoalition" bezeichnet? Die Zusammenarbeit …
+FRAGE_EN: What is referred to as a "traffic light coalition" in Germany? The cooperation …
+A_DE: der Bundestagsfraktionen von CDU und CSU
+A_EN: of the Bundestag groups of CDU and CSU
+B_DE: von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung
+B_EN: of SPD, FDP, and Alliance 90/The Greens in a government
+C_DE: von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung
+C_EN: of CSU, The Left, and Alliance 90/The Greens in a government
+D_DE: der Bundestagsfraktionen von CDU und SPD
+D_EN: of the Bundestag groups of CDU and SPD
+LOESUNG: b - von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung / of SPD, FDP, and Alliance 90/The Greens in a government
+
+=== FRAGE 104 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung sein?
+FRAGE_EN: A woman in Germany loses her job. What must not be the reason for this dismissal?
+A_DE: Die Frau ist lange krank und arbeitsunfähig.
+A_EN: The woman has been ill for a long time and is unable to work.
+B_DE: Die Frau kam oft zu spät zur Arbeit.
+B_EN: The woman was often late for work.
+C_DE: Die Frau erledigt private Sachen während der Arbeitszeit.
+C_EN: The woman takes care of private matters during working hours.
+D_DE: Die Frau bekommt ein Kind und ihr Chef weiß das.
+D_EN: The woman is having a baby and her boss knows it.
+LOESUNG: d - Die Frau bekommt ein Kind und ihr Chef weiß das. / The woman is having a baby and her boss knows it.
+
+=== FRAGE 105 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?
+FRAGE_EN: What is a task of election workers in Germany?
+A_DE: Sie helfen alten Menschen bei der Stimmabgabe in der Wahlkabine.
+A_EN: They help elderly people cast their vote in the voting booth.
+B_DE: Sie schreiben die Wahlbenachrichtigungen vor der Wahl.
+B_EN: They write the election notifications before the election.
+C_DE: Sie geben Zwischenergebnisse an die Medien weiter.
+C_EN: They pass on interim results to the media.
+D_DE: Sie zählen die Stimmen nach dem Ende der Wahl.
+D_EN: They count the votes after the end of the election.
+LOESUNG: d - Sie zählen die Stimmen nach dem Ende der Wahl. / They count the votes after the end of the election.
+
+=== FRAGE 106 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?
+FRAGE_EN: In Germany, volunteer election workers help with elections. What is one task of election workers?
+A_DE: Sie helfen Kindern und alten Menschen beim Wählen.
+A_EN: They help children and elderly people vote.
+B_DE: Sie schreiben Karten und Briefe mit der Angabe des Wahllokals.
+B_EN: They write cards and letters stating the polling station.
+C_DE: Sie geben Zwischenergebnisse an Journalisten weiter.
+C_EN: They pass on interim results to journalists.
+D_DE: Sie zählen die Stimmen nach dem Ende der Wahl.
+D_EN: They count the votes after the end of the election.
+LOESUNG: d - Sie zählen die Stimmen nach dem Ende der Wahl. / They count the votes after the end of the election.
+
+=== FRAGE 107 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Für wie viele Jahre wird der Bundestag in Deutschland gewählt?
+FRAGE_EN: For how many years is the Bundestag elected in Germany?
+A_DE: 2 Jahre
+A_EN: 2 years
+B_DE: 4 Jahre
+B_EN: 4 years
+C_DE: 6 Jahre
+C_EN: 6 years
+D_DE: 8 Jahre
+D_EN: 8 years
+LOESUNG: b - 4 Jahre / 4 years
+
+=== FRAGE 108 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …
+FRAGE_EN: In a federal election in Germany, everyone may vote who …
+A_DE: in der Bundesrepublik Deutschland wohnt und wählen möchte.
+A_EN: lives in the Federal Republic of Germany and wants to vote.
+B_DE: Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.
+B_EN: is a citizen of the Federal Republic of Germany and is at least 18 years old.
+C_DE: seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt.
+C_EN: has lived in the Federal Republic of Germany for at least 3 years.
+D_DE: Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist.
+D_EN: is a citizen of the Federal Republic of Germany and is at least 21 years old.
+LOESUNG: b - Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist. / is a citizen of the Federal Republic of Germany and is at least 18 years old.
+
+=== FRAGE 109 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie oft gibt es normalerweise Bundestagswahlen in Deutschland?
+FRAGE_EN: How often are there normally federal elections in Germany?
+A_DE: alle drei Jahre
+A_EN: every three years
+B_DE: alle vier Jahre
+B_EN: every four years
+C_DE: alle fünf Jahre
+C_EN: every five years
+D_DE: alle sechs Jahre
+D_EN: every six years
+LOESUNG: b - alle vier Jahre / every four years
+
+=== FRAGE 110 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Für wie viele Jahre wird der Bundestag in Deutschland gewählt?
+FRAGE_EN: For how many years is the Bundestag elected in Germany?
+A_DE: 2 Jahre
+A_EN: 2 years
+B_DE: 3 Jahre
+B_EN: 3 years
+C_DE: 4 Jahre
+C_EN: 4 years
+D_DE: 5 Jahre
+D_EN: 5 years
+LOESUNG: c - 4 Jahre / 4 years
+
+=== FRAGE 111 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Handlungen mit Bezug auf den Staat Israel sind in Deutschland verboten?
+FRAGE_EN: Which actions relating to the State of Israel are prohibited in Germany?
+A_DE: die Politik Israels öffentlich kritisieren
+A_EN: publicly criticizing Israel's policies
+B_DE: das Aufhängen einer israelischen Flagge auf dem Privatgrundstück
+B_EN: hanging an Israeli flag on private property
+C_DE: eine Diskussion über die Politik Israels
+C_EN: a discussion about Israel's policies
+D_DE: der öffentliche Aufruf zur Vernichtung Israels
+D_EN: the public call for the destruction of Israel
+LOESUNG: d - der öffentliche Aufruf zur Vernichtung Israels / the public call for the destruction of Israel
+
+=== FRAGE 112 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Wahlen in Deutschland sind …
+FRAGE_EN: Elections in Germany are …
+A_DE: speziell.
+A_EN: special.
+B_DE: geheim.
+B_EN: secret.
+C_DE: berufsbezogen.
+C_EN: profession-related.
+D_DE: geschlechtsabhängig.
+D_EN: gender-dependent.
+LOESUNG: b - geheim. / secret.
+
+=== FRAGE 113 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wahlen in Deutschland gewinnt die Partei, die …
+FRAGE_EN: Elections in Germany are won by the party that …
+A_DE: die meisten Stimmen bekommt.
+A_EN: receives the most votes.
+B_DE: die meisten Männer mehrheitlich gewählt haben.
+B_EN: was elected by the majority of men.
+C_DE: die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat.
+C_EN: received the most votes among workers.
+D_DE: die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat.
+D_EN: received the most first votes for its chancellor candidate.
+LOESUNG: a - die meisten Stimmen bekommt. / receives the most votes.
+
+=== FRAGE 114 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: An demokratischen Wahlen in Deutschland teilzunehmen ist …
+FRAGE_EN: Taking part in democratic elections in Germany is …
+A_DE: eine Pflicht.
+A_EN: a duty.
+B_DE: ein Recht.
+B_EN: a right.
+C_DE: ein Zwang.
+C_EN: a compulsion.
+D_DE: eine Last.
+D_EN: a burden.
+LOESUNG: b - ein Recht. / a right.
+
+=== FRAGE 115 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet "aktives Wahlrecht" in Deutschland?
+FRAGE_EN: What does "active suffrage" (aktives Wahlrecht) mean in Germany?
+A_DE: Man kann gewählt werden.
+A_EN: You can be elected.
+B_DE: Man muss wählen gehen.
+B_EN: You must go and vote.
+C_DE: Man kann wählen.
+C_EN: You can vote.
+D_DE: Man muss zur Auszählung der Stimmen gehen.
+D_EN: You must attend the counting of votes.
+LOESUNG: c - Man kann wählen. / You can vote.
+
+=== FRAGE 116 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das …
+FRAGE_EN: If you are allowed to vote in a federal election in Germany, this is called …
+A_DE: aktive Wahlkampagne.
+A_EN: active election campaign.
+B_DE: aktives Wahlverfahren.
+B_EN: active election procedure.
+C_DE: aktiver Wahlkampf.
+C_EN: active electioneering.
+D_DE: aktives Wahlrecht.
+D_EN: active suffrage (aktives Wahlrecht).
+LOESUNG: d - aktives Wahlrecht. / active suffrage (aktives Wahlrecht).
+
+=== FRAGE 117 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?
+FRAGE_EN: What percentage of second votes must parties receive at minimum in order to be elected into the German Bundestag?
+A_DE: 3%
+A_EN: 3%
+B_DE: 4%
+B_EN: 4%
+C_DE: 5%
+C_EN: 5%
+D_DE: 6%
+D_EN: 6%
+LOESUNG: c - 5% / 5%
+
+=== FRAGE 118 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?
+FRAGE_EN: Who may become a member of the roughly 40 Jewish Makkabi sports clubs?
+A_DE: nur Deutsche
+A_EN: only Germans
+B_DE: nur Israelis
+B_EN: only Israelis
+C_DE: nur religiöse Menschen
+C_EN: only religious people
+D_DE: alle Menschen
+D_EN: all people
+LOESUNG: d - alle Menschen / all people
+
+=== FRAGE 119 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wahlen in Deutschland sind frei. Was bedeutet das?
+FRAGE_EN: Elections in Germany are free. What does that mean?
+A_DE: Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen.
+A_EN: All convicted criminals are not allowed to vote.
+B_DE: Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben.
+B_EN: If I want to go and vote, my employer must give me time off.
+C_DE: Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.
+C_EN: Every person can decide without compulsion whether they want to vote and whom they want to vote for.
+D_DE: Ich kann frei entscheiden, wo ich wählen gehen möchte.
+D_EN: I can freely decide where I want to go to vote.
+LOESUNG: c - Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte. / Every person can decide without compulsion whether they want to vote and whom they want to vote for.
+
+=== FRAGE 120 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Das Wahlsystem in Deutschland ist ein …
+FRAGE_EN: The electoral system in Germany is a …
+A_DE: Zensuswahlrecht.
+A_EN: census suffrage.
+B_DE: Dreiklassenwahlrecht.
+B_EN: three-class franchise.
+C_DE: Mehrheits- und Verhältniswahlrecht.
+C_EN: majority and proportional representation system.
+D_DE: allgemeines Männerwahlrecht.
+D_EN: universal male suffrage.
+LOESUNG: c - Mehrheits- und Verhältniswahlrecht. / majority and proportional representation system.
+
+=== FRAGE 121 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt …
+FRAGE_EN: A party wants to enter the German Bundestag. But it must have a minimum share of voter votes. This is called the …
+A_DE: 5%-Hürde.
+A_EN: 5% threshold.
+B_DE: Zulassungsgrenze.
+B_EN: admission limit.
+C_DE: Basiswert.
+C_EN: base value.
+D_DE: Richtlinie.
+D_EN: guideline.
+LOESUNG: a - 5%-Hürde. / 5% threshold.
+
+=== FRAGE 122 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …
+FRAGE_EN: Which principle do elections in Germany follow? Elections in Germany are …
+A_DE: frei, gleich, geheim.
+A_EN: free, equal, secret.
+B_DE: offen, sicher, frei.
+B_EN: open, secure, free.
+C_DE: geschlossen, gleich, sicher.
+C_EN: closed, equal, secure.
+D_DE: sicher, offen, freiwillig.
+D_EN: secure, open, voluntary.
+LOESUNG: a - frei, gleich, geheim. / free, equal, secret.
+
+=== FRAGE 123 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist in Deutschland die "5%-Hürde"?
+FRAGE_EN: What is the "5% threshold" in Germany?
+A_DE: Abstimmungsregelung im Bundestag für kleine Parteien
+A_EN: voting rule in the Bundestag for small parties
+B_DE: Anwesenheitskontrolle im Bundestag für Abstimmungen
+B_EN: attendance check in the Bundestag for votes
+C_DE: Mindestanteil an Wählerstimmen, um ins Parlament zu kommen
+C_EN: minimum share of voter votes to enter parliament
+D_DE: Anwesenheitskontrolle im Bundesrat für Abstimmungen
+D_EN: attendance check in the Bundesrat for votes
+LOESUNG: c - Mindestanteil an Wählerstimmen, um ins Parlament zu kommen / minimum share of voter votes to enter parliament
+
+=== FRAGE 124 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundestagswahl in Deutschland ist die Wahl …
+FRAGE_EN: The federal election (Bundestagswahl) in Germany is the election …
+A_DE: der Bundeskanzlerin/des Bundeskanzlers.
+A_EN: of the Federal Chancellor.
+B_DE: der Parlamente der Länder.
+B_EN: of the parliaments of the states.
+C_DE: des Parlaments für Deutschland.
+C_EN: of the parliament for Germany.
+D_DE: der Bundespräsidentin/des Bundespräsidenten.
+D_EN: of the Federal President.
+LOESUNG: c - des Parlaments für Deutschland. / of the parliament for Germany.
+
+=== FRAGE 125 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, …
+FRAGE_EN: In a democracy, one function of regular elections is …
+A_DE: die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben.
+A_EN: to force citizens to cast their vote.
+B_DE: nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.
+B_EN: to enable a change of government according to the will of the majority of voters.
+C_DE: im Land bestehende Gesetze beizubehalten.
+C_EN: to keep the existing laws in the country.
+D_DE: den Armen mehr Macht zu geben.
+D_EN: to give the poor more power.
+LOESUNG: b - nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen. / to enable a change of government according to the will of the majority of voters.
+
+=== FRAGE 126 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
+FRAGE_EN: What do citizens eligible to vote in Germany receive before an election?
+A_DE: eine Wahlbenachrichtigung von der Gemeinde
+A_EN: an election notification from the municipality
+B_DE: eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten
+B_EN: a voting permit from the Federal President
+C_DE: eine Benachrichtigung von der Bundesversammlung
+C_EN: a notification from the Federal Assembly
+D_DE: eine Benachrichtigung vom Pfarramt
+D_EN: a notification from the parish office
+LOESUNG: a - eine Wahlbenachrichtigung von der Gemeinde / an election notification from the municipality
+
+=== FRAGE 127 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
+FRAGE_EN: Why is there a 5% threshold in the electoral law of the Federal Republic of Germany? It exists because …
+A_DE: die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben.
+A_EN: the programs of many small parties have a lot in common.
+B_DE: die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können.
+B_EN: citizens can lose their orientation with many small parties.
+C_DE: viele kleine Parteien die Regierungsbildung erschweren.
+C_EN: many small parties make forming a government more difficult.
+D_DE: die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen.
+D_EN: the small parties do not have enough money to pay the politicians.
+LOESUNG: c - viele kleine Parteien die Regierungsbildung erschweren. / many small parties make forming a government more difficult.
+
+=== FRAGE 128 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
+FRAGE_EN: Members of parliament elected by the citizens are called …
+A_DE: Abgeordnete.
+A_EN: deputies/members of parliament (Abgeordnete).
+B_DE: Kanzlerinnen/Kanzler.
+B_EN: chancellors.
+C_DE: Botschafterinnen/Botschafter.
+C_EN: ambassadors.
+D_DE: Ministerpräsidentinnen/Ministerpräsidenten.
+D_EN: minister presidents.
+LOESUNG: a - Abgeordnete. / deputies/members of parliament (Abgeordnete).
+
+=== FRAGE 129 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Vom Volk gewählt wird in Deutschland …
+FRAGE_EN: Elected by the people in Germany is/are …
+A_DE: die Bundeskanzlerin/der Bundeskanzler.
+A_EN: the Federal Chancellor.
+B_DE: die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes.
+B_EN: the Minister President of a federal state.
+C_DE: der Bundestag.
+C_EN: the Bundestag.
+D_DE: die Bundespräsidentin/der Bundespräsident.
+D_EN: the Federal President.
+LOESUNG: c - der Bundestag. / the Bundestag.
+
+=== FRAGE 130 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welcher Stimmzettel wäre bei einer Bundestagswahl gültig?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: Which ballot paper would be valid in a federal election?
+A_DE: Stimmzettel 1
+A_EN: Ballot paper 1
+B_DE: Stimmzettel 2
+B_EN: Ballot paper 2
+C_DE: Stimmzettel 3
+C_EN: Ballot paper 3
+D_DE: Stimmzettel 4
+D_EN: Ballot paper 4
+LOESUNG: a - Stimmzettel 1 / Ballot paper 1
+
+=== FRAGE 131 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
+FRAGE_EN: In Germany, a mayor is …
+A_DE: die Leiterin/der Leiter einer Schule.
+A_EN: the head of a school.
+B_DE: die Chefin/der Chef einer Bank.
+B_EN: the head of a bank.
+C_DE: das Oberhaupt einer Gemeinde.
+C_EN: the head of a municipality.
+D_DE: die/der Vorsitzende einer Partei.
+D_EN: the chairperson of a party.
+LOESUNG: c - das Oberhaupt einer Gemeinde. / the head of a municipality.
+
+=== FRAGE 132 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?
+FRAGE_EN: Many people in Germany work voluntarily (ehrenamtlich) in their free time. What does that mean?
+A_DE: Sie arbeiten als Soldatinnen/Soldaten.
+A_EN: They work as soldiers.
+B_DE: Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.
+B_EN: They work voluntarily and unpaid in clubs and associations.
+C_DE: Sie arbeiten in der Bundesregierung.
+C_EN: They work in the federal government.
+D_DE: Sie arbeiten in einem Krankenhaus und verdienen dabei Geld.
+D_EN: They work in a hospital and earn money doing so.
+LOESUNG: b - Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden. / They work voluntarily and unpaid in clubs and associations.
+
+=== FRAGE 133 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?
+FRAGE_EN: What is allowed in federal and state elections in Germany?
+A_DE: Der Ehemann wählt für seine Frau mit.
+A_EN: The husband votes on behalf of his wife.
+B_DE: Man kann durch Briefwahl seine Stimme abgeben.
+B_EN: You can cast your vote by postal vote.
+C_DE: Man kann am Wahltag telefonisch seine Stimme abgeben.
+C_EN: You can cast your vote by telephone on election day.
+D_DE: Kinder ab dem Alter von 14 Jahren dürfen wählen.
+D_EN: Children from the age of 14 are allowed to vote.
+LOESUNG: b - Man kann durch Briefwahl seine Stimme abgeben. / You can cast your vote by postal vote.
+
+=== FRAGE 134 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren. Was können Sie machen, um die Buslinie zu erhalten?
+FRAGE_EN: The bus line you always take to work is going to be abolished. What can you do to keep the bus line?
+A_DE: Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.
+A_EN: I take part in a citizens' initiative for keeping the bus line or found an initiative myself.
+B_DE: Ich werde Mitglied in einem Sportverein und trainiere Radfahren.
+B_EN: I become a member of a sports club and train cycling.
+C_DE: Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe.
+C_EN: I turn to the tax office because as a taxpayer I have a right to the bus line.
+D_DE: Ich schreibe einen Brief an das Forstamt der Gemeinde.
+D_EN: I write a letter to the municipality's forestry office.
+LOESUNG: a - Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative. / I take part in a citizens' initiative for keeping the bus line or found an initiative myself.
+
+=== FRAGE 135 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wen vertreten die Gewerkschaften in Deutschland?
+FRAGE_EN: Whom do the trade unions represent in Germany?
+A_DE: große Unternehmen
+A_EN: large companies
+B_DE: kleine Unternehmen
+B_EN: small companies
+C_DE: Selbstständige
+C_EN: the self-employed
+D_DE: Arbeitnehmerinnen und Arbeitnehmer
+D_EN: employees
+LOESUNG: d - Arbeitnehmerinnen und Arbeitnehmer / employees
+
+=== FRAGE 136 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Sie gehen in Deutschland zum Arbeitsgericht bei …
+FRAGE_EN: In Germany, you go to the labor court in the case of …
+A_DE: falscher Nebenkostenabrechnung.
+A_EN: an incorrect utility bill.
+B_DE: ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.
+B_EN: unjustified dismissal by your boss.
+C_DE: Problemen mit den Nachbarinnen/Nachbarn.
+C_EN: problems with the neighbors.
+D_DE: Schwierigkeiten nach einem Verkehrsunfall.
+D_EN: difficulties after a traffic accident.
+LOESUNG: b - ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef. / unjustified dismissal by your boss.
+
+=== FRAGE 137 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?
+FRAGE_EN: Which court is responsible for conflicts in the world of work in Germany?
+A_DE: das Familiengericht
+A_EN: the family court
+B_DE: das Strafgericht
+B_EN: the criminal court
+C_DE: das Arbeitsgericht
+C_EN: the labor court
+D_DE: das Amtsgericht
+D_EN: the local court
+LOESUNG: c - das Arbeitsgericht / the labor court
+
+=== FRAGE 138 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?
+FRAGE_EN: What can I do in Germany if my employer has wrongfully dismissed me?
+A_DE: weiterarbeiten und freundlich zur Chefin/zum Chef sein
+A_EN: keep working and be friendly to the boss
+B_DE: ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen
+B_EN: conduct a dunning procedure against the employer
+C_DE: Kündigungsschutzklage erheben
+C_EN: file an unfair dismissal claim (Kündigungsschutzklage)
+D_DE: die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen
+D_EN: report the employer to the police
+LOESUNG: c - Kündigungsschutzklage erheben / file an unfair dismissal claim (Kündigungsschutzklage)
+
+=== FRAGE 139 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …
+FRAGE_EN: When does a court trial take place in Germany? When someone …
+A_DE: zu einer anderen Religion übertritt.
+A_EN: converts to another religion.
+B_DE: eine Straftat begangen hat und angeklagt wird.
+B_EN: has committed a criminal offense and is charged.
+C_DE: eine andere Meinung als die der Regierung vertritt.
+C_EN: holds a different opinion from that of the government.
+D_DE: sein Auto falsch geparkt hat und es abgeschleppt wird.
+D_EN: has parked their car incorrectly and it is towed away.
+LOESUNG: b - eine Straftat begangen hat und angeklagt wird. / has committed a criminal offense and is charged.
+
+=== FRAGE 140 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
+FRAGE_EN: What does a lay judge (Schöffin/Schöffe) do in Germany? He/she …
+A_DE: entscheidet mit Richterinnen/Richtern über Schuld und Strafe.
+A_EN: decides together with judges on guilt and punishment.
+B_DE: gibt Bürgerinnen/Bürgern rechtlichen Rat.
+B_EN: gives citizens legal advice.
+C_DE: stellt Urkunden aus.
+C_EN: issues documents/certificates.
+D_DE: verteidigt die Angeklagte/den Angeklagten.
+D_EN: defends the accused.
+LOESUNG: a - entscheidet mit Richterinnen/Richtern über Schuld und Strafe. / decides together with judges on guilt and punishment.
+
+=== FRAGE 141 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?
+FRAGE_EN: Who advises people on legal questions in Germany and represents them in court?
+A_DE: eine Rechtsanwältin/ein Rechtsanwalt
+A_EN: a lawyer
+B_DE: eine Richterin/ein Richter
+B_EN: a judge
+C_DE: eine Schöffin/ein Schöffe
+C_EN: a lay judge
+D_DE: eine Staatsanwältin/ein Staatsanwalt
+D_EN: a public prosecutor
+LOESUNG: a - eine Rechtsanwältin/ein Rechtsanwalt / a lawyer
+
+=== FRAGE 142 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
+FRAGE_EN: What is the main task of a judge in Germany? A judge …
+A_DE: vertritt Bürgerinnen und Bürger vor einem Gericht.
+A_EN: represents citizens before a court.
+B_DE: arbeitet an einem Gericht und spricht Urteile.
+B_EN: works at a court and pronounces judgments.
+C_DE: ändert Gesetze.
+C_EN: changes laws.
+D_DE: betreut Jugendliche vor Gericht.
+D_EN: looks after young people in court.
+LOESUNG: b - arbeitet an einem Gericht und spricht Urteile. / works at a court and pronounces judgments.
+
+=== FRAGE 143 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Richterin/ein Richter in Deutschland gehört zur …
+FRAGE_EN: A judge in Germany belongs to the …
+A_DE: Judikative.
+A_EN: judiciary.
+B_DE: Exekutive.
+B_EN: executive.
+C_DE: Operative.
+C_EN: operative.
+D_DE: Legislative.
+D_EN: legislative.
+LOESUNG: a - Judikative. / judiciary.
+
+=== FRAGE 144 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Richterin/ein Richter gehört in Deutschland zur …
+FRAGE_EN: In Germany, a judge belongs to the …
+A_DE: vollziehenden Gewalt.
+A_EN: executive power.
+B_DE: rechtsprechenden Gewalt.
+B_EN: judicial power.
+C_DE: planenden Gewalt.
+C_EN: planning power.
+D_DE: gesetzgebenden Gewalt.
+D_EN: legislative power.
+LOESUNG: b - rechtsprechenden Gewalt. / judicial power.
+
+=== FRAGE 145 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …
+FRAGE_EN: In Germany, state power is divided. For which state power does a judge work? For the …
+A_DE: Judikative
+A_EN: judiciary
+B_DE: Exekutive
+B_EN: executive
+C_DE: Presse
+C_EN: press
+D_DE: Legislative
+D_EN: legislative
+LOESUNG: a - Judikative / judiciary
+
+=== FRAGE 146 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie nennt man in Deutschland ein Verfahren vor einem Gericht?
+FRAGE_EN: What do you call proceedings before a court in Germany?
+A_DE: Programm
+A_EN: program
+B_DE: Prozedur
+B_EN: procedure
+C_DE: Protokoll
+C_EN: protocol
+D_DE: Prozess
+D_EN: trial (Prozess)
+LOESUNG: d - Prozess / trial (Prozess)
+
+=== FRAGE 147 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
+FRAGE_EN: What is the work of a judge in Germany?
+A_DE: Deutschland regieren
+A_EN: governing Germany
+B_DE: Recht sprechen
+B_EN: administering justice (pronouncing judgments)
+C_DE: Pläne erstellen
+C_EN: drawing up plans
+D_DE: Gesetze erlassen
+D_EN: enacting laws
+LOESUNG: b - Recht sprechen / administering justice (pronouncing judgments)
+
+=== FRAGE 148 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist eine Aufgabe der Polizei in Deutschland?
+FRAGE_EN: What is a task of the police in Germany?
+A_DE: das Land zu verteidigen
+A_EN: to defend the country
+B_DE: die Bürgerinnen und Bürger abzuhören
+B_EN: to wiretap the citizens
+C_DE: die Gesetze zu beschließen
+C_EN: to pass the laws
+D_DE: die Einhaltung von Gesetzen zu überwachen
+D_EN: to monitor compliance with laws
+LOESUNG: d - die Einhaltung von Gesetzen zu überwachen / to monitor compliance with laws
+
+=== FRAGE 149 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist ein Beispiel für antisemitisches Verhalten?
+FRAGE_EN: What is an example of anti-Semitic behavior?
+A_DE: ein jüdisches Fest besuchen
+A_EN: attending a Jewish festival
+B_DE: die israelische Regierung kritisieren
+B_EN: criticizing the Israeli government
+C_DE: den Holocaust leugnen
+C_EN: denying the Holocaust
+D_DE: gegen Juden Fußball spielen.
+D_EN: playing football against Jews.
+LOESUNG: c - den Holocaust leugnen / denying the Holocaust
+
+=== FRAGE 150 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
+FRAGE_EN: A court lay judge (Gerichtsschöffin/Gerichtsschöffe) in Germany is …
+A_DE: die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.
+A_EN: the deputy of the head of the city.
+B_DE: eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.
+B_EN: an honorary (volunteer) judge.
+C_DE: ein Mitglied eines Gemeinderats.
+C_EN: a member of a municipal council.
+D_DE: eine Person, die Jura studiert hat.
+D_EN: a person who has studied law.
+LOESUNG: b - eine ehrenamtliche Richterin/ein ehrenamtlicher Richter. / an honorary (volunteer) judge.
+
+=== FRAGE 151 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer baute die Mauer in Berlin?
+FRAGE_EN: Who built the Wall in Berlin?
+A_DE: Großbritannien
+A_EN: Great Britain
+B_DE: die DDR
+B_EN: the GDR
+C_DE: die Bundesrepublik Deutschland
+C_EN: the Federal Republic of Germany
+D_DE: die USA
+D_EN: the USA
+LOESUNG: b - die DDR / the GDR
+
+=== FRAGE 152 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?
+FRAGE_EN: When were the National Socialists with Adolf Hitler in power in Germany?
+A_DE: 1918 bis 1923
+A_EN: 1918 to 1923
+B_DE: 1932 bis 1950
+B_EN: 1932 to 1950
+C_DE: 1933 bis 1945
+C_EN: 1933 to 1945
+D_DE: 1945 bis 1989
+D_EN: 1945 to 1989
+LOESUNG: c - 1933 bis 1945 / 1933 to 1945
+
+=== FRAGE 153 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was war am 8. Mai 1945?
+FRAGE_EN: What happened on 8 May 1945?
+A_DE: Tod Adolf Hitlers
+A_EN: death of Adolf Hitler
+B_DE: Beginn des Berliner Mauerbaus
+B_EN: beginning of the construction of the Berlin Wall
+C_DE: Wahl von Konrad Adenauer zum Bundeskanzler
+C_EN: election of Konrad Adenauer as Federal Chancellor
+D_DE: Ende des Zweiten Weltkriegs in Europa
+D_EN: end of the Second World War in Europe
+LOESUNG: d - Ende des Zweiten Weltkriegs in Europa / end of the Second World War in Europe
+
+=== FRAGE 154 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann war der Zweite Weltkrieg zu Ende?
+FRAGE_EN: When did the Second World War end?
+A_DE: 1933
+A_EN: 1933
+B_DE: 1945
+B_EN: 1945
+C_DE: 1949
+C_EN: 1949
+D_DE: 1961
+D_EN: 1961
+LOESUNG: b - 1945 / 1945
+
+=== FRAGE 155 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann waren die Nationalsozialisten in Deutschland an der Macht?
+FRAGE_EN: When were the National Socialists in power in Germany?
+A_DE: 1888 bis 1918
+A_EN: 1888 to 1918
+B_DE: 1921 bis 1934
+B_EN: 1921 to 1934
+C_DE: 1933 bis 1945
+C_EN: 1933 to 1945
+D_DE: 1949 bis 1963
+D_EN: 1949 to 1963
+LOESUNG: c - 1933 bis 1945 / 1933 to 1945
+
+=== FRAGE 156 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem Jahr wurde Hitler Reichskanzler?
+FRAGE_EN: In which year did Hitler become Reich Chancellor?
+A_DE: 1923
+A_EN: 1923
+B_DE: 1927
+B_EN: 1927
+C_DE: 1933
+C_EN: 1933
+D_DE: 1936
+D_EN: 1936
+LOESUNG: c - 1933 / 1933
+
+=== FRAGE 157 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland …
+FRAGE_EN: In 1933, the National Socialists with Adolf Hitler established … in Germany.
+A_DE: eine Diktatur.
+A_EN: a dictatorship
+B_DE: einen demokratischen Staat.
+B_EN: a democratic state
+C_DE: eine Monarchie.
+C_EN: a monarchy
+D_DE: ein Fürstentum.
+D_EN: a principality
+LOESUNG: a - eine Diktatur. / a dictatorship
+
+=== FRAGE 158 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Das "Dritte Reich" war eine …
+FRAGE_EN: The "Third Reich" was a …
+A_DE: Diktatur.
+A_EN: dictatorship.
+B_DE: Demokratie.
+B_EN: democracy.
+C_DE: Monarchie.
+C_EN: monarchy.
+D_DE: Räterepublik.
+D_EN: council republic.
+LOESUNG: a - Diktatur. / dictatorship.
+
+=== FRAGE 159 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus?
+FRAGE_EN: What did not exist in Germany during the National Socialist era?
+A_DE: freie Wahlen
+A_EN: free elections
+B_DE: Pressezensur
+B_EN: press censorship
+C_DE: willkürliche Verhaftungen
+C_EN: arbitrary arrests
+D_DE: Verfolgung von Juden
+D_EN: persecution of Jews
+LOESUNG: a - freie Wahlen / free elections
+
+=== FRAGE 160 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welcher Krieg dauerte von 1939 bis 1945?
+FRAGE_EN: Which war lasted from 1939 to 1945?
+A_DE: der Erste Weltkrieg
+A_EN: the First World War
+B_DE: der Zweite Weltkrieg
+B_EN: the Second World War
+C_DE: der Vietnamkrieg
+C_EN: the Vietnam War
+D_DE: der Golfkrieg
+D_EN: the Gulf War
+LOESUNG: b - der Zweite Weltkrieg / the Second World War
+
+=== FRAGE 161 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was kennzeichnete den NS-Staat? Eine Politik …
+FRAGE_EN: What characterized the Nazi state? A policy …
+A_DE: des staatlichen Rassismus
+A_EN: of state racism
+B_DE: der Meinungsfreiheit
+B_EN: of freedom of opinion
+C_DE: der allgemeinen Religionsfreiheit
+C_EN: of general freedom of religion
+D_DE: der Entwicklung der Demokratie
+D_EN: of the development of democracy
+LOESUNG: a - des staatlichen Rassismus / of state racism
+
+=== FRAGE 162 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Claus Schenk Graf von Stauffenberg wurde bekannt durch …
+FRAGE_EN: Claus Schenk Graf von Stauffenberg became known for …
+A_DE: eine Goldmedaille bei den Olympischen Spielen 1936.
+A_EN: a gold medal at the 1936 Olympic Games.
+B_DE: den Bau des Reichstagsgebäudes.
+B_EN: the construction of the Reichstag building.
+C_DE: den Aufbau der Wehrmacht.
+C_EN: the build-up of the Wehrmacht.
+D_DE: das Attentat auf Hitler am 20. Juli 1944.
+D_EN: the assassination attempt on Hitler on 20 July 1944.
+LOESUNG: d - das Attentat auf Hitler am 20. Juli 1944. / the assassination attempt on Hitler on 20 July 1944.
+
+=== FRAGE 163 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?
+FRAGE_EN: In which year did the National Socialists destroy synagogues and Jewish shops in Germany?
+A_DE: 1925
+A_EN: 1925
+B_DE: 1930
+B_EN: 1930
+C_DE: 1938
+C_EN: 1938
+D_DE: 1945
+D_EN: 1945
+LOESUNG: c - 1938 / 1938
+
+=== FRAGE 164 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was passierte am 9. November 1938 in Deutschland?
+FRAGE_EN: What happened on 9 November 1938 in Germany?
+A_DE: Mit dem Angriff auf Polen beginnt der Zweite Weltkrieg.
+A_EN: The Second World War begins with the attack on Poland.
+B_DE: Die Nationalsozialisten verlieren eine Wahl und lösen den Reichstag auf.
+B_EN: The National Socialists lose an election and dissolve the Reichstag.
+C_DE: Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört.
+C_EN: Jewish shops and synagogues are destroyed by National Socialists and their supporters.
+D_DE: Hitler wird Reichspräsident und lässt alle Parteien verbieten.
+D_EN: Hitler becomes Reich President and has all parties banned.
+LOESUNG: c - Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört. / Jewish shops and synagogues are destroyed by National Socialists and their supporters.
+
+=== FRAGE 165 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?
+FRAGE_EN: What was the name of the first Federal Chancellor of the Federal Republic of Germany?
+A_DE: Konrad Adenauer
+A_EN: Konrad Adenauer
+B_DE: Kurt Georg Kiesinger
+B_EN: Kurt Georg Kiesinger
+C_DE: Helmut Schmidt
+C_EN: Helmut Schmidt
+D_DE: Willy Brandt
+D_EN: Willy Brandt
+LOESUNG: a - Konrad Adenauer / Konrad Adenauer
+
+=== FRAGE 166 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Bei welchen Demonstrationen in Deutschland riefen die Menschen "Wir sind das Volk"?
+FRAGE_EN: At which demonstrations in Germany did people shout "We are the people" ("Wir sind das Volk")?
+A_DE: beim Arbeiteraufstand 1953 in der DDR
+A_EN: at the workers' uprising in 1953 in the GDR
+B_DE: bei den Demonstrationen 1968 in der Bundesrepublik Deutschland
+B_EN: at the demonstrations in 1968 in the Federal Republic of Germany
+C_DE: bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland
+C_EN: at the anti-nuclear-power demonstrations in 1985 in the Federal Republic of Germany
+D_DE: bei den Montagsdemonstrationen 1989 in der DDR
+D_EN: at the Monday demonstrations in 1989 in the GDR
+LOESUNG: d - bei den Montagsdemonstrationen 1989 in der DDR / at the Monday demonstrations in 1989 in the GDR
+
+=== FRAGE 167 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als "Alliierte Besatzungsmächte" bezeichnet?
+FRAGE_EN: Which countries were referred to as "Allied occupying powers" in Germany after the Second World War?
+A_DE: Sowjetunion, Großbritannien, Polen, Schweden
+A_EN: Soviet Union, Great Britain, Poland, Sweden
+B_DE: Frankreich, Sowjetunion, Italien, Japan
+B_EN: France, Soviet Union, Italy, Japan
+C_DE: USA, Sowjetunion, Spanien, Portugal
+C_EN: USA, Soviet Union, Spain, Portugal
+D_DE: USA, Sowjetunion, Großbritannien, Frankreich
+D_EN: USA, Soviet Union, Great Britain, France
+LOESUNG: d - USA, Sowjetunion, Großbritannien, Frankreich / USA, Soviet Union, Great Britain, France
+
+=== FRAGE 168 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land war keine "Alliierte Besatzungsmacht" in Deutschland?
+FRAGE_EN: Which country was not an "Allied occupying power" in Germany?
+A_DE: USA
+A_EN: USA
+B_DE: Sowjetunion
+B_EN: Soviet Union
+C_DE: Frankreich
+C_EN: France
+D_DE: Japan
+D_EN: Japan
+LOESUNG: d - Japan / Japan
+
+=== FRAGE 169 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann wurde die Bundesrepublik Deutschland gegründet?
+FRAGE_EN: When was the Federal Republic of Germany founded?
+A_DE: 1939
+A_EN: 1939
+B_DE: 1945
+B_EN: 1945
+C_DE: 1949
+C_EN: 1949
+D_DE: 1951
+D_EN: 1951
+LOESUNG: c - 1949 / 1949
+
+=== FRAGE 170 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was gab es während der Zeit des Nationalsozialismus in Deutschland?
+FRAGE_EN: What existed during the National Socialist era in Germany?
+A_DE: das Verbot von Parteien
+A_EN: the banning of parties
+B_DE: das Recht zur freien Entfaltung der Persönlichkeit
+B_EN: the right to free development of personality
+C_DE: Pressefreiheit
+C_EN: freedom of the press
+D_DE: den Schutz der Menschenwürde
+D_EN: the protection of human dignity
+LOESUNG: a - das Verbot von Parteien / the banning of parties
+
+=== FRAGE 171 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Soziale Marktwirtschaft bedeutet, die Wirtschaft …
+FRAGE_EN: Social market economy means the economy …
+A_DE: steuert sich allein nach Angebot und Nachfrage.
+A_EN: regulates itself solely by supply and demand.
+B_DE: wird vom Staat geplant und gesteuert, Angebot und Nachfrage werden nicht berücksichtigt.
+B_EN: is planned and controlled by the state; supply and demand are not taken into account.
+C_DE: richtet sich nach der Nachfrage im Ausland.
+C_EN: is guided by demand from abroad.
+D_DE: richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich.
+D_EN: is guided by supply and demand, but the state ensures social balance.
+LOESUNG: d - richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich. / is guided by supply and demand, but the state ensures social balance.
+
+=== FRAGE 172 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welcher Besatzungszone wurde die DDR gegründet? In der …
+FRAGE_EN: In which occupation zone was the GDR founded? In the …
+A_DE: amerikanischen Besatzungszone
+A_EN: American occupation zone
+B_DE: französischen Besatzungszone
+B_EN: French occupation zone
+C_DE: britischen Besatzungszone
+C_EN: British occupation zone
+D_DE: sowjetischen Besatzungszone
+D_EN: Soviet occupation zone
+LOESUNG: d - sowjetischen Besatzungszone / Soviet occupation zone
+
+=== FRAGE 173 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundesrepublik Deutschland ist ein Gründungsmitglied …
+FRAGE_EN: The Federal Republic of Germany is a founding member …
+A_DE: des Nordatlantikpakts (NATO).
+A_EN: of the North Atlantic Pact (NATO).
+B_DE: der Vereinten Nationen (VN).
+B_EN: of the United Nations (UN).
+C_DE: der Europäischen Union (EU).
+C_EN: of the European Union (EU).
+D_DE: des Warschauer Pakts.
+D_EN: of the Warsaw Pact.
+LOESUNG: c - der Europäischen Union (EU). / of the European Union (EU).
+
+=== FRAGE 174 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann wurde die DDR gegründet?
+FRAGE_EN: When was the GDR founded?
+A_DE: 1947
+A_EN: 1947
+B_DE: 1949
+B_EN: 1949
+C_DE: 1953
+C_EN: 1953
+D_DE: 1956
+D_EN: 1956
+LOESUNG: b - 1949 / 1949
+
+=== FRAGE 175 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?
+FRAGE_EN: How many occupation zones were there in Germany after the Second World War?
+A_DE: 3
+A_EN: 3
+B_DE: 4
+B_EN: 4
+C_DE: 5
+C_EN: 5
+D_DE: 6
+D_EN: 6
+LOESUNG: b - 4 / 4
+
+=== FRAGE 176 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: How were the occupation zones of Germany distributed after 1945?
+A_DE: 1=Großbritannien, 2=Sowjetunion, 3=Frankreich, 4=USA
+A_EN: 1=Great Britain, 2=Soviet Union, 3=France, 4=USA
+B_DE: 1=Sowjetunion, 2=Großbritannien, 3=USA, 4=Frankreich
+B_EN: 1=Soviet Union, 2=Great Britain, 3=USA, 4=France
+C_DE: 1=Großbritannien, 2=Sowjetunion, 3=USA, 4=Frankreich
+C_EN: 1=Great Britain, 2=Soviet Union, 3=USA, 4=France
+D_DE: 1=Großbritannien, 2=USA, 3=Sowjetunion, 4=Frankreich
+D_EN: 1=Great Britain, 2=USA, 3=Soviet Union, 4=France
+LOESUNG: c - 1=Großbritannien, 2=Sowjetunion, 3=USA, 4=Frankreich / 1=Great Britain, 2=Soviet Union, 3=USA, 4=France
+
+=== FRAGE 177 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?
+FRAGE_EN: Which German city was divided into four sectors after the Second World War?
+A_DE: München
+A_EN: Munich
+B_DE: Berlin
+B_EN: Berlin
+C_DE: Dresden
+C_EN: Dresden
+D_DE: Frankfurt/Oder
+D_EN: Frankfurt/Oder
+LOESUNG: b - Berlin / Berlin
+
+=== FRAGE 178 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
+FRAGE_EN: From June 1948 to May 1949, the citizens of West Berlin were supplied by an airlift. Which circumstance was responsible for this?
+A_DE: Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger.
+A_EN: For France, supplying the West Berlin population by airplane was cheaper.
+B_DE: Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen.
+B_EN: The American soldiers were afraid of attacks during land transport.
+C_DE: Für Großbritannien war die Versorgung über die Luftbrücke schneller.
+C_EN: For Great Britain, supply via the airlift was faster.
+D_DE: Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege.
+D_EN: The Soviet Union interrupted all traffic by land.
+LOESUNG: d - Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege. / The Soviet Union interrupted all traffic by land.
+
+=== FRAGE 179 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie endete der Zweite Weltkrieg in Europa offiziell?
+FRAGE_EN: How did the Second World War in Europe officially end?
+A_DE: mit dem Tod Adolf Hitlers
+A_EN: with the death of Adolf Hitler
+B_DE: durch die bedingungslose Kapitulation Deutschlands
+B_EN: through the unconditional surrender of Germany
+C_DE: mit dem Rückzug der Deutschen aus den besetzten Gebieten
+C_EN: with the withdrawal of the Germans from the occupied territories
+D_DE: durch eine Revolution in Deutschland
+D_EN: through a revolution in Germany
+LOESUNG: b - durch die bedingungslose Kapitulation Deutschlands / through the unconditional surrender of Germany
+
+=== FRAGE 180 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Der erste Bundeskanzler der Bundesrepublik Deutschland war …
+FRAGE_EN: The first Federal Chancellor of the Federal Republic of Germany was …
+A_DE: Ludwig Erhard.
+A_EN: Ludwig Erhard.
+B_DE: Willy Brandt.
+B_EN: Willy Brandt.
+C_DE: Konrad Adenauer.
+C_EN: Konrad Adenauer.
+D_DE: Gerhard Schröder.
+D_EN: Gerhard Schröder.
+LOESUNG: c - Konrad Adenauer. / Konrad Adenauer.
+
+=== FRAGE 181 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: What did Willy Brandt want to express with his kneeling (Kniefall) in 1970 in the former Jewish ghetto in Warsaw?
+A_DE: Er hat sich den ehemaligen Alliierten unterworfen.
+A_EN: He submitted to the former Allies.
+B_DE: Er bat Polen und die polnischen Juden um Vergebung.
+B_EN: He asked Poland and the Polish Jews for forgiveness.
+C_DE: Er zeigte seine Demut vor dem Warschauer Pakt.
+C_EN: He showed his humility before the Warsaw Pact.
+D_DE: Er sprach ein Gebet am Grab des Unbekannten Soldaten.
+D_EN: He said a prayer at the Tomb of the Unknown Soldier.
+LOESUNG: b - Er bat Polen und die polnischen Juden um Vergebung. / He asked Poland and the Polish Jews for forgiveness.
+
+=== FRAGE 182 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie heißt das jüdische Gebetshaus?
+FRAGE_EN: What is the Jewish house of prayer called?
+A_DE: Basilika
+A_EN: basilica
+B_DE: Moschee
+B_EN: mosque
+C_DE: Synagoge
+C_EN: synagogue
+D_DE: Kirche
+D_EN: church
+LOESUNG: c - Synagoge / synagogue
+
+=== FRAGE 183 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann war in der Bundesrepublik Deutschland das "Wirtschaftswunder"?
+FRAGE_EN: When was the "economic miracle" (Wirtschaftswunder) in the Federal Republic of Germany?
+A_DE: 40er Jahre
+A_EN: 1940s
+B_DE: 50er Jahre
+B_EN: 1950s
+C_DE: 70er Jahre
+C_EN: 1970s
+D_DE: 80er Jahre
+D_EN: 1980s
+LOESUNG: b - 50er Jahre / 1950s
+
+=== FRAGE 184 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?
+FRAGE_EN: On which legal basis was the State of Israel founded?
+A_DE: eine Resolution der Vereinten Nationen
+A_EN: a resolution of the United Nations
+B_DE: ein Beschluss des Zionistenkongresses
+B_EN: a decision of the Zionist Congress
+C_DE: ein Vorschlag der Bundesregierung
+C_EN: a proposal of the German federal government
+D_DE: ein Vorschlag der UdSSR
+D_EN: a proposal of the USSR
+LOESUNG: a - eine Resolution der Vereinten Nationen / a resolution of the United Nations
+
+=== FRAGE 185 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wofür stand der Ausdruck "Eiserner Vorhang"? Für die Abschottung …
+FRAGE_EN: What did the expression "Iron Curtain" stand for? For the sealing-off …
+A_DE: des Warschauer Pakts gegen den Westen
+A_EN: of the Warsaw Pact against the West
+B_DE: Norddeutschlands gegen Süddeutschland
+B_EN: of Northern Germany against Southern Germany
+C_DE: Nazi-Deutschlands gegen die Alliierten
+C_EN: of Nazi Germany against the Allies
+D_DE: Europas gegen die USA
+D_EN: of Europe against the USA
+LOESUNG: a - des Warschauer Pakts gegen den Westen / of the Warsaw Pact against the West
+
+=== FRAGE 186 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?
+FRAGE_EN: In 1953 there was an uprising in the GDR which for a long time was commemorated by a public holiday in the Federal Republic of Germany. When was that?
+A_DE: 1. Mai
+A_EN: 1 May
+B_DE: 17. Juni
+B_EN: 17 June
+C_DE: 20. Juli
+C_EN: 20 July
+D_DE: 9. November
+D_EN: 9 November
+LOESUNG: b - 17. Juni / 17 June
+
+=== FRAGE 187 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?
+FRAGE_EN: Which German state had a black-red-gold flag with hammer, compass, and wreath of grain?
+A_DE: Preußen
+A_EN: Prussia
+B_DE: Bundesrepublik Deutschland
+B_EN: Federal Republic of Germany
+C_DE: "Drittes Reich"
+C_EN: "Third Reich"
+D_DE: DDR
+D_EN: GDR
+LOESUNG: d - DDR / GDR
+
+=== FRAGE 188 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem Jahr wurde die Mauer in Berlin gebaut?
+FRAGE_EN: In which year was the Wall built in Berlin?
+A_DE: 1953
+A_EN: 1953
+B_DE: 1956
+B_EN: 1956
+C_DE: 1959
+C_EN: 1959
+D_DE: 1961
+D_EN: 1961
+LOESUNG: d - 1961 / 1961
+
+=== FRAGE 189 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann baute die DDR die Mauer in Berlin?
+FRAGE_EN: When did the GDR build the Wall in Berlin?
+A_DE: 1919
+A_EN: 1919
+B_DE: 1933
+B_EN: 1933
+C_DE: 1961
+C_EN: 1961
+D_DE: 1990
+D_EN: 1990
+LOESUNG: c - 1961 / 1961
+
+=== FRAGE 190 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung DDR?
+FRAGE_EN: What does the abbreviation DDR (GDR) mean?
+A_DE: Dritter Deutscher Rundfunk
+A_EN: Third German Broadcasting
+B_DE: Die Deutsche Republik
+B_EN: The German Republic
+C_DE: Dritte Deutsche Republik
+C_EN: Third German Republic
+D_DE: Deutsche Demokratische Republik
+D_EN: German Democratic Republic
+LOESUNG: d - Deutsche Demokratische Republik / German Democratic Republic
+
+=== FRAGE 191 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann wurde die Mauer in Berlin für alle geöffnet?
+FRAGE_EN: When was the Wall in Berlin opened for everyone?
+A_DE: 1987
+A_EN: 1987
+B_DE: 1989
+B_EN: 1989
+C_DE: 1992
+C_EN: 1992
+D_DE: 1995
+D_EN: 1995
+LOESUNG: b - 1989 / 1989
+
+=== FRAGE 192 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
+FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
+A_DE: Brandenburg
+A_EN: Brandenburg
+B_DE: Bayern
+B_EN: Bavaria
+C_DE: Saarland
+C_EN: Saarland
+D_DE: Hessen
+D_EN: Hesse
+LOESUNG: a - Brandenburg / Brandenburg
+
+=== FRAGE 193 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Von 1961 bis 1989 war Berlin …
+FRAGE_EN: From 1961 to 1989, Berlin was …
+A_DE: ohne Bürgermeister.
+A_EN: without a mayor.
+B_DE: ein eigener Staat.
+B_EN: a separate state.
+C_DE: durch eine Mauer geteilt.
+C_EN: divided by a wall.
+D_DE: nur mit dem Flugzeug erreichbar.
+D_EN: only reachable by airplane.
+LOESUNG: c - durch eine Mauer geteilt. / divided by a wall.
+
+=== FRAGE 194 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Am 3. Oktober feiert man in Deutschland den Tag der Deutschen …
+FRAGE_EN: On 3 October, Germany celebrates the Day of German …
+A_DE: Einheit.
+A_EN: Unity.
+B_DE: Nation.
+B_EN: Nation.
+C_DE: Bundesländer.
+C_EN: Federal States.
+D_DE: Städte.
+D_EN: Cities.
+LOESUNG: a - Einheit. / Unity.
+
+=== FRAGE 195 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
+FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
+A_DE: Hessen
+A_EN: Hesse
+B_DE: Sachsen-Anhalt
+B_EN: Saxony-Anhalt
+C_DE: Nordrhein-Westfalen
+C_EN: North Rhine-Westphalia
+D_DE: Saarland
+D_EN: Saarland
+LOESUNG: b - Sachsen-Anhalt / Saxony-Anhalt
+
+=== FRAGE 196 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Warum nennt man die Zeit im Herbst 1989 in der DDR "Die Wende"? In dieser Zeit veränderte sich die DDR politisch …
+FRAGE_EN: Why is the period in autumn 1989 in the GDR called "Die Wende" (the turning point)? During this time, the GDR changed politically …
+A_DE: von einer Diktatur zur Demokratie.
+A_EN: from a dictatorship to a democracy.
+B_DE: von einer liberalen Marktwirtschaft zum Sozialismus.
+B_EN: from a liberal market economy to socialism.
+C_DE: von einer Monarchie zur Sozialdemokratie.
+C_EN: from a monarchy to social democracy.
+D_DE: von einem religiösen Staat zu einem kommunistischen Staat.
+D_EN: from a religious state to a communist state.
+LOESUNG: a - von einer Diktatur zur Demokratie. / from a dictatorship to a democracy.
+
+=== FRAGE 197 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
+FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
+A_DE: Thüringen
+A_EN: Thuringia
+B_DE: Hessen
+B_EN: Hesse
+C_DE: Bayern
+C_EN: Bavaria
+D_DE: Bremen
+D_EN: Bremen
+LOESUNG: a - Thüringen / Thuringia
+
+=== FRAGE 198 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
+FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
+A_DE: Bayern
+A_EN: Bavaria
+B_DE: Niedersachsen
+B_EN: Lower Saxony
+C_DE: Sachsen
+C_EN: Saxony
+D_DE: Baden-Württemberg
+D_EN: Baden-Württemberg
+LOESUNG: c - Sachsen / Saxony
+
+=== FRAGE 199 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Mit der Abkürzung "Stasi" meinte man in der DDR …
+FRAGE_EN: In the GDR, the abbreviation "Stasi" referred to …
+A_DE: das Parlament.
+A_EN: the parliament.
+B_DE: das Ministerium für Staatssicherheit.
+B_EN: the Ministry for State Security.
+C_DE: eine regierende Partei.
+C_EN: a governing party.
+D_DE: das Ministerium für Volksbildung.
+D_EN: the Ministry of Public Education.
+LOESUNG: b - das Ministerium für Staatssicherheit. / the Ministry for State Security.
+
+=== FRAGE 200 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
+FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
+A_DE: Hessen
+A_EN: Hesse
+B_DE: Schleswig-Holstein
+B_EN: Schleswig-Holstein
+C_DE: Mecklenburg-Vorpommern
+C_EN: Mecklenburg-Western Pomerania
+D_DE: Saarland
+D_EN: Saarland
+LOESUNG: c - Mecklenburg-Vorpommern / Mecklenburg-Western Pomerania
+
+=== FRAGE 201 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten?
+FRAGE_EN: Which of the following lists contains only federal states that belonged to the territory of the former GDR?
+A_DE: Niedersachsen, Nordrhein-Westfalen, Hessen, Schleswig-Holstein, Brandenburg
+A_EN: Lower Saxony, North Rhine-Westphalia, Hesse, Schleswig-Holstein, Brandenburg
+B_DE: Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen
+B_EN: Mecklenburg-Western Pomerania, Brandenburg, Saxony, Saxony-Anhalt, Thuringia
+C_DE: Bayern, Baden-Württemberg, Rheinland-Pfalz, Thüringen, Sachsen
+C_EN: Bavaria, Baden-Württemberg, Rhineland-Palatinate, Thuringia, Saxony
+D_DE: Sachsen, Thüringen, Hessen, Niedersachen, Brandenburg
+D_EN: Saxony, Thuringia, Hesse, Lower Saxony, Brandenburg
+LOESUNG: b - Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen / Mecklenburg-Western Pomerania, Brandenburg, Saxony, Saxony-Anhalt, Thuringia
+
+=== FRAGE 202 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Zu wem gehörte die DDR im "Kalten Krieg"?
+FRAGE_EN: To whom did the GDR belong during the "Cold War"?
+A_DE: zu den Westmächten
+A_EN: to the Western powers
+B_DE: zum Warschauer Pakt
+B_EN: to the Warsaw Pact
+C_DE: zur NATO
+C_EN: to NATO
+D_DE: zu den blockfreien Staaten
+D_EN: to the non-aligned states
+LOESUNG: b - zum Warschauer Pakt / to the Warsaw Pact
+
+=== FRAGE 203 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie hieß das Wirtschaftssystem der DDR?
+FRAGE_EN: What was the economic system of the GDR called?
+A_DE: Marktwirtschaft
+A_EN: market economy
+B_DE: Planwirtschaft
+B_EN: planned economy
+C_DE: Angebot und Nachfrage
+C_EN: supply and demand
+D_DE: Kapitalismus
+D_EN: capitalism
+LOESUNG: b - Planwirtschaft / planned economy
+
+=== FRAGE 204 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?
+FRAGE_EN: How did the Federal Republic of Germany and the GDR become one state?
+A_DE: Die Bundesrepublik hat die DDR besetzt.
+A_EN: The Federal Republic occupied the GDR.
+B_DE: Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.
+B_EN: Today's five eastern federal states acceded to the Federal Republic of Germany.
+C_DE: Die westlichen Bundesländer sind der DDR beigetreten.
+C_EN: The western federal states acceded to the GDR.
+D_DE: Die DDR hat die Bundesrepublik Deutschland besetzt.
+D_EN: The GDR occupied the Federal Republic of Germany.
+LOESUNG: b - Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten. / Today's five eastern federal states acceded to the Federal Republic of Germany.
+
+=== FRAGE 205 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch …
+FRAGE_EN: With the accession of the GDR to the Federal Republic of Germany, the new federal states now also belong …
+A_DE: zur Europäischen Union.
+A_EN: to the European Union.
+B_DE: zum Warschauer Pakt.
+B_EN: to the Warsaw Pact.
+C_DE: zur OPEC.
+C_EN: to OPEC.
+D_DE: zur Europäischen Verteidigungsgemeinschaft.
+D_EN: to the European Defence Community.
+LOESUNG: a - zur Europäischen Union. / to the European Union.
+
+=== FRAGE 206 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Woran erinnern die sogenannten "Stolpersteine" in Deutschland?
+FRAGE_EN: What do the so-called "Stolpersteine" (stumbling stones) in Germany commemorate?
+A_DE: an berühmte deutsche Politikerinnen und Politiker
+A_EN: famous German politicians
+B_DE: an die Opfer des Nationalsozialismus
+B_EN: the victims of National Socialism
+C_DE: an Verkehrstote
+C_EN: traffic fatalities
+D_DE: an bekannte jüdische Musiker
+D_EN: well-known Jewish musicians
+LOESUNG: b - an die Opfer des Nationalsozialismus / the victims of National Socialism
+
+=== FRAGE 207 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem Militärbündnis war die DDR Mitglied?
+FRAGE_EN: Of which military alliance was the GDR a member?
+A_DE: in der NATO
+A_EN: NATO
+B_DE: im Rheinbund
+B_EN: the Confederation of the Rhine
+C_DE: im Warschauer Pakt
+C_EN: the Warsaw Pact
+D_DE: im Europabündnis
+D_EN: the European Alliance
+LOESUNG: c - im Warschauer Pakt / the Warsaw Pact
+
+=== FRAGE 208 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was war die "Stasi"?
+FRAGE_EN: What was the "Stasi"?
+A_DE: der Geheimdienst im "Dritten Reich"
+A_EN: the secret service in the "Third Reich"
+B_DE: eine berühmte deutsche Gedenkstätte
+B_EN: a famous German memorial
+C_DE: der Geheimdienst der DDR
+C_EN: the secret service of the GDR
+D_DE: ein deutscher Sportverein während des Zweiten Weltkrieges
+D_EN: a German sports club during the Second World War
+LOESUNG: c - der Geheimdienst der DDR / the secret service of the GDR
+
+=== FRAGE 209 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches war das Wappen der Deutschen Demokratischen Republik?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: Which was the coat of arms of the German Democratic Republic?
+A_DE: Bild 1
+A_EN: Image 1
+B_DE: Bild 2
+B_EN: Image 2
+C_DE: Bild 3
+C_EN: Image 3
+D_DE: Bild 4
+D_EN: Image 4
+LOESUNG: d - Bild 4 / Image 4
+
+=== FRAGE 210 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ereignete sich am 17. Juni 1953 in der DDR?
+FRAGE_EN: What happened on 17 June 1953 in the GDR?
+A_DE: der feierliche Beitritt zum Warschauer Pakt
+A_EN: the ceremonial accession to the Warsaw Pact
+B_DE: landesweite Streiks und ein Volksaufstand
+B_EN: nationwide strikes and a popular uprising
+C_DE: der 1. SED-Parteitag
+C_EN: the 1st SED party congress
+D_DE: der erste Besuch Fidel Castros
+D_EN: the first visit of Fidel Castro
+LOESUNG: b - landesweite Streiks und ein Volksaufstand / nationwide strikes and a popular uprising
+
+=== FRAGE 211 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welcher Politiker steht für die "Ostverträge"?
+FRAGE_EN: Which politician stands for the "Ostverträge" (Eastern Treaties)?
+A_DE: Helmut Kohl
+A_EN: Helmut Kohl
+B_DE: Willy Brandt
+B_EN: Willy Brandt
+C_DE: Michail Gorbatschow
+C_EN: Mikhail Gorbachev
+D_DE: Ludwig Erhard
+D_EN: Ludwig Erhard
+LOESUNG: b - Willy Brandt / Willy Brandt
+
+=== FRAGE 212 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie heißt Deutschland mit vollem Namen?
+FRAGE_EN: What is Germany's full name?
+A_DE: Bundesstaat Deutschland
+A_EN: Federal State of Germany
+B_DE: Bundesländer Deutschland
+B_EN: Federal States of Germany
+C_DE: Bundesrepublik Deutschland
+C_EN: Federal Republic of Germany
+D_DE: Bundesbezirk Deutschland
+D_EN: Federal District of Germany
+LOESUNG: c - Bundesrepublik Deutschland / Federal Republic of Germany
+
+=== FRAGE 213 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viele Einwohner hat Deutschland?
+FRAGE_EN: How many inhabitants does Germany have?
+A_DE: 70 Millionen
+A_EN: 70 million
+B_DE: 78 Millionen
+B_EN: 78 million
+C_DE: 84 Millionen
+C_EN: 84 million
+D_DE: 90 Millionen
+D_EN: 90 million
+LOESUNG: c - 84 Millionen / 84 million
+
+=== FRAGE 214 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Farben hat die deutsche Flagge?
+FRAGE_EN: What colors does the German flag have?
+A_DE: schwarz-rot-gold
+A_EN: black-red-gold
+B_DE: rot-weiß-schwarz
+B_EN: red-white-black
+C_DE: schwarz-rot-grün
+C_EN: black-red-green
+D_DE: schwarz-gelb-rot
+D_EN: black-yellow-red
+LOESUNG: a - schwarz-rot-gold / black-red-gold
+
+=== FRAGE 215 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer wird als "Kanzler der Deutschen Einheit" bezeichnet?
+FRAGE_EN: Who is referred to as the "Chancellor of German Unity"?
+A_DE: Gerhard Schröder
+A_EN: Gerhard Schröder
+B_DE: Helmut Kohl
+B_EN: Helmut Kohl
+C_DE: Konrad Adenauer
+C_EN: Konrad Adenauer
+D_DE: Helmut Schmidt
+D_EN: Helmut Schmidt
+LOESUNG: b - Helmut Kohl / Helmut Kohl
+
+=== FRAGE 216 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: Which symbol can be seen in the plenary hall of the German Bundestag?
+A_DE: der Bundesadler
+A_EN: the Federal Eagle
+B_DE: die Fahne der Stadt Berlin
+B_EN: the flag of the city of Berlin
+C_DE: der Reichsadler
+C_EN: the Reich Eagle
+D_DE: die Reichskrone
+D_EN: the Reich Crown
+LOESUNG: a - der Bundesadler / the Federal Eagle
+
+=== FRAGE 217 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?
+FRAGE_EN: In which period did the German Democratic Republic (GDR) exist?
+A_DE: 1919 bis 1927
+A_EN: 1919 to 1927
+B_DE: 1933 bis 1945
+B_EN: 1933 to 1945
+C_DE: 1945 bis 1961
+C_EN: 1945 to 1961
+D_DE: 1949 bis 1990
+D_EN: 1949 to 1990
+LOESUNG: d - 1949 bis 1990 / 1949 to 1990
+
+=== FRAGE 218 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?
+FRAGE_EN: How many federal states were added to the Federal Republic of Germany at reunification in 1990?
+A_DE: 4
+A_EN: 4
+B_DE: 5
+B_EN: 5
+C_DE: 6
+C_EN: 6
+D_DE: 7
+D_EN: 7
+LOESUNG: b - 5 / 5
+
+=== FRAGE 219 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Bundesrepublik Deutschland hat die Grenzen von heute seit …
+FRAGE_EN: The Federal Republic of Germany has had today's borders since …
+A_DE: 1933
+A_EN: 1933
+B_DE: 1949
+B_EN: 1949
+C_DE: 1971
+C_EN: 1971
+D_DE: 1990
+D_EN: 1990
+LOESUNG: d - 1990 / 1990
+
+=== FRAGE 220 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag?
+FRAGE_EN: 27 January is an official day of remembrance in Germany. What does this day commemorate?
+A_DE: an das Ende des Zweiten Weltkrieges
+A_EN: the end of the Second World War
+B_DE: an die Verabschiedung des Grundgesetzes
+B_EN: the passing of the Basic Law
+C_DE: an die Wiedervereinigung Deutschlands
+C_EN: the reunification of Germany
+D_DE: an die Opfer des Nationalsozialismus (Tag der Befreiung des Vernichtungslagers Auschwitz)
+D_EN: the victims of National Socialism (day of the liberation of the Auschwitz extermination camp)
+LOESUNG: d - an die Opfer des Nationalsozialismus (Tag der Befreiung des Vernichtungslagers Auschwitz) / the victims of National Socialism (day of the liberation of the Auschwitz extermination camp)
+
+=== FRAGE 221 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das?
+FRAGE_EN: Germany is a member of the Schengen Agreement. What does that mean?
+A_DE: Deutsche können in viele Länder Europas ohne Passkontrolle reisen.
+A_EN: Germans can travel to many European countries without passport control.
+B_DE: Alle Menschen können ohne Personenkontrolle in Deutschland einreisen.
+B_EN: All people can enter Germany without identity checks.
+C_DE: Deutsche können ohne Passkontrolle in jedes Land reisen.
+C_EN: Germans can travel to any country without passport control.
+D_DE: Deutsche können in jedem Land mit dem Euro bezahlen.
+D_EN: Germans can pay with the euro in every country.
+LOESUNG: a - Deutsche können in viele Länder Europas ohne Passkontrolle reisen. / Germans can travel to many European countries without passport control.
+
+=== FRAGE 222 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land ist ein Nachbarland von Deutschland?
+FRAGE_EN: Which country is a neighboring country of Germany?
+A_DE: Ungarn
+A_EN: Hungary
+B_DE: Portugal
+B_EN: Portugal
+C_DE: Spanien
+C_EN: Spain
+D_DE: Schweiz
+D_EN: Switzerland
+LOESUNG: d - Schweiz / Switzerland
+
+=== FRAGE 223 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land ist ein Nachbarland von Deutschland?
+FRAGE_EN: Which country is a neighboring country of Germany?
+A_DE: Rumänien
+A_EN: Romania
+B_DE: Bulgarien
+B_EN: Bulgaria
+C_DE: Polen
+C_EN: Poland
+D_DE: Griechenland
+D_EN: Greece
+LOESUNG: c - Polen / Poland
+
+=== FRAGE 224 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet die Abkürzung EU?
+FRAGE_EN: What does the abbreviation EU mean?
+A_DE: Europäische Unternehmen
+A_EN: European Enterprises
+B_DE: Europäische Union
+B_EN: European Union
+C_DE: Einheitliche Union
+C_EN: Unified Union
+D_DE: Euro Union
+D_EN: Euro Union
+LOESUNG: b - Europäische Union / European Union
+
+=== FRAGE 225 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?
+FRAGE_EN: In which other country is there a large German-speaking population?
+A_DE: Tschechien
+A_EN: Czech Republic
+B_DE: Norwegen
+B_EN: Norway
+C_DE: Spanien
+C_EN: Spain
+D_DE: Österreich
+D_EN: Austria
+LOESUNG: d - Österreich / Austria
+
+=== FRAGE 226 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche ist die Flagge der Europäischen Union?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: Which is the flag of the European Union?
+A_DE: Bild 1
+A_EN: Image 1
+B_DE: Bild 2
+B_EN: Image 2
+C_DE: Bild 3
+C_EN: Image 3
+D_DE: Bild 4
+D_EN: Image 4
+LOESUNG: b - Bild 2 / Image 2
+
+=== FRAGE 227 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land ist ein Nachbarland von Deutschland?
+FRAGE_EN: Which country is a neighboring country of Germany?
+A_DE: Finnland
+A_EN: Finland
+B_DE: Dänemark
+B_EN: Denmark
+C_DE: Norwegen
+C_EN: Norway
+D_DE: Schweden
+D_EN: Sweden
+LOESUNG: b - Dänemark / Denmark
+
+=== FRAGE 228 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?
+FRAGE_EN: What is the accession of the GDR to the Federal Republic of Germany in 1990 generally called?
+A_DE: NATO-Osterweiterung
+A_EN: NATO eastward enlargement
+B_DE: EU-Osterweiterung
+B_EN: EU eastward enlargement
+C_DE: Deutsche Wiedervereinigung
+C_EN: German reunification
+D_DE: Europäische Gemeinschaft
+D_EN: European Community
+LOESUNG: c - Deutsche Wiedervereinigung / German reunification
+
+=== FRAGE 229 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land ist ein Nachbarland von Deutschland?
+FRAGE_EN: Which country is a neighboring country of Germany?
+A_DE: Spanien
+A_EN: Spain
+B_DE: Bulgarien
+B_EN: Bulgaria
+C_DE: Norwegen
+C_EN: Norway
+D_DE: Luxemburg
+D_EN: Luxembourg
+LOESUNG: d - Luxemburg / Luxembourg
+
+=== FRAGE 230 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …
+FRAGE_EN: The European Parliament is elected regularly, namely every …
+A_DE: 5 Jahre.
+A_EN: 5 years.
+B_DE: 6 Jahre.
+B_EN: 6 years.
+C_DE: 7 Jahre.
+C_EN: 7 years.
+D_DE: 8 Jahre.
+D_EN: 8 years.
+LOESUNG: a - 5 Jahre. / 5 years.
+
+=== FRAGE 231 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet der Begriff "europäische Integration"?
+FRAGE_EN: What does the term "European integration" mean?
+A_DE: Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint.
+A_EN: It refers to American immigrants in Europe.
+B_DE: Der Begriff meint den Einwanderungsstopp nach Europa.
+B_EN: The term means the immigration stop to Europe.
+C_DE: Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint.
+C_EN: It refers to European emigrants in the USA.
+D_DE: Der Begriff meint den Zusammenschluss europäischer Staaten zur EU.
+D_EN: The term means the union of European states into the EU.
+LOESUNG: d - Der Begriff meint den Zusammenschluss europäischer Staaten zur EU. / The term means the union of European states into the EU.
+
+=== FRAGE 232 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer wird bei der Europawahl gewählt?
+FRAGE_EN: Who is elected in the European elections?
+A_DE: die Europäische Kommission
+A_EN: the European Commission
+B_DE: die Länder, die in die EU eintreten dürfen
+B_EN: the countries that may join the EU
+C_DE: die Abgeordneten des Europäischen Parlaments
+C_EN: the members of the European Parliament
+D_DE: die europäische Verfassung
+D_EN: the European constitution
+LOESUNG: c - die Abgeordneten des Europäischen Parlaments / the members of the European Parliament
+
+=== FRAGE 233 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Land ist ein Nachbarland von Deutschland?
+FRAGE_EN: Which country is a neighboring country of Germany?
+A_DE: Tschechien
+A_EN: Czech Republic
+B_DE: Bulgarien
+B_EN: Bulgaria
+C_DE: Griechenland
+C_EN: Greece
+D_DE: Portugal
+D_EN: Portugal
+LOESUNG: a - Tschechien / Czech Republic
+
+=== FRAGE 234 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wo ist ein Sitz des Europäischen Parlaments?
+FRAGE_EN: Where is a seat of the European Parliament?
+A_DE: London
+A_EN: London
+B_DE: Paris
+B_EN: Paris
+C_DE: Berlin
+C_EN: Berlin
+D_DE: Straßburg
+D_EN: Strasbourg
+LOESUNG: d - Straßburg / Strasbourg
+
+=== FRAGE 235 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
+FRAGE_EN: The then French President François Mitterrand and the then German Federal Chancellor Helmut Kohl jointly commemorate the dead of both world wars in Verdun. Which goal of the European Union becomes clear at this meeting?
+A_DE: Freundschaft zwischen England und Deutschland
+A_EN: friendship between England and Germany
+B_DE: Reisefreiheit in alle Länder der EU
+B_EN: freedom of travel to all EU countries
+C_DE: Frieden und Sicherheit in den Ländern der EU
+C_EN: peace and security in the countries of the EU
+D_DE: einheitliche Feiertage in den Ländern der EU
+D_EN: uniform public holidays in the countries of the EU
+LOESUNG: c - Frieden und Sicherheit in den Ländern der EU / peace and security in the countries of the EU
+
+=== FRAGE 236 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wie viele Mitgliedstaaten hat die EU heute?
+FRAGE_EN: How many member states does the EU have today?
+A_DE: 21
+A_EN: 21
+B_DE: 23
+B_EN: 23
+C_DE: 25
+C_EN: 25
+D_DE: 27
+D_EN: 27
+LOESUNG: d - 27 / 27
+
+=== FRAGE 237 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: 2007 wurde das 50-jährige Jubiläum der "Römischen Verträge" gefeiert. Was war der Inhalt der Verträge?
+FRAGE_EN: In 2007, the 50th anniversary of the "Treaties of Rome" was celebrated. What was the content of the treaties?
+A_DE: Beitritt Deutschlands zur NATO
+A_EN: Germany's accession to NATO
+B_DE: Gründung der Europäischen Wirtschaftsgemeinschaft (EWG)
+B_EN: founding of the European Economic Community (EEC)
+C_DE: Verpflichtung Deutschlands zu Reparationsleistungen
+C_EN: Germany's obligation to pay reparations
+D_DE: Festlegung der Oder-Neiße-Linie als Ostgrenze
+D_EN: establishing the Oder-Neisse line as the eastern border
+LOESUNG: b - Gründung der Europäischen Wirtschaftsgemeinschaft (EWG) / founding of the European Economic Community (EEC)
+
+=== FRAGE 238 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: An welchen Orten arbeitet das Europäische Parlament?
+FRAGE_EN: In which places does the European Parliament work?
+A_DE: Paris, London und Den Haag
+A_EN: Paris, London, and The Hague
+B_DE: Straßburg, Luxemburg und Brüssel
+B_EN: Strasbourg, Luxembourg, and Brussels
+C_DE: Rom, Bern und Wien
+C_EN: Rome, Bern, and Vienna
+D_DE: Bonn, Zürich und Mailand
+D_EN: Bonn, Zurich, and Milan
+LOESUNG: b - Straßburg, Luxemburg und Brüssel / Strasbourg, Luxembourg, and Brussels
+
+=== FRAGE 239 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?
+FRAGE_EN: Through which treaties did the Federal Republic of Germany join with other states to form the European Economic Community?
+A_DE: durch die "Hamburger Verträge"
+A_EN: through the "Hamburg Treaties"
+B_DE: durch die "Römischen Verträge"
+B_EN: through the "Treaties of Rome"
+C_DE: durch die "Pariser Verträge"
+C_EN: through the "Paris Treaties"
+D_DE: durch die "Londoner Verträge"
+D_EN: through the "London Treaties"
+LOESUNG: b - durch die "Römischen Verträge" / through the "Treaties of Rome"
+
+=== FRAGE 240 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Seit wann bezahlt man in Deutschland mit dem Euro in bar?
+FRAGE_EN: Since when have people in Germany paid in cash with the euro?
+A_DE: 1995
+A_EN: 1995
+B_DE: 1998
+B_EN: 1998
+C_DE: 2002
+C_EN: 2002
+D_DE: 2005
+D_EN: 2005
+LOESUNG: c - 2002 / 2002
+
+=== FRAGE 241 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Frau Seger bekommt ein Kind. Was muss sie tun, um Elterngeld zu erhalten?
+FRAGE_EN: Ms. Seger is having a baby. What does she have to do to receive parental allowance (Elterngeld)?
+A_DE: Sie muss an ihre Krankenkasse schreiben.
+A_EN: She must write to her health insurance company.
+B_DE: Sie muss einen Antrag bei der Elterngeldstelle stellen.
+B_EN: She must submit an application to the parental allowance office.
+C_DE: Sie muss nichts tun, denn sie bekommt automatisch Elterngeld.
+C_EN: She doesn't have to do anything, because she receives parental allowance automatically.
+D_DE: Sie muss das Arbeitsamt um Erlaubnis bitten.
+D_EN: She must ask the employment office for permission.
+LOESUNG: b - Sie muss einen Antrag bei der Elterngeldstelle stellen. / She must submit an application to the parental allowance office.
+
+=== FRAGE 242 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?
+FRAGE_EN: Who decides whether a child in Germany goes to kindergarten?
+A_DE: der Staat
+A_EN: the state
+B_DE: die Bundesländer
+B_EN: the federal states
+C_DE: die Eltern/die Erziehungsberechtigten
+C_EN: the parents/legal guardians
+D_DE: die Schulen
+D_EN: the schools
+LOESUNG: c - die Eltern/die Erziehungsberechtigten / the parents/legal guardians
+
+=== FRAGE 243 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?
+FRAGE_EN: Maik and Sybille want to hold a demonstration on the street with friends in their German hometown. What do they have to do beforehand?
+A_DE: Sie müssen die Demonstration anmelden.
+A_EN: They must register the demonstration.
+B_DE: Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren.
+B_EN: They don't have to do anything. In Germany you may demonstrate anywhere at any time.
+C_DE: Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten.
+C_EN: They can't do anything, because demonstrations are fundamentally forbidden in Germany.
+D_DE: Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen.
+D_EN: Maik and Sybille must found a new association, because only associations may demonstrate.
+LOESUNG: a - Sie müssen die Demonstration anmelden. / They must register the demonstration.
+
+=== FRAGE 244 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?
+FRAGE_EN: Which school-leaving qualification do you normally need to begin studies at a university in Germany?
+A_DE: das Abitur
+A_EN: the Abitur
+B_DE: ein Diplom
+B_EN: a diploma
+C_DE: die Prokura
+C_EN: power of attorney (Prokura)
+D_DE: eine Gesellenprüfung
+D_EN: a journeyman's examination
+LOESUNG: a - das Abitur / the Abitur
+
+=== FRAGE 245 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer darf in Deutschland nicht als Paar zusammenleben?
+FRAGE_EN: Who may not live together as a couple in Germany?
+A_DE: Hans (20 Jahre) und Marie (19 Jahre)
+A_EN: Hans (20 years) and Marie (19 years)
+B_DE: Tom (20 Jahre) und Klaus (45 Jahre)
+B_EN: Tom (20 years) and Klaus (45 years)
+C_DE: Sofie (35 Jahre) und Lisa (40 Jahre)
+C_EN: Sofie (35 years) and Lisa (40 years)
+D_DE: Anne (13 Jahre) und Tim (25 Jahre)
+D_EN: Anne (13 years) and Tim (25 years)
+LOESUNG: d - Anne (13 Jahre) und Tim (25 Jahre) / Anne (13 years) and Tim (25 years)
+
+=== FRAGE 246 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ab welchem Alter ist man in Deutschland volljährig?
+FRAGE_EN: From what age is one of legal age in Germany?
+A_DE: 16
+A_EN: 16
+B_DE: 18
+B_EN: 18
+C_DE: 19
+C_EN: 19
+D_DE: 21
+D_EN: 21
+LOESUNG: b - 18 / 18
+
+=== FRAGE 247 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?
+FRAGE_EN: A woman is pregnant. She is especially protected by law shortly before and after the birth of her child. What is this protection called?
+A_DE: Elternzeit
+A_EN: parental leave (Elternzeit)
+B_DE: Mutterschutz
+B_EN: maternity protection (Mutterschutz)
+C_DE: Geburtsvorbereitung
+C_EN: birth preparation
+D_DE: Wochenbett
+D_EN: postpartum period (Wochenbett)
+LOESUNG: b - Mutterschutz / maternity protection (Mutterschutz)
+
+=== FRAGE 248 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …
+FRAGE_EN: In Germany, raising children is above all the task …
+A_DE: des Staates.
+A_EN: of the state.
+B_DE: der Eltern.
+B_EN: of the parents.
+C_DE: der Großeltern.
+C_EN: of the grandparents.
+D_DE: der Schulen.
+D_EN: of the schools.
+LOESUNG: b - der Eltern. / of the parents.
+
+=== FRAGE 249 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?
+FRAGE_EN: Who is mainly responsible for raising children in Germany?
+A_DE: der Staat
+A_EN: the state
+B_DE: die Eltern
+B_EN: the parents
+C_DE: die Verwandten
+C_EN: the relatives
+D_DE: die Schulen
+D_EN: the schools
+LOESUNG: b - die Eltern / the parents
+
+=== FRAGE 250 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man …
+FRAGE_EN: In Germany, you have the best chances of a well-paid job if you …
+A_DE: katholisch ist.
+A_EN: are Catholic.
+B_DE: gut ausgebildet ist.
+B_EN: are well educated/trained.
+C_DE: eine Frau ist.
+C_EN: are a woman.
+D_DE: Mitglied einer Partei ist.
+D_EN: are a member of a party.
+LOESUNG: b - gut ausgebildet ist. / are well educated/trained.
+
+=== FRAGE 251 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wenn man in Deutschland ein Kind schlägt, …
+FRAGE_EN: If you hit a child in Germany, …
+A_DE: geht das niemanden etwas an.
+A_EN: it is nobody's business.
+B_DE: geht das nur die Familie etwas an.
+B_EN: it only concerns the family.
+C_DE: kann man dafür nicht bestraft werden.
+C_EN: you cannot be punished for it.
+D_DE: kann man dafür bestraft werden.
+D_EN: you can be punished for it.
+LOESUNG: d - kann man dafür bestraft werden. / you can be punished for it.
+
+=== FRAGE 252 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland …
+FRAGE_EN: In Germany, …
+A_DE: darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.
+A_EN: you may only be married to one partner at a time.
+B_DE: kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben.
+B_EN: you can have several spouses at the same time.
+C_DE: darf man nicht wieder heiraten, wenn man einmal verheiratet war.
+C_EN: you may not remarry once you have been married.
+D_DE: darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist.
+D_EN: a woman may not remarry if her husband has died.
+LOESUNG: a - darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein. / you may only be married to one partner at a time.
+
+=== FRAGE 253 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?
+FRAGE_EN: Where do you have to register when you move house in Germany?
+A_DE: beim Einwohnermeldeamt
+A_EN: at the residents' registration office (Einwohnermeldeamt)
+B_DE: beim Standesamt
+B_EN: at the registry office (Standesamt)
+C_DE: beim Ordnungsamt
+C_EN: at the public order office
+D_DE: beim Gewerbeamt
+D_EN: at the trade licensing office
+LOESUNG: a - beim Einwohnermeldeamt / at the residents' registration office (Einwohnermeldeamt)
+
+=== FRAGE 254 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das "Trennungsjahr" einhalten. Was bedeutet das?
+FRAGE_EN: In Germany, married couples may divorce. Usually they must observe the "year of separation". What does that mean?
+A_DE: Der Scheidungsprozess dauert ein Jahr.
+A_EN: The divorce proceedings take one year.
+B_DE: Die Ehegatten sind ein Jahr verheiratet, dann ist die Scheidung möglich.
+B_EN: The spouses have been married for one year, then divorce is possible.
+C_DE: Das Besuchsrecht für die Kinder gilt ein Jahr.
+C_EN: The visiting rights for the children apply for one year.
+D_DE: Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich.
+D_EN: The spouses live their own lives separately for at least one year. After that, divorce is possible.
+LOESUNG: d - Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich. / The spouses live their own lives separately for at least one year. After that, divorce is possible.
+
+=== FRAGE 255 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
+FRAGE_EN: In Germany, parents can receive help with parenting problems from the …
+A_DE: Ordnungsamt.
+A_EN: public order office.
+B_DE: Schulamt.
+B_EN: school authority.
+C_DE: Jugendamt.
+C_EN: youth welfare office (Jugendamt).
+D_DE: Gesundheitsamt.
+D_EN: public health office.
+LOESUNG: c - Jugendamt. / youth welfare office (Jugendamt).
+
+=== FRAGE 256 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?
+FRAGE_EN: A married couple wants to open a restaurant in Germany. What do they absolutely need for this?
+A_DE: eine Erlaubnis der Polizei
+A_EN: a permit from the police
+B_DE: eine Genehmigung einer Partei
+B_EN: an approval from a party
+C_DE: eine Genehmigung des Einwohnermeldeamts
+C_EN: an approval from the residents' registration office
+D_DE: eine Gaststättenerlaubnis von der zuständigen Behörde
+D_EN: a restaurant license from the responsible authority
+LOESUNG: d - eine Gaststättenerlaubnis von der zuständigen Behörde / a restaurant license from the responsible authority
+
+=== FRAGE 257 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …
+FRAGE_EN: An adult woman wants to catch up on her Abitur in Germany. She can do that at …
+A_DE: einer Hochschule.
+A_EN: a university.
+B_DE: einem Abendgymnasium.
+B_EN: an evening high school (Abendgymnasium).
+C_DE: einer Hauptschule.
+C_EN: a lower secondary school (Hauptschule).
+D_DE: einer Privatuniversität.
+D_EN: a private university.
+LOESUNG: b - einem Abendgymnasium. / an evening high school (Abendgymnasium).
+
+=== FRAGE 258 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was darf das Jugendamt in Deutschland?
+FRAGE_EN: What is the youth welfare office (Jugendamt) allowed to do in Germany?
+A_DE: Es entscheidet, welche Schule das Kind besucht.
+A_EN: It decides which school the child attends.
+B_DE: Es kann ein Kind, das geschlagen wird oder hungern muss, aus der Familie nehmen.
+B_EN: It can take a child that is being beaten or is starving out of the family.
+C_DE: Es bezahlt das Kindergeld an die Eltern.
+C_EN: It pays the child benefit to the parents.
+D_DE: Es kontrolliert, ob das Kind einen Kindergarten besucht.
+D_EN: It checks whether the child attends a kindergarten.
+LOESUNG: b - Es kann ein Kind, das geschlagen wird oder hungern muss, aus der Familie nehmen. / It can take a child that is being beaten or is starving out of the family.
+
+=== FRAGE 259 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der …
+FRAGE_EN: The Career Information Center (BIZ) at the Federal Employment Agency in Germany helps with …
+A_DE: Rentenberechnung.
+A_EN: pension calculation.
+B_DE: Lehrstellensuche.
+B_EN: the search for an apprenticeship.
+C_DE: Steuererklärung.
+C_EN: the tax return.
+D_DE: Krankenversicherung.
+D_EN: health insurance.
+LOESUNG: b - Lehrstellensuche. / the search for an apprenticeship.
+
+=== FRAGE 260 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland hat ein Kind in der Schule …
+FRAGE_EN: In Germany, a child at school has …
+A_DE: Recht auf unbegrenzte Freizeit.
+A_EN: a right to unlimited free time.
+B_DE: Wahlfreiheit für alle Fächer.
+B_EN: free choice of all subjects.
+C_DE: Anspruch auf Schulgeld.
+C_EN: a claim to school fees.
+D_DE: Anwesenheitspflicht.
+D_EN: mandatory attendance.
+LOESUNG: d - Anwesenheitspflicht. / mandatory attendance.
+
+=== FRAGE 261 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …
+FRAGE_EN: A man wants to catch up on his Abitur at the age of 30 in Germany. Where can he do that? At …
+A_DE: einer Hochschule.
+A_EN: a university.
+B_DE: einem Abendgymnasium.
+B_EN: an evening high school (Abendgymnasium).
+C_DE: einer Hauptschule.
+C_EN: a lower secondary school (Hauptschule).
+D_DE: einer Privatuniversität.
+D_EN: a private university.
+LOESUNG: b - einem Abendgymnasium. / an evening high school (Abendgymnasium).
+
+=== FRAGE 262 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?
+FRAGE_EN: What does the principle of equal treatment mean in Germany?
+A_DE: Niemand darf z.B. wegen einer Behinderung benachteiligt werden.
+A_EN: Nobody may be disadvantaged, e.g. because of a disability.
+B_DE: Man darf andere Personen benachteiligen, wenn ausreichende persönliche Gründe hierfür vorliegen.
+B_EN: You may disadvantage other people if there are sufficient personal reasons for it.
+C_DE: Niemand darf gegen Personen klagen, wenn sie benachteiligt wurden.
+C_EN: Nobody may sue against persons if they were disadvantaged.
+D_DE: Es ist für alle Gesetz, benachteiligten Gruppen jährlich Geld zu spenden.
+D_EN: It is law for everyone to donate money annually to disadvantaged groups.
+LOESUNG: a - Niemand darf z.B. wegen einer Behinderung benachteiligt werden. / Nobody may be disadvantaged, e.g. because of a disability.
+
+=== FRAGE 263 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesetze verstoßen, …
+FRAGE_EN: In Germany, young people are criminally responsible from the age of 14. This means: young people who are 14 years and older and violate criminal laws …
+A_DE: werden bestraft.
+A_EN: are punished.
+B_DE: werden wie Erwachsene behandelt.
+B_EN: are treated like adults.
+C_DE: teilen die Strafe mit ihren Eltern.
+C_EN: share the punishment with their parents.
+D_DE: werden nicht bestraft.
+D_EN: are not punished.
+LOESUNG: a - werden bestraft. / are punished.
+
+=== FRAGE 264 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?
+FRAGE_EN: For which festival do people in Germany wear colorful costumes and masks?
+A_DE: am Rosenmontag
+A_EN: on Rose Monday (Rosenmontag, carnival)
+B_DE: am Maifeiertag
+B_EN: on May Day
+C_DE: beim Oktoberfest
+C_EN: at the Oktoberfest
+D_DE: an Pfingsten
+D_EN: at Pentecost
+LOESUNG: a - am Rosenmontag / on Rose Monday (Rosenmontag, carnival)
+
+=== FRAGE 265 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
+FRAGE_EN: Where do you first have to go in Germany if you want to get married?
+A_DE: zum Einwohnermeldeamt
+A_EN: to the residents' registration office
+B_DE: zum Ordnungsamt
+B_EN: to the public order office
+C_DE: zur Agentur für Arbeit
+C_EN: to the employment agency
+D_DE: zum Standesamt
+D_EN: to the registry office (Standesamt)
+LOESUNG: d - zum Standesamt / to the registry office (Standesamt)
+
+=== FRAGE 266 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wann beginnt die gesetzliche Nachtruhe in Deutschland?
+FRAGE_EN: When does the statutory night rest (quiet hours) begin in Germany?
+A_DE: wenn die Sonne untergeht
+A_EN: when the sun sets
+B_DE: wenn die Nachbarn schlafen gehen
+B_EN: when the neighbors go to sleep
+C_DE: um 0 Uhr, Mitternacht
+C_EN: at 0:00, midnight
+D_DE: um 22 Uhr
+D_EN: at 10 p.m.
+LOESUNG: d - um 22 Uhr / at 10 p.m.
+
+=== FRAGE 267 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?
+FRAGE_EN: A young woman in Germany, 22 years old, lives together with her boyfriend. The woman's parents don't like this because they don't like the boyfriend. What can the parents do?
+A_DE: Sie müssen die Entscheidung der volljährigen Tochter respektieren.
+A_EN: They must respect the decision of their adult daughter.
+B_DE: Sie haben das Recht, die Tochter in die elterliche Wohnung zurückzuholen.
+B_EN: They have the right to bring the daughter back to the parental home.
+C_DE: Sie können zur Polizei gehen und die Tochter anzeigen.
+C_EN: They can go to the police and report the daughter.
+D_DE: Sie suchen einen anderen Mann für die Tochter.
+D_EN: They look for another man for the daughter.
+LOESUNG: a - Sie müssen die Entscheidung der volljährigen Tochter respektieren. / They must respect the decision of their adult daughter.
+
+=== FRAGE 268 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?
+FRAGE_EN: A young woman wants to get her driver's license. She is afraid of the exam because her native language is not German. What is correct?
+A_DE: Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann.
+A_EN: She must live in Germany for at least ten years before she can get her driver's license.
+B_DE: Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben.
+B_EN: If she doesn't know German, she may not have a driver's license.
+C_DE: Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht.
+C_EN: She must get her driver's license in the country where her language is spoken.
+D_DE: Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.
+D_EN: She can perhaps take the theory exam in her native language. There are more than ten languages to choose from.
+LOESUNG: d - Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl. / She can perhaps take the theory exam in her native language. There are more than ten languages to choose from.
+
+=== FRAGE 269 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf …
+FRAGE_EN: In Germany, children from the age of three until starting school have a right to …
+A_DE: monatliches Taschengeld.
+A_EN: monthly pocket money.
+B_DE: einen Platz in einem Sportverein.
+B_EN: a place in a sports club.
+C_DE: einen Kindergartenplatz.
+C_EN: a kindergarten place.
+D_DE: einen Ferienpass.
+D_EN: a holiday pass.
+LOESUNG: c - einen Kindergartenplatz. / a kindergarten place.
+
+=== FRAGE 270 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Volkshochschule in Deutschland ist eine Einrichtung …
+FRAGE_EN: The adult education center (Volkshochschule) in Germany is an institution …
+A_DE: für den Religionsunterricht.
+A_EN: for religious instruction.
+B_DE: nur für Jugendliche.
+B_EN: only for young people.
+C_DE: zur Weiterbildung.
+C_EN: for further education.
+D_DE: nur für Rentnerinnen und Rentner.
+D_EN: only for pensioners.
+LOESUNG: c - zur Weiterbildung. / for further education.
+
+=== FRAGE 271 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist in Deutschland ein Brauch zu Weihnachten?
+FRAGE_EN: What is a Christmas custom in Germany?
+A_DE: bunte Eier verstecken
+A_EN: hiding colorful eggs
+B_DE: einen Tannenbaum schmücken
+B_EN: decorating a Christmas tree
+C_DE: sich mit Masken und Kostümen verkleiden
+C_EN: dressing up with masks and costumes
+D_DE: Kürbisse vor die Tür stellen
+D_EN: putting pumpkins outside the door
+LOESUNG: b - einen Tannenbaum schmücken / decorating a Christmas tree
+
+=== FRAGE 272 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Lebensform ist in Deutschland nicht erlaubt?
+FRAGE_EN: Which way of life is not allowed in Germany?
+A_DE: Mann und Frau sind geschieden und leben mit neuen Partnern zusammen.
+A_EN: A man and woman are divorced and live with new partners.
+B_DE: Zwei Frauen leben zusammen.
+B_EN: Two women live together.
+C_DE: Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen.
+C_EN: A single father lives with his two children.
+D_DE: Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet.
+D_EN: A man is married to two women at the same time.
+LOESUNG: d - Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet. / A man is married to two women at the same time.
+
+=== FRAGE 273 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Bei Erziehungsproblemen gehen Sie in Deutschland …
+FRAGE_EN: In case of parenting problems in Germany, you go …
+A_DE: zur Ärztin/zum Arzt.
+A_EN: to the doctor.
+B_DE: zum Gesundheitsamt.
+B_EN: to the public health office.
+C_DE: zum Einwohnermeldeamt.
+C_EN: to the residents' registration office.
+D_DE: zum Jugendamt.
+D_EN: to the youth welfare office (Jugendamt).
+LOESUNG: d - zum Jugendamt. / to the youth welfare office (Jugendamt).
+
+=== FRAGE 274 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?
+FRAGE_EN: In Germany, you have intentionally opened a letter addressed to another person. What have you not observed?
+A_DE: das Schweigerecht
+A_EN: the right to remain silent
+B_DE: das Briefgeheimnis
+B_EN: the secrecy of correspondence (Briefgeheimnis)
+C_DE: die Schweigepflicht
+C_EN: the duty of confidentiality
+D_DE: die Meinungsfreiheit
+D_EN: freedom of opinion
+LOESUNG: b - das Briefgeheimnis / the secrecy of correspondence (Briefgeheimnis)
+
+=== FRAGE 275 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was braucht man in Deutschland für eine Ehescheidung?
+FRAGE_EN: What do you need for a divorce in Germany?
+A_DE: die Einwilligung der Eltern
+A_EN: the consent of the parents
+B_DE: ein Attest einer Ärztin/eines Arztes
+B_EN: a certificate from a doctor
+C_DE: die Einwilligung der Kinder
+C_EN: the consent of the children
+D_DE: die Unterstützung einer Anwältin/eines Anwalts
+D_EN: the support of a lawyer
+LOESUNG: d - die Unterstützung einer Anwältin/eines Anwalts / the support of a lawyer
+
+=== FRAGE 276 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?
+FRAGE_EN: What should you do if you are treated badly by your contact person at a German public authority?
+A_DE: Ich kann nichts tun.
+A_EN: I can't do anything.
+B_DE: Ich muss mir diese Behandlung gefallen lassen.
+B_EN: I have to put up with this treatment.
+C_DE: Ich drohe der Person.
+C_EN: I threaten the person.
+D_DE: Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren.
+D_EN: I can complain to the head of the authority.
+LOESUNG: d - Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren. / I can complain to the head of the authority.
+
+=== FRAGE 277 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Eine Frau, die ein zweijähriges Kind hat, bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung? Sie bekommt die Stelle nur deshalb nicht, weil sie …
+FRAGE_EN: A woman who has a two-year-old child applies for a job in Germany. What is an example of discrimination? She does not get the job only because she …
+A_DE: kein Englisch spricht.
+A_EN: doesn't speak English.
+B_DE: zu hohe Gehaltsvorstellungen hat.
+B_EN: has salary expectations that are too high.
+C_DE: keine Erfahrungen in diesem Beruf hat.
+C_EN: has no experience in this profession.
+D_DE: Mutter ist.
+D_EN: is a mother.
+LOESUNG: d - Mutter ist. / is a mother.
+
+=== FRAGE 278 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil er …
+FRAGE_EN: A man in a wheelchair has applied for a job as an accountant. What is an example of discrimination? He does not get the job only because he …
+A_DE: im Rollstuhl sitzt.
+A_EN: is in a wheelchair.
+B_DE: keine Erfahrung hat.
+B_EN: has no experience.
+C_DE: zu hohe Gehaltsvorstellungen hat.
+C_EN: has salary expectations that are too high.
+D_DE: kein Englisch spricht.
+D_EN: doesn't speak English.
+LOESUNG: a - im Rollstuhl sitzt. / is in a wheelchair.
+
+=== FRAGE 279 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In den meisten Mietshäusern in Deutschland gibt es eine "Hausordnung". Was steht in einer solchen "Hausordnung"? Sie nennt …
+FRAGE_EN: In most apartment buildings in Germany there are "house rules" (Hausordnung). What is written in such "house rules"? They state …
+A_DE: Regeln für die Benutzung öffentlicher Verkehrsmittel.
+A_EN: rules for using public transport.
+B_DE: alle Mieterinnen und Mieter im Haus.
+B_EN: all tenants in the building.
+C_DE: Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.
+C_EN: rules that all residents must observe.
+D_DE: die Adresse des nächsten Ordnungsamtes.
+D_EN: the address of the nearest public order office.
+LOESUNG: c - Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen. / rules that all residents must observe.
+
+=== FRAGE 280 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie …
+FRAGE_EN: If you want to challenge an incorrect tax assessment in Germany, you must …
+A_DE: nichts machen.
+A_EN: do nothing.
+B_DE: den Bescheid wegwerfen.
+B_EN: throw the assessment away.
+C_DE: Einspruch einlegen.
+C_EN: lodge an objection (Einspruch).
+D_DE: warten, bis ein anderer Bescheid kommt.
+D_EN: wait until another assessment arrives.
+LOESUNG: c - Einspruch einlegen. / lodge an objection (Einspruch).
+
+=== FRAGE 281 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland. Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verletzt? Das Recht auf …
+FRAGE_EN: Two friends want to go to a public swimming pool in Germany. Both have dark skin and are therefore not let in. Which right is violated in this situation? The right to …
+A_DE: Meinungsfreiheit
+A_EN: freedom of opinion
+B_DE: Gleichbehandlung
+B_EN: equal treatment
+C_DE: Versammlungsfreiheit
+C_EN: freedom of assembly
+D_DE: Freizügigkeit
+D_EN: freedom of movement
+LOESUNG: b - Gleichbehandlung / equal treatment
+
+=== FRAGE 282 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?
+FRAGE_EN: Which volunteer office must German citizens take on when they are called upon to do so?
+A_DE: Vereinstrainerin/Vereinstrainer
+A_EN: club trainer
+B_DE: Wahlhelferin/Wahlhelfer
+B_EN: election worker (Wahlhelfer)
+C_DE: Bibliotheksaufsicht
+C_EN: library supervisor
+D_DE: Lehrerin/Lehrer
+D_EN: teacher
+LOESUNG: b - Wahlhelferin/Wahlhelfer / election worker (Wahlhelfer)
+
+=== FRAGE 283 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?
+FRAGE_EN: What do you do if you receive an incorrect bill from a German public authority?
+A_DE: Ich lasse die Rechnung liegen.
+A_EN: I leave the bill lying around.
+B_DE: Ich lege Widerspruch bei der Behörde ein.
+B_EN: I lodge an objection (Widerspruch) with the authority.
+C_DE: Ich schicke die Rechnung an die Behörde zurück.
+C_EN: I send the bill back to the authority.
+D_DE: Ich gehe mit der Rechnung zum Finanzamt.
+D_EN: I take the bill to the tax office.
+LOESUNG: b - Ich lege Widerspruch bei der Behörde ein. / I lodge an objection (Widerspruch) with the authority.
+
+=== FRAGE 284 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
+FRAGE_EN: What you have to be able to do for work will change very quickly in the future. What can you do?
+A_DE: Es ist egal, was man lernt.
+A_EN: It doesn't matter what you learn.
+B_DE: Erwachsene müssen auch nach der Ausbildung immer weiter lernen.
+B_EN: Adults must also keep learning after their training.
+C_DE: Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen.
+C_EN: Children learn everything important for their profession at school. After school you don't have to keep learning.
+D_DE: Alle müssen früher aufhören zu arbeiten, weil sich alles ändert.
+D_EN: Everyone must stop working earlier because everything is changing.
+LOESUNG: b - Erwachsene müssen auch nach der Ausbildung immer weiter lernen. / Adults must also keep learning after their training.
+
+=== FRAGE 285 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?
+FRAGE_EN: Ms. Frost works as a permanently employed staff member in an office. What does she not have to pay from her salary?
+A_DE: Lohnsteuer
+A_EN: wage tax
+B_DE: Beiträge zur Arbeitslosenversicherung
+B_EN: contributions to unemployment insurance
+C_DE: Beiträge zur Renten- und Krankenversicherung
+C_EN: contributions to pension and health insurance
+D_DE: Umsatzsteuer
+D_EN: sales tax (VAT)
+LOESUNG: d - Umsatzsteuer / sales tax (VAT)
+
+=== FRAGE 286 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?
+FRAGE_EN: Which organization in a company helps employees with problems with the employer?
+A_DE: der Betriebsrat
+A_EN: the works council (Betriebsrat)
+B_DE: die Betriebsprüferin/der Betriebsprüfer
+B_EN: the company auditor
+C_DE: die Betriebsgruppe
+C_EN: the company group
+D_DE: das Betriebsmanagement
+D_EN: the company management
+LOESUNG: a - der Betriebsrat / the works council (Betriebsrat)
+
+=== FRAGE 287 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
+FRAGE_EN: You want to end your employment with a company in Germany. What must you observe?
+A_DE: die Gehaltszahlungen
+A_EN: the salary payments
+B_DE: die Arbeitszeit
+B_EN: the working hours
+C_DE: die Kündigungsfrist
+C_EN: the notice period (Kündigungsfrist)
+D_DE: die Versicherungspflicht
+D_EN: the insurance obligation
+LOESUNG: c - die Kündigungsfrist / the notice period (Kündigungsfrist)
+
+=== FRAGE 288 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Woraus begründet sich Deutschlands besondere Verantwortung für Israel?
+FRAGE_EN: What is the basis of Germany's special responsibility for Israel?
+A_DE: aus der Mitgliedschaft in der Europäischen Union (EU)
+A_EN: membership in the European Union (EU)
+B_DE: aus den nationalsozialistischen Verbrechen gegen Juden
+B_EN: the National Socialist crimes against Jews
+C_DE: aus dem Grundgesetz der Bundesrepublik Deutschland
+C_EN: the Basic Law of the Federal Republic of Germany
+D_DE: aus der christlichen Tradition
+D_EN: the Christian tradition
+LOESUNG: b - aus den nationalsozialistischen Verbrechen gegen Juden / the National Socialist crimes against Jews
+
+=== FRAGE 289 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil …
+FRAGE_EN: A man with dark skin applies for a job as a waiter in a restaurant in Germany. What is an example of discrimination? He does not get the job only because …
+A_DE: seine Deutschkenntnisse zu gering sind.
+A_EN: his German language skills are too low.
+B_DE: er zu hohe Gehaltsvorstellungen hat.
+B_EN: he has salary expectations that are too high.
+C_DE: er eine dunkle Haut hat.
+C_EN: he has dark skin.
+D_DE: er keine Erfahrungen im Beruf hat.
+D_EN: he has no experience in the profession.
+LOESUNG: c - er eine dunkle Haut hat. / he has dark skin.
+
+=== FRAGE 290 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?
+FRAGE_EN: You bought a television in Germany. At home you unpack the television, but it doesn't work. The television is broken. What can you do?
+A_DE: eine Anzeige schreiben
+A_EN: file a police report
+B_DE: den Fernseher reklamieren
+B_EN: make a complaint / claim about the television (reklamieren)
+C_DE: das Gerät ungefragt austauschen
+C_EN: exchange the device without asking
+D_DE: die Garantie verlängern
+D_EN: extend the warranty
+LOESUNG: b - den Fernseher reklamieren / make a complaint / claim about the television (reklamieren)
+
+=== FRAGE 291 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …
+FRAGE_EN: Why do you have to state in your tax return in Germany whether you belong to a church or not? Because …
+A_DE: es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.
+A_EN: there is a church tax linked to income and wage tax.
+B_DE: das für die Statistik in Deutschland wichtig ist.
+B_EN: this is important for statistics in Germany.
+C_DE: man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört.
+C_EN: you have to pay more taxes if you don't belong to a church.
+D_DE: die Kirche für die Steuererklärung verantwortlich ist.
+D_EN: the church is responsible for the tax return.
+LOESUNG: a - es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist. / there is a church tax linked to income and wage tax.
+
+=== FRAGE 292 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
+FRAGE_EN: People in Germany live according to the principle of religious tolerance. What does that mean?
+A_DE: Es dürfen keine Moscheen gebaut werden.
+A_EN: No mosques may be built.
+B_DE: Alle Menschen glauben an Gott.
+B_EN: All people believe in God.
+C_DE: Jeder kann glauben, was er möchte.
+C_EN: Everyone can believe what they want.
+D_DE: Der Staat entscheidet, an welchen Gott die Menschen glauben.
+D_EN: The state decides which god people believe in.
+LOESUNG: c - Jeder kann glauben, was er möchte. / Everyone can believe what they want.
+
+=== FRAGE 293 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Was ist in Deutschland ein Brauch zu Ostern?
+FRAGE_EN: What is an Easter custom in Germany?
+A_DE: Kürbisse vor die Tür stellen
+A_EN: putting pumpkins outside the door
+B_DE: einen Tannenbaum schmücken
+B_EN: decorating a Christmas tree
+C_DE: Eier bemalen
+C_EN: painting eggs
+D_DE: Raketen in die Luft schießen
+D_EN: shooting rockets into the air
+LOESUNG: c - Eier bemalen / painting eggs
+
+=== FRAGE 294 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Pfingsten ist ein …
+FRAGE_EN: Pentecost (Pfingsten) is a …
+A_DE: christlicher Feiertag.
+A_EN: Christian holiday.
+B_DE: deutscher Gedenktag.
+B_EN: German day of remembrance.
+C_DE: internationaler Trauertag.
+C_EN: international day of mourning.
+D_DE: bayerischer Brauch.
+D_EN: Bavarian custom.
+LOESUNG: a - christlicher Feiertag. / Christian holiday.
+
+=== FRAGE 295 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Welche Religion hat die europäische und deutsche Kultur geprägt?
+FRAGE_EN: Which religion has shaped European and German culture?
+A_DE: der Hinduismus
+A_EN: Hinduism
+B_DE: das Christentum
+B_EN: Christianity
+C_DE: der Buddhismus
+C_EN: Buddhism
+D_DE: der Islam
+D_EN: Islam
+LOESUNG: b - das Christentum / Christianity
+
+=== FRAGE 296 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In Deutschland nennt man die letzten vier Wochen vor Weihnachten …
+FRAGE_EN: In Germany, the last four weeks before Christmas are called …
+A_DE: den Buß- und Bettag.
+A_EN: the Day of Repentance and Prayer.
+B_DE: das Erntedankfest.
+B_EN: the harvest festival.
+C_DE: die Adventszeit.
+C_EN: the Advent season.
+D_DE: Allerheiligen.
+D_EN: All Saints' Day.
+LOESUNG: c - die Adventszeit. / the Advent season.
+
+=== FRAGE 297 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?
+FRAGE_EN: From which country have most migrants come to Germany?
+A_DE: Italien
+A_EN: Italy
+B_DE: Polen
+B_EN: Poland
+C_DE: Marokko
+C_EN: Morocco
+D_DE: Türkei
+D_EN: Turkey
+LOESUNG: d - Türkei / Turkey
+
+=== FRAGE 298 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: In der DDR lebten vor allem Migrantinnen und Migranten aus …
+FRAGE_EN: In the GDR, migrants lived mainly from …
+A_DE: Vietnam, Polen, Mosambik.
+A_EN: Vietnam, Poland, Mozambique.
+B_DE: Frankreich, Rumänien, Somalia.
+B_EN: France, Romania, Somalia.
+C_DE: Chile, Ungarn, Simbabwe.
+C_EN: Chile, Hungary, Zimbabwe.
+D_DE: Nordkorea, Mexiko, Ägypten.
+D_EN: North Korea, Mexico, Egypt.
+LOESUNG: a - Vietnam, Polen, Mosambik. / Vietnam, Poland, Mozambique.
+
+=== FRAGE 299 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
+FRAGE_EN: Foreign workers who were recruited by the Federal Republic of Germany in the 1950s and 1960s were called …
+A_DE: Schwarzarbeiterinnen/Schwarzarbeiter.
+A_EN: illicit workers (Schwarzarbeiter).
+B_DE: Gastarbeiterinnen/Gastarbeiter.
+B_EN: guest workers (Gastarbeiter).
+C_DE: Zeitarbeiterinnen/Zeitarbeiter.
+C_EN: temporary workers (Zeitarbeiter).
+D_DE: Schichtarbeiterinnen/Schichtarbeiter.
+D_EN: shift workers (Schichtarbeiter).
+LOESUNG: b - Gastarbeiterinnen/Gastarbeiter. / guest workers (Gastarbeiter).
+
+=== FRAGE 300 ===
+STATUS: marked=no; difficult=no
+FRAGE_DE: Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
+FRAGE_EN: From which country did the first guest workers come to the Federal Republic of Germany?
+A_DE: Italien
+A_EN: Italy
+B_DE: Spanien
+B_EN: Spain
+C_DE: Portugal
+C_EN: Portugal
+D_DE: Türkei
+D_EN: Turkey
+LOESUNG: a - Italien / Italy

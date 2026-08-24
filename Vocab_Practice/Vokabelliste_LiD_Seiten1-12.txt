@@ -1,0 +1,519 @@
+Häufigkeit	Deutsch	Englisch	Markiert	Beispiel	Beispiel_Englisch
+312	Aufgabe	task, exercise, question	0	Diese Aufgabe ist nicht schwer.	This task is not difficult.
+305	Deutsch	German / Germany (word family)	0	Ich lerne jeden Tag Deutsch.	I learn German every day.
+235	Bund	federation (Bundestag, Bundesrat, federal …)	0	Der Bund und die Länder teilen sich die Macht.	The federation and the states share power.
+110	Seite	page, side	0	Die Antwort steht auf Seite 12.	The answer is on page 12.
+69	Welche	which	0	Welche Farben hat die deutsche Flagge?	Which colours does the German flag have?
+61	Arbeit	work (employer, employee, unemployment …)	0	Ich fahre jeden Morgen zur Arbeit.	I drive to work every morning.
+57	Staat	state, nation	0	Deutschland ist ein demokratischer Staat.	Germany is a democratic state.
+56	Jahr	year	0	Ein Jahr hat zwölf Monate.	A year has twelve months.
+51	Wahl	election, choice (voting right, elections …)	0	Die Wahl ist alle vier Jahre.	The election is every four years.
+37	Bürger	citizen (mayor, citizens' initiative …)	0	Jeder Bürger darf wählen.	Every citizen may vote.
+37	Partei	(political) party	0	Die Partei hat ein neues Programm.	The party has a new programme.
+32	Bild	picture, image	0	Auf dem Bild sieht man den Bundestag.	In the picture you can see the Bundestag.
+28	Gesetz	law	0	Der Bundestag beschließt ein neues Gesetz.	The Bundestag passes a new law.
+28	Recht	right, law	0	Jeder hat das Recht auf eine freie Meinung.	Everyone has the right to a free opinion.
+27	Kind	child	0	Das Kind geht schon in die Schule.	The child already goes to school.
+27	Regierung	government	0	Die Regierung arbeitet in Berlin.	The government works in Berlin.
+23	gehört	belongs (to)	0	Bayern gehört zu Deutschland.	Bavaria belongs to Germany.
+23	Grund	reason	0	Ich habe einen guten Grund dafür.	I have a good reason for it.
+23	Land	country	0	Deutschland ist ein schönes Land.	Germany is a beautiful country.
+21	Mensch	human being, person	0	Jeder Mensch ist gleich viel wert.	Every human being is worth the same.
+20	bedeutet	means	0	Was bedeutet dieses Wort?	What does this word mean?
+20	frei	free (freedom, voluntary …)	0	In Deutschland ist die Presse frei.	In Germany the press is free.
+20	Minister	minister (ministry …)	0	Der Minister kommt heute nach Berlin.	The minister is coming to Berlin today.
+19	Parlament	parliament	0	Das Parlament in Deutschland heißt Bundestag.	The parliament in Germany is called the Bundestag.
+18	Richter	judge	0	Der Richter entscheidet nach dem Gesetz.	The judge decides according to the law.
+17	Meinung	opinion	0	Jeder darf seine Meinung frei sagen.	Everyone may say their opinion freely.
+17	wählen	to vote, to choose	0	Ab 18 Jahren darf man wählen.	From the age of 18 you may vote.
+15	Abgeordnete	member of parliament, delegates	0	Viele Abgeordnete sitzen im Bundestag.	Many members of parliament sit in the Bundestag.
+15	gehe	(I) go	0	Ich gehe am Sonntag zur Wahl.	I am going to vote on Sunday.
+15	Nation	nation (National Socialism …)	0	Die Nation feiert am 3. Oktober.	The nation celebrates on 3 October.
+14	Eltern	parents	0	Meine Eltern wohnen in Hamburg.	My parents live in Hamburg.
+14	Religion	religion (freedom of religion …)	0	Jeder darf seine Religion frei wählen.	Everyone may choose their religion freely.
+14	Wann	when	0	Wann ist die nächste Wahl?	When is the next election?
+13	Einwohner	resident	0	Berlin hat sehr viele Einwohner.	Berlin has very many residents.
+13	Gericht	court	0	Das Gericht entscheidet über den Fall.	The court decides on the case.
+13	gibt	gives	0	Es gibt 16 Bundesländer.	There are 16 federal states.
+12	Demokratische	democratic	0	Die DDR hieß Deutsche Demokratische Republik.	The GDR was called the German Democratic Republic.
+12	meisten	most	0	Die meisten Menschen hier wählen eine Partei.	Most people here vote for a party.
+12	Person	person	0	Eine Person hat eine Stimme.	One person has one vote.
+12	Schule	school	0	Meine Tochter geht gern in die Schule.	My daughter likes going to school.
+12	soziale	social	0	Deutschland hat eine soziale Marktwirtschaft.	Germany has a social market economy.
+12	Weltkrieg	world war	0	Der Zweite Weltkrieg endete 1945.	The Second World War ended in 1945.
+11	gewählt	elected, chosen	0	Der Kanzler wird vom Bundestag gewählt.	The chancellor is elected by the Bundestag.
+11	heißt	is called	0	Das deutsche Parlament heißt Bundestag.	The German parliament is called the Bundestag.
+11	leben	to live; life	0	In Deutschland leben viele Menschen.	Many people live in Germany.
+11	tun	to do	0	Was kann ich für Sie tun?	What can I do for you?
+11	Zeit	time	0	Ich habe heute leider keine Zeit.	Unfortunately I have no time today.
+10	Politik	politics (politician, political …)	0	Er interessiert sich für Politik.	He is interested in politics.
+10	Reich	empire, realm	0	Das Deutsche Reich endete im Jahr 1945.	The German Reich ended in 1945.
+10	Sowjetunion	Soviet Union	0	Die Sowjetunion war eine Besatzungsmacht.	The Soviet Union was an occupying power.
+10	Verein	club, association	0	Mein Sohn ist in einem Verein.	My son is in a club.
+10	Wirtschaft	economy	1	Die Wirtschaft in Deutschland ist stark.	The economy in Germany is strong.
+10	zusammen	together	0	Wir lernen zusammen für den Test.	We study together for the test.
+9	andere	other	0	Andere Länder haben einen König.	Other countries have a king.
+9	Christlich	Christian	0	Die CDU heißt Christlich Demokratische Union.	The CDU is called the Christian Democratic Union.
+9	Gebiet	area, territory	0	Dieses Gebiet gehört zu Bayern.	This area belongs to Bavaria.
+9	jüdische	Jewish	0	Die jüdische Gemeinde hat eine Synagoge.	The Jewish community has a synagogue.
+9	Länder	countries, federal states	0	Deutschland hat 16 Länder.	Germany has 16 federal states.
+9	nennt	calls	0	Man nennt das Gewaltenteilung.	This is called separation of powers.
+9	Stelle	place	0	Er sucht eine neue Stelle.	He is looking for a new job.
+9	Teil	part	0	Berlin ist ein Teil von Deutschland.	Berlin is a part of Germany.
+9	Verfassung	constitution	1	Die Verfassung heißt in Deutschland Grundgesetz.	In Germany the constitution is called the Basic Law.
+8	Behörde	public authority, agency	0	Die Behörde ist bis 16 Uhr geöffnet.	The public authority is open until 4 p.m.
+8	bekommt	receives, gets	0	Sie bekommt einen Brief vom Finanzamt.	She gets a letter from the tax office.
+8	Besatzungszone	occupation zone	1	Jede Besatzungszone hatte eine eigene Verwaltung.	Each occupation zone had its own administration.
+8	eigene	own	1	Jedes Land hat eine eigene Regierung.	Each federal state has its own government.
+8	Gemeinde	municipality, community	1	Die Gemeinde baut eine neue Schule.	The municipality is building a new school.
+8	gleich	equal, same (equality …)	1	Alle Menschen sind vor dem Gesetz gleich.	All people are equal before the law.
+8	heutige	today's, current	1	Die heutige Regierung ist eine Koalition.	Today's government is a coalition.
+8	Mitglied	member	1	Deutschland ist Mitglied in der NATO.	Germany is a member of NATO.
+8	Presse	press (freedom of the press …)	1	Die Presse darf die Regierung kritisieren.	The press may criticise the government.
+8	Republik	republic	0	Deutschland ist eine Republik.	Germany is a republic.
+8	Stimme	vote, voice	1	Meine Stimme bei der Wahl ist geheim.	My vote in the election is secret.
+8	Warschau	Warsaw (Warsaw Pact)	1	Warschau ist die Hauptstadt von Polen.	Warsaw is the capital of Poland.
+7	Abkürzung	abbreviation	1	SPD ist eine Abkürzung.	SPD is an abbreviation.
+7	Beruf	profession, occupation	0	Mein Beruf ist Lehrer.	My profession is teacher.
+7	Chef	boss	0	Mein Chef ist heute nicht da.	My boss is not here today.
+7	früher	earlier, in the past	0	Früher war Bonn die Hauptstadt.	In the past, Bonn was the capital.
+7	Geld	money	1	Ich habe kein Geld dabei.	I have no money with me.
+7	Kanzler	chancellor	1	Der Kanzler wohnt und arbeitet in Berlin.	The chancellor lives and works in Berlin.
+7	kleine	small	0	Die kleine Partei kommt nicht in den Bundestag.	The small party does not get into the Bundestag.
+7	Mann	man	0	Der Mann liest eine Zeitung.	The man is reading a newspaper.
+7	Monarchie	monarchy	0	Deutschland ist keine Monarchie.	Germany is not a monarchy.
+7	Pakt	pact	0	Der Warschauer Pakt endete 1991.	The Warsaw Pact ended in 1991.
+7	Sachsen	Saxony (Saxony-Anhalt …)	1	Sachsen ist ein Bundesland im Osten.	Saxony is a federal state in the east.
+7	Verträge	treaties, contracts	1	Die Römischen Verträge sind von 1957.	The Treaties of Rome are from 1957.
+7	Wähler	voter	0	Die Wähler entscheiden über die Regierung.	The voters decide about the government.
+7	wählt	votes, elects	1	Der Bundestag wählt den Kanzler.	The Bundestag elects the chancellor.
+7	öffentlich	public(ly)	1	Die Sitzung im Rathaus ist öffentlich.	The session at the town hall is public.
+6	bezahlt	paid	1	Die Rechnung ist schon bezahlt.	The bill is already paid.
+6	Brauch	custom, tradition	1	Der Tannenbaum ist ein alter Brauch.	The Christmas tree is an old custom.
+6	dafür	for it, in favor	1	Ich bin dafür.	I am in favour of it.
+6	dazu	to it, in addition	1	Haben Sie eine Frage dazu?	Do you have a question about it?
+6	Demonstration	demonstration, protest	0	Die Demonstration war friedlich.	The demonstration was peaceful.
+6	Diktatur	dictatorship	1	Die DDR war eine Diktatur.	The GDR was a dictatorship.
+6	Dritte	third (Third Reich …)	1	Das Dritte Reich endete 1945.	The Third Reich ended in 1945.
+6	Ehrenamt	volunteer work, honorary office	1	Er arbeitet im Ehrenamt bei der Feuerwehr.	He does volunteer work at the fire brigade.
+6	Einheit	unity (German Unity Day …)	1	Am 3. Oktober feiern wir die Deutsche Einheit.	On 3 October we celebrate German Unity.
+6	Ende	end	1	Am Ende des Krieges war das Land zerstört.	At the end of the war the country was destroyed.
+6	Familie	family	0	Meine Familie wohnt in Nürnberg.	My family lives in Nuremberg.
+6	Fraktion	parliamentary group	0	Jede Partei hat eine Fraktion im Bundestag.	Every party has a parliamentary group in the Bundestag.
+6	Freund	friend	0	Mein Freund kommt aus Polen.	My friend comes from Poland.
+6	gab	gave; there was	0	Früher gab es zwei deutsche Staaten.	In the past there were two German states.
+6	Gewalt	violence; power (separation of powers)	0	Die Gewalt geht vom Volke aus.	All state authority comes from the people.
+6	Helmut	Helmut (first name: Kohl, Schmidt)	0	Helmut Kohl war Bundeskanzler.	Helmut Kohl was Federal Chancellor.
+6	Hessen	Hesse (federal state)	0	Frankfurt liegt in Hessen.	Frankfurt is in Hesse.
+6	Kirche	church	0	Die Kirche steht neben der Schule.	The church is next to the school.
+6	krank	ill, sick (health insurance …)	0	Mein Kind ist heute krank.	My child is ill today.
+6	Mauer	wall (Berlin Wall)	0	Die Mauer in Berlin fiel 1989.	The wall in Berlin fell in 1989.
+6	mindestens	at least	0	Man muss mindestens 18 Jahre alt sein.	You have to be at least 18 years old.
+6	neue	new	0	Wir haben eine neue Regierung.	We have a new government.
+6	Polen	Poland	0	Polen ist ein Nachbarland von Deutschland.	Poland is a neighbouring country of Germany.
+6	sicher	safe, certain (insurance, security …)	0	Das Geld ist auf der Bank sicher.	The money is safe at the bank.
+6	weiter	further	0	Wir machen morgen weiter.	We will continue tomorrow.
+5	aktive	active	0	Das aktive Wahlrecht hat man ab 18.	You have the active right to vote from 18.
+5	Auto	car	0	Mein Auto ist alt.	My car is old.
+5	Beginn	beginning	0	Der Beginn der Sitzung ist um zehn Uhr.	The beginning of the session is at ten o'clock.
+5	bestimmt	determines; certain	0	Das Grundgesetz bestimmt die Grundrechte.	The Basic Law determines the basic rights.
+5	bestraft	punished	0	Wer stiehlt, wird bestraft.	Whoever steals is punished.
+5	Besuch	visit	0	Wir bekommen heute Besuch.	We are having visitors today.
+5	Brief	letter (secrecy of correspondence …)	0	Ich schreibe einen Brief an das Amt.	I am writing a letter to the office.
+5	CDU	CDU (Christian Democratic Union)	0	Die CDU ist eine große Partei.	The CDU is a big party.
+5	CSU	CSU (Christian Social Union)	0	Die CSU gibt es nur in Bayern.	The CSU exists only in Bavaria.
+5	deshalb	therefore	0	Er ist krank, deshalb bleibt er zu Hause.	He is ill, therefore he stays at home.
+5	entscheiden	to decide	0	Die Wähler entscheiden über die Regierung.	The voters decide about the government.
+5	entscheidet	decides	0	Das Gericht entscheidet unabhängig.	The court decides independently.
+5	Exekutive	executive (branch)	0	Die Regierung ist die Exekutive.	The government is the executive branch.
+5	falsch	wrong, false	0	Diese Antwort ist falsch.	This answer is wrong.
+5	fest	fixed, firm; festival	0	Das Gehalt ist im Vertrag fest geregelt.	The salary is firmly set in the contract.
+5	geben	to give	0	Ich möchte meine Stimme geben.	I would like to cast my vote.
+5	Gehalt	salary	0	Mein Gehalt kommt am Ende des Monats.	My salary comes at the end of the month.
+5	geht	goes	0	Sie geht heute zur Arbeit.	She is going to work today.
+5	gilt	applies, is valid	0	Das Gesetz gilt für alle.	The law applies to everyone.
+5	Haus	house	0	Das Haus hat einen Garten.	The house has a garden.
+5	Jugendliche	young people, adolescents	0	Viele Jugendliche gehen in einen Sportverein.	Many young people go to a sports club.
+5	Mehrheit	majority	0	Die Mehrheit im Bundestag wählt den Kanzler.	The majority in the Bundestag elects the chancellor.
+5	Nachbarland	neighboring country	0	Österreich ist ein Nachbarland von Deutschland.	Austria is a neighbouring country of Germany.
+5	Nachfrage	demand; inquiry	0	Das Angebot und die Nachfrage bestimmen den Preis.	Supply and demand determine the price.
+5	NATO	NATO	0	Deutschland ist seit 1955 in der NATO.	Germany has been in NATO since 1955.
+5	nichts	nothing	0	Ich weiß nichts davon.	I know nothing about it.
+5	ob	whether	0	Ich weiß nicht, ob er kommt.	I do not know whether he is coming.
+5	Ordnungsamt	public order office	0	Das Ordnungsamt kontrolliert die Straße.	The public order office checks the street.
+5	schreibe	(I) write	0	Ich schreibe eine E-Mail an meinen Chef.	I am writing an e-mail to my boss.
+5	Sitz	seat	0	Der Bundestag hat seinen Sitz in Berlin.	The Bundestag has its seat in Berlin.
+5	Sozialversicherung	social insurance	0	Die Sozialversicherung hilft bei Krankheit und Alter.	Social insurance helps in case of illness and old age.
+5	Spanien	Spain	0	Spanien liegt im Süden von Europa.	Spain is in the south of Europe.
+5	steht	stands; is written	0	Das steht im Grundgesetz.	That is written in the Basic Law.
+5	Warum	why	0	Warum ist die Wahl geheim?	Why is the election secret?
+5	wieder	again	0	Deutschland ist seit 1990 wieder ein Land.	Since 1990 Germany is one country again.
+4	Adenauer	Adenauer (first Federal Chancellor)	0	Konrad Adenauer war der erste Bundeskanzler.	Konrad Adenauer was the first Federal Chancellor.
+4	Adolf	Adolf (first name)	0	Adolf Hitler war der Diktator im Dritten Reich.	Adolf Hitler was the dictator in the Third Reich.
+4	allgemein	general	0	Die Wahl ist allgemein, frei und geheim.	The election is universal, free and secret.
+4	Alliierte	Allies	0	Die Alliierte Kontrolle endete 1949.	Allied control ended in 1949.
+4	Angebot	offer, supply	0	Das Angebot ist größer als die Nachfrage.	Supply is greater than demand.
+4	Bau	building, construction	0	Der Bau der Mauer begann 1961.	The construction of the wall began in 1961.
+4	Bayern	Bavaria	0	München liegt in Bayern.	Munich is in Bavaria.
+4	Begriff	term, concept	0	Was bedeutet der Begriff Rechtsstaat?	What does the term constitutional state mean?
+4	Beispiel	example	0	Ein Beispiel ist die Wahl zum Bundestag.	One example is the election to the Bundestag.
+4	Beitritt	accession, joining	0	Der Beitritt der DDR war 1990.	The accession of the GDR was in 1990.
+4	bekommen	to receive, to get	0	Rentner bekommen jeden Monat Geld.	Pensioners receive money every month.
+4	Brandenburg	Brandenburg (federal state)	0	Potsdam liegt in Brandenburg.	Potsdam is in Brandenburg.
+4	Brandt	Brandt (Willy Brandt, chancellor)	0	Willy Brandt war Bundeskanzler.	Willy Brandt was Federal Chancellor.
+4	Buslinie	bus line	0	Die Buslinie fährt zum Bahnhof.	The bus line goes to the station.
+4	Bündnis	alliance (Alliance 90/The Greens)	0	Das Bündnis heißt Bündnis 90/Die Grünen.	The alliance is called Alliance 90/The Greens.
+4	dadurch	thereby, as a result	0	Er lernt viel und wird dadurch besser.	He learns a lot and thereby gets better.
+4	damit	so that; with it	0	Ich lerne, damit ich den Test bestehe.	I study so that I pass the test.
+4	direkt	direct(ly)	0	Die Abgeordneten werden direkt gewählt.	The members of parliament are elected directly.
+4	drei	three	0	Der Staat hat drei Gewalten.	The state has three branches of power.
+4	ehemalige	former	0	Bonn ist die ehemalige Hauptstadt.	Bonn is the former capital.
+4	erhalten	to receive; to preserve	0	Kranke Menschen erhalten Hilfe.	Sick people receive help.
+4	Erziehung	upbringing, education	0	Die Erziehung der Kinder ist Sache der Eltern.	The upbringing of children is the parents' matter.
+4	feiert	celebrates	0	Deutschland feiert am 3. Oktober.	Germany celebrates on 3 October.
+4	Fernseher	television set	0	Der Fernseher ist kaputt.	The television set is broken.
+4	Finanzamt	tax office	0	Das Finanzamt bekommt meine Steuererklärung.	The tax office receives my tax return.
+4	Firma	company, firm	0	Meine Firma hat 50 Mitarbeiter.	My company has 50 employees.
+4	Flagge	flag	0	Die deutsche Flagge ist schwarz-rot-gold.	The German flag is black-red-gold.
+4	Führerschein	driver's license	0	Mit 18 darf man den Führerschein machen.	At 18 you may get a driver's licence.
+4	Gastarbeiter	guest worker	0	Viele Gastarbeiter kamen in den 1960er Jahren.	Many guest workers came in the 1960s.
+4	gegründet	founded	0	Die Bundesrepublik wurde 1949 gegründet.	The Federal Republic was founded in 1949.
+4	glauben	to believe (faith …)	0	Alle dürfen glauben, was sie wollen.	Everyone may believe what they want.
+4	Grünen	the Greens (party)	0	Die Grünen sind eine Partei im Bundestag.	The Greens are a party in the Bundestag.
+4	Hürde	hurdle (5% threshold)	0	Die Hürde bei der Wahl liegt bei fünf Prozent.	The threshold in the election is five percent.
+4	Juden	Jews	0	Im Dritten Reich wurden Juden verfolgt.	In the Third Reich, Jews were persecuted.
+4	Judikative	judiciary (branch)	0	Die Gerichte sind die Judikative.	The courts are the judiciary.
+4	Konrad	Konrad (first name: Adenauer)	0	Konrad Adenauer kam aus Köln.	Konrad Adenauer came from Cologne.
+4	kontrolliert	controls, checks	0	Das Parlament kontrolliert die Regierung.	The parliament controls the government.
+4	lebt	lives	0	Meine Mutter lebt in Bayern.	My mother lives in Bavaria.
+4	Legislative	legislature (branch)	0	Der Bundestag ist die Legislative.	The Bundestag is the legislature.
+4	Lehrer	teacher	0	Der Lehrer erklärt die Aufgabe.	The teacher explains the exercise.
+4	leicht	easy, slight	0	Die Frage ist ganz leicht.	The question is quite easy.
+4	Macht	power	0	Die Macht im Staat ist geteilt.	Power in the state is divided.
+4	Marktwirtschaft	market economy	0	Deutschland hat eine soziale Marktwirtschaft.	Germany has a social market economy.
+4	Millionen	millions	0	In Deutschland leben über 80 Millionen Menschen.	Over 80 million people live in Germany.
+4	Mutter	mother	0	Meine Mutter arbeitet als Ärztin.	My mother works as a doctor.
+4	politisch	political	0	Er ist politisch aktiv.	He is politically active.
+4	Portugal	Portugal	0	Portugal ist Mitglied in der EU.	Portugal is a member of the EU.
+4	Präsident	president	0	Der Präsident wohnt in Berlin.	The president lives in Berlin.
+4	Rechnung	bill, invoice	0	Die Rechnung kommt mit der Post.	The bill comes by post.
+4	Regieren	governing	0	Regieren ist die Aufgabe der Regierung.	Governing is the task of the government.
+4	Rentner	pensioner	0	Rentner bekommen jeden Monat eine Rente.	Pensioners receive a pension every month.
+4	selbst	oneself; even	0	Ich mache das selbst.	I do that myself.
+4	SPD	SPD (Social Democratic Party)	0	Die SPD ist eine alte Partei.	The SPD is an old party.
+4	sprach	spoke	0	Er sprach lange mit dem Chef.	He spoke with the boss for a long time.
+4	spricht	speaks	0	Man spricht in Deutschland Deutsch.	People speak German in Germany.
+4	Stadt	city, town	0	Die Stadt hat ein neues Rathaus.	The city has a new town hall.
+4	Stand	status; as of (date)	0	Stand: Januar 2024.	As of: January 2024.
+4	Thüringen	Thuringia (federal state)	0	Erfurt liegt in Thüringen.	Erfurt is in Thuringia.
+4	Tochter	daughter	0	Meine Tochter ist zehn Jahre alt.	My daughter is ten years old.
+4	Verbot	ban, prohibition	0	Es gibt ein Verbot von Gewalt.	There is a ban on violence.
+4	verheiratet	married	0	Sie ist seit zwei Jahren verheiratet.	She has been married for two years.
+4	Verkehr	traffic, transport	0	Der Verkehr in der Stadt ist stark.	The traffic in the city is heavy.
+4	viel	much, a lot	0	Ich habe heute viel Arbeit.	I have a lot of work today.
+4	vier	four	0	Es gab vier Besatzungszonen.	There were four occupation zones.
+4	Willy	Willy (first name: Brandt)	0	Willy Brandt bekam den Friedensnobelpreis.	Willy Brandt received the Nobel Peace Prize.
+4	während	during, while	0	Während der Sitzung darf man nicht rauchen.	During the session you may not smoke.
+4	ändert	changes	0	Der Bundestag ändert das Gesetz.	The Bundestag changes the law.
+3	Abitur	high school diploma (university entrance)	0	Mit dem Abitur darf man studieren.	With the Abitur you may study at university.
+3	abschaffen	to abolish	0	Man kann ein Gesetz auch wieder abschaffen.	A law can also be abolished again.
+3	amerikanische	American	0	Die amerikanische Besatzungszone lag im Süden.	The American occupation zone was in the south.
+3	angeklagt	accused, charged	0	Der Mann ist wegen Diebstahl angeklagt.	The man is charged with theft.
+3	Anzeige	(police) report; advertisement	0	Ich mache eine Anzeige bei der Polizei.	I file a report with the police.
+3	benachteiligt	disadvantaged, discriminated against	0	Niemand darf benachteiligt werden.	Nobody may be disadvantaged.
+3	besetzt	occupied	0	Deutschland war nach 1945 besetzt.	Germany was occupied after 1945.
+3	bezahlen	to pay	0	Ich muss die Rechnung heute bezahlen.	I have to pay the bill today.
+3	bezeichnet	designates, describes as	0	Man bezeichnet Deutschland als Rechtsstaat.	Germany is described as a constitutional state.
+3	Bulgarien	Bulgaria	0	Bulgarien ist seit 2007 in der EU.	Bulgaria has been in the EU since 2007.
+3	demonstrieren	to demonstrate, to protest	0	In Deutschland darf man frei demonstrieren.	In Germany you may demonstrate freely.
+3	Diskriminierung	discrimination	0	Diskriminierung ist verboten.	Discrimination is forbidden.
+3	dunkle	dark	0	Das war eine dunkle Zeit in der Geschichte.	That was a dark time in history.
+3	Erfahrung	experience	0	Er hat viel Erfahrung im Beruf.	He has a lot of experience in his job.
+3	erlaubt	allowed, permitted	0	Demonstrationen sind hier erlaubt.	Demonstrations are permitted here.
+3	Erwachsene	adults	0	Erwachsene dürfen ab 18 Jahren wählen.	Adults may vote from the age of 18.
+3	führen	to lead	0	Zwei Parteien führen die Regierung.	Two parties lead the government.
+3	fünf	five	0	Eine Partei braucht fünf Prozent.	A party needs five percent.
+3	Garantie	guarantee, warranty	0	Auf das Auto gibt es zwei Jahre Garantie.	There is a two-year warranty on the car.
+3	gehören	to belong	0	Zu Deutschland gehören 16 Länder.	Sixteen states belong to Germany.
+3	gemeint	meant	0	Was ist mit dieser Frage gemeint?	What is meant by this question?
+3	genannt	named, called	0	Der Bundestag wird auch Parlament genannt.	The Bundestag is also called parliament.
+3	Gerhard	Gerhard (first name: Schröder)	0	Gerhard Schröder war Bundeskanzler.	Gerhard Schröder was Federal Chancellor.
+3	große	big, large	0	Berlin ist eine große Stadt.	Berlin is a big city.
+3	größten	biggest, largest	0	Die größten Parteien bilden die Regierung.	The largest parties form the government.
+3	gründe	(I) found, establish	0	Ich gründe einen Verein.	I am founding a club.
+3	gut	good	0	Das Essen hier ist gut.	The food here is good.
+3	halten	to hold; to keep	0	Wir müssen uns an die Regeln halten.	We have to keep to the rules.
+3	Haut	skin (skin color)	0	Die Farbe der Haut spielt keine Rolle.	The colour of the skin does not matter.
+3	heiraten	to marry	0	Sie wollen im Mai heiraten.	They want to marry in May.
+3	helfen	to help	0	Können Sie mir bitte helfen?	Can you please help me?
+3	heute	today	0	Heute ist ein Feiertag.	Today is a public holiday.
+3	hohe	high	0	Das Gericht hat eine hohe Strafe gegeben.	The court gave a high penalty.
+3	Holocaust	Holocaust	0	Der Holocaust darf nie vergessen werden.	The Holocaust must never be forgotten.
+3	Italien	Italy	0	Italien liegt im Süden von Europa.	Italy is in the south of Europe.
+3	jemand	someone	0	Kann mir jemand helfen?	Can someone help me?
+3	Jugendamt	youth welfare office	0	Das Jugendamt hilft Familien mit Kindern.	The youth welfare office helps families with children.
+3	Juni	June	0	Im Juni ist das Wetter warm.	In June the weather is warm.
+3	kam	came	0	Er kam vor zehn Jahren nach Deutschland.	He came to Germany ten years ago.
+3	Kohl	Kohl (Helmut Kohl, chancellor)	0	Helmut Kohl war lange Bundeskanzler.	Helmut Kohl was Federal Chancellor for a long time.
+3	König	king	0	Deutschland hat keinen König.	Germany has no king.
+3	Kündigung	termination, dismissal, notice	0	Die Kündigung muss schriftlich sein.	The notice of termination must be in writing.
+3	lasse	(I) let, have (something done)	0	Ich lasse mein Auto reparieren.	I am having my car repaired.
+3	lernen	to learn	0	Wir lernen für den Test.	We are studying for the test.
+3	Linke	The Left (party); left	0	Die Linke sitzt im Bundestag.	The Left party sits in the Bundestag.
+3	London	London	0	London ist die Hauptstadt von Großbritannien.	London is the capital of Great Britain.
+3	Luft	air	0	Die Luft ist heute sehr klar.	The air is very clear today.
+3	Mai	May	0	Der 1. Mai ist der Tag der Arbeit.	1 May is Labour Day.
+3	Mecklenburg-Vorpommern	Mecklenburg-Western Pomerania	0	Schwerin liegt in Mecklenburg-Vorpommern.	Schwerin is in Mecklenburg-Western Pomerania.
+3	meint	means, thinks	0	Er meint, die Regierung macht Fehler.	He thinks the government is making mistakes.
+3	Militär	military	0	Das Militär heißt in Deutschland Bundeswehr.	In Germany the military is called Bundeswehr.
+3	möglich	possible	0	Ist das möglich?	Is that possible?
+3	Niemand	nobody	0	Niemand darf die Presse zensieren.	Nobody may censor the press.
+3	Nordrhein-Westfalen	North Rhine-Westphalia	0	Köln liegt in Nordrhein-Westfalen.	Cologne is in North Rhine-Westphalia.
+3	Norwegen	Norway	0	Norwegen liegt im Norden von Europa.	Norway is in the north of Europe.
+3	offen	open(ly)	0	Das Amt ist heute offen.	The office is open today.
+3	Opposition	opposition	0	Die Opposition kritisiert die Regierung.	The opposition criticises the government.
+3	Paris	Paris	0	Paris ist die Hauptstadt von Frankreich.	Paris is the capital of France.
+3	Partner	partner	0	Mein Partner arbeitet in Berlin.	My partner works in Berlin.
+3	Programm	program	0	Die Partei hat ein neues Programm.	The party has a new programme.
+3	regelmäßig	regular(ly)	0	Ich bezahle regelmäßig meine Beiträge.	I pay my contributions regularly.
+3	religiöse	religious	0	Religiöse Feste sind oft Feiertage.	Religious festivals are often public holidays.
+3	Renten	pensions (pension insurance …)	0	Die Renten kommen jeden Monat.	The pensions come every month.
+3	Saarland	Saarland (federal state)	0	Saarbrücken liegt im Saarland.	Saarbrücken is in Saarland.
+3	Scheidung	divorce	0	Nach der Scheidung leben sie getrennt.	After the divorce they live separately.
+3	Schloss	castle, palace	0	Das Schloss ist sehr alt.	The castle is very old.
+3	schlägt	proposes; hits	0	Der Bundespräsident schlägt einen Kanzler vor.	The Federal President proposes a chancellor.
+3	Schmidt	Schmidt (Helmut Schmidt, chancellor)	0	Helmut Schmidt war Bundeskanzler.	Helmut Schmidt was Federal Chancellor.
+3	Schröder	Schröder (Gerhard Schröder, chancellor)	0	Gerhard Schröder kam nach Kohl.	Gerhard Schröder came after Kohl.
+3	Schutz	protection	0	Der Staat gibt Schutz vor Gewalt.	The state provides protection from violence.
+3	Soldaten	soldiers	0	Die Soldaten gehören zur Bundeswehr.	The soldiers belong to the Bundeswehr.
+3	Sozialistische	socialist	0	Die SED war die Sozialistische Einheitspartei.	The SED was the Socialist Unity Party.
+3	Sportverein	sports club	0	Mein Sohn ist in einem Sportverein.	My son is in a sports club.
+3	Steuererklärung	tax return	0	Die Steuererklärung geht an das Finanzamt.	The tax return goes to the tax office.
+3	Straße	street, road	0	Die Straße ist heute gesperrt.	The street is closed today.
+3	Synagoge	synagogue	0	Die Synagoge ist ein Haus für Gebete.	The synagogue is a house for prayers.
+3	Tag	day	0	Der 3. Oktober ist ein besonderer Tag.	3 October is a special day.
+3	Unternehmen	company, enterprise	0	Das Unternehmen sucht neue Mitarbeiter.	The company is looking for new employees.
+3	Vater	father	0	Mein Vater ist Rentner.	My father is a pensioner.
+3	verantwortlich	responsible	0	Der Minister ist für die Schulen verantwortlich.	The minister is responsible for the schools.
+3	verlieren	to lose	0	Eine Partei kann die Wahl verlieren.	A party can lose the election.
+3	vertritt	represents	0	Der Abgeordnete vertritt die Bürger.	The member of parliament represents the citizens.
+3	Verwaltung	administration	0	Die Verwaltung der Stadt ist im Rathaus.	The city administration is in the town hall.
+3	Wappen	coat of arms	0	Das Wappen zeigt einen Adler.	The coat of arms shows an eagle.
+3	Wechsel	change, switch	0	Es gab einen Wechsel in der Regierung.	There was a change in the government.
+3	zuständig	responsible, in charge	0	Das Finanzamt ist für Steuern zuständig.	The tax office is responsible for taxes.
+3	Zwang	coercion, compulsion	0	Niemand darf unter Zwang wählen.	Nobody may vote under coercion.
+3	zwischen	between	0	Zwischen 1949 und 1990 gab es zwei Staaten.	Between 1949 and 1990 there were two states.
+3	äußern	to express, to voice	0	Jeder darf seine Meinung äußern.	Everyone may express their opinion.
+2	Abendgymnasium	evening high school	0	Am Abendgymnasium kann man das Abitur nachholen.	At an evening high school you can catch up on the Abitur.
+2	abgeben	to hand in, to cast (a vote)	0	Ich möchte meine Stimme abgeben.	I would like to cast my vote.
+2	Abstimmungen	votes, ballots	0	Im Bundestag gibt es viele Abstimmungen.	There are many votes in the Bundestag.
+2	allein	alone	0	Sie lebt allein in einer Wohnung.	She lives alone in a flat.
+2	Amt	office, agency	0	Das Amt ist bis 16 Uhr geöffnet.	The office is open until 4 p.m.
+2	Amtsgericht	local/district court	0	Das Amtsgericht ist in der Stadt.	The local court is in the town.
+2	angestellt	employed	0	Er ist bei einer Firma angestellt.	He is employed at a company.
+2	Angst	fear	0	Niemand muss Angst vor der Polizei haben.	Nobody has to be afraid of the police.
+2	anmelden	to register	0	Ich muss mich in der Stadt anmelden.	I have to register in the town.
+2	Anne	Anne (first name: Anne Frank)	0	Anne Frank schrieb ein Tagebuch.	Anne Frank wrote a diary.
+2	Ansprechpartner	contact person	0	Wer ist mein Ansprechpartner im Amt?	Who is my contact person at the office?
+2	Anspruch	claim, entitlement	0	Ich habe Anspruch auf Urlaub.	I am entitled to holiday.
+2	Anwesenheitskontrolle	attendance check	0	Bei der Sitzung gibt es eine Anwesenheitskontrolle.	At the session there is an attendance check.
+2	Armee	army	0	Die Armee heißt in Deutschland Bundeswehr.	In Germany the army is called Bundeswehr.
+2	Arzt	doctor, physician	0	Der Arzt hat eine Schweigepflicht.	The doctor has a duty of confidentiality.
+2	Ausland	foreign countries, abroad	0	Er arbeitet im Ausland.	He works abroad.
+2	Ausländer	foreigner	0	Ein Ausländer darf hier nicht wählen.	A foreigner may not vote here.
+2	Außenminister	foreign minister	0	Der Außenminister reist nach Paris.	The foreign minister travels to Paris.
+2	Baden-Württemberg	Baden-Württemberg (federal state)	0	Stuttgart liegt in Baden-Württemberg.	Stuttgart is in Baden-Württemberg.
+2	befinden	to be located	0	Wo befinden wir uns hier?	Where are we located here?
+2	behandelt	treated	0	Alle werden gleich behandelt.	Everyone is treated equally.
+2	beigetreten	joined, acceded	0	Die DDR ist 1990 der Bundesrepublik beigetreten.	The GDR joined the Federal Republic in 1990.
+2	Beiträge	contributions	0	Die Beiträge für die Versicherung sind hoch.	The contributions for the insurance are high.
+2	bekannt	known, famous	0	Willy Brandt ist sehr bekannt.	Willy Brandt is very well known.
+2	Benachrichtigung	notification	0	Vor der Wahl kommt eine Benachrichtigung.	Before the election a notification arrives.
+2	berühmte	famous	0	Anne Frank ist eine berühmte Person.	Anne Frank is a famous person.
+2	Bescheid	official notice; Bescheid wissen = to know	0	Ich habe einen Bescheid vom Amt bekommen.	I received an official notice from the office.
+2	beschäftigt	employed; busy	0	Die Firma hat 100 Menschen beschäftigt.	The company employs 100 people.
+2	besondere	special	0	Das ist eine besondere Aufgabe.	That is a special task.
+2	Betriebsprüfer	company auditor	0	Der Betriebsprüfer kommt vom Finanzamt.	The company auditor comes from the tax office.
+2	Bevölkerung	population	0	Die Bevölkerung wählt das Parlament.	The population elects the parliament.
+2	bewirbt	applies (for)	0	Sie bewirbt sich um eine Stelle.	She is applying for a job.
+2	Bewohner	resident, occupant	0	Die Bewohner kennen ihre Nachbarn.	The residents know their neighbours.
+2	Bonn	Bonn (former capital)	0	Bonn war die Hauptstadt bis 1990.	Bonn was the capital until 1990.
+2	Botschafter	ambassador	0	Der Botschafter kommt aus Japan.	The ambassador comes from Japan.
+2	bunte	colorful	0	Die Kinder tragen bunte Masken.	The children wear colourful masks.
+2	damalige	of that time, then-	0	Der damalige Kanzler hieß Kohl.	The chancellor at that time was called Kohl.
+2	dauert	lasts, takes (time)	0	Die Sitzung dauert zwei Stunden.	The session lasts two hours.
+2	Diskussion	discussion	0	Im Bundestag gibt es eine Diskussion.	There is a discussion in the Bundestag.
+2	Ehegatten	spouses	0	Die Ehegatten wohnen zusammen.	The spouses live together.
+2	Ehepaar	married couple	0	Das Ehepaar hat zwei Kinder.	The married couple has two children.
+2	Ehepartner	spouse, marriage partner	0	Mein Ehepartner arbeitet in der Stadt.	My spouse works in the city.
+2	Eier	eggs	0	Zu Ostern bemalen wir Eier.	At Easter we paint eggs.
+2	einhalten	to observe, to comply with	0	Wir müssen die Regeln einhalten.	We must observe the rules.
+2	Einhaltung	compliance, observance	0	Die Polizei prüft die Einhaltung der Gesetze.	The police check compliance with the laws.
+2	einig	united; in agreement	0	Die Parteien sind sich nicht einig.	The parties do not agree.
+2	einmal	once	0	Ich war einmal in Berlin.	I was in Berlin once.
+2	Einwilligung	consent	0	Ohne Einwilligung darf der Arzt nichts sagen.	Without consent the doctor may not say anything.
+2	einzelne	individual, single	0	Jeder einzelne Bürger hat eine Stimme.	Every single citizen has one vote.
+2	empfangen	to receive	0	Der Präsident hat den Botschafter empfangen.	The president received the ambassador.
+2	Engelbert	Engelbert (first name)	0	Engelbert ist ein alter deutscher Vorname.	Engelbert is an old German first name.
+2	Englisch	English	0	Sie spricht gut Englisch.	She speaks English well.
+2	Erhard	Erhard (Ludwig Erhard, chancellor)	0	Ludwig Erhard war der zweite Bundeskanzler.	Ludwig Erhard was the second Federal Chancellor.
+2	erinnert	reminds; remembers	0	Der Gedenktag erinnert an die Opfer.	The remembrance day reminds us of the victims.
+2	Erlaubnis	permission, permit	0	Für den Bau braucht man eine Erlaubnis.	You need a permit for the construction.
+2	Erststimmen	first votes (in federal elections)	0	Mit den Erststimmen wählt man eine Person.	With the first votes you elect a person.
+2	FDP	FDP (Free Democratic Party)	0	Die FDP ist eine kleine Partei.	The FDP is a small party.
+2	Flugzeug	airplane	0	Das Flugzeug fliegt nach Japan.	The plane flies to Japan.
+2	Fragen	questions	0	Der Test hat 33 Fragen.	The test has 33 questions.
+2	friedlich	peaceful(ly)	0	Die Demonstration war friedlich.	The demonstration was peaceful.
+2	Funktion	function	0	Welche Funktion hat der Bundesrat?	What function does the Bundesrat have?
+2	Fürstentum	principality	0	Liechtenstein ist ein Fürstentum.	Liechtenstein is a principality.
+2	gar	at all (gar nicht = not at all)	0	Das ist gar nicht schwer.	That is not difficult at all.
+2	gebaut	built	0	Die Mauer wurde 1961 gebaut.	The wall was built in 1961.
+2	Gebet	prayer	0	In der Kirche gibt es ein Gebet.	There is a prayer in the church.
+2	Geburt	birth	0	Nach der Geburt bekommt das Kind einen Namen.	After the birth the child gets a name.
+2	Gedenktag	remembrance day	0	Der 27. Januar ist ein Gedenktag.	27 January is a remembrance day.
+2	gemeinsam	together, jointly	0	Wir lösen die Aufgabe gemeinsam.	We solve the task together.
+2	Genehmigung	approval, permit	0	Für die Demonstration braucht man eine Genehmigung.	You need approval for the demonstration.
+2	Geschäfte	shops; business dealings	0	Die Geschäfte sind am Sonntag zu.	The shops are closed on Sunday.
+2	Gesundheitsamt	public health office	0	Das Gesundheitsamt informiert über Krankheiten.	The public health office informs about diseases.
+2	geteilt	divided	0	Deutschland war lange geteilt.	Germany was divided for a long time.
+2	getrennt	separated	0	Sie leben seit einem Jahr getrennt.	They have been living separately for a year.
+2	Gewerkschaften	trade unions	0	Die Gewerkschaften helfen den Arbeitnehmern.	The trade unions help the employees.
+2	geöffnet	open(ed)	0	Das Amt ist bis 16 Uhr geöffnet.	The office is open until 4 p.m.
+2	Gott	God	0	Viele Menschen glauben an Gott.	Many people believe in God.
+2	Griechenland	Greece	0	Griechenland liegt am Meer.	Greece is by the sea.
+2	Gründung	founding, establishment	0	Die Gründung der Bundesrepublik war 1949.	The founding of the Federal Republic was in 1949.
+2	Haftpflicht	liability (insurance)	0	Für das Auto braucht man eine Haftpflicht.	You need liability insurance for the car.
+2	Hamburg	Hamburg	0	Hamburg ist eine große Stadt im Norden.	Hamburg is a big city in the north.
+2	Hauptaufgabe	main task	0	Die Hauptaufgabe der Gerichte ist das Recht.	The main task of the courts is the law.
+2	Hauptschule	secondary school (basic track)	0	Nach der Hauptschule beginnt oft eine Ausbildung.	After secondary school an apprenticeship often begins.
+2	hieß	was called	0	Die DDR hieß Deutsche Demokratische Republik.	The GDR was called the German Democratic Republic.
+2	hilft	helps	0	Das Sozialamt hilft armen Menschen.	The social welfare office helps poor people.
+2	Hochschule	university, college	0	Mit dem Abitur darf man an die Hochschule.	With the Abitur you may go to university.
+2	häufigsten	most frequent	0	Das sind die häufigsten Wörter im Test.	These are the most frequent words in the test.
+2	immer	always	0	Die Wahl ist immer geheim.	The election is always secret.
+2	Interessenverbände	interest groups, lobbies	0	Interessenverbände sprechen mit der Regierung.	Interest groups talk with the government.
+2	Islam	Islam	0	Der Islam ist eine Religion.	Islam is a religion.
+2	Japan	Japan	0	Japan liegt in Asien.	Japan is in Asia.
+2	jetzige	current, present	0	Der jetzige Kanzler wohnt in Berlin.	The current chancellor lives in Berlin.
+2	Juli	July	0	Im Juli haben die Kinder Ferien.	In July the children have holidays.
+2	junge	young	0	Die junge Frau geht zur Wahl.	The young woman goes to vote.
+2	Koalition	coalition	0	Zwei Parteien bilden eine Koalition.	Two parties form a coalition.
+2	kommen	to come	0	Viele Menschen kommen aus dem Ausland.	Many people come from abroad.
+2	kommt	comes	0	Der Brief kommt vom Finanzamt.	The letter comes from the tax office.
+2	kommunistische	communist	0	Die DDR hatte eine kommunistische Partei.	The GDR had a communist party.
+2	Kostüme	costumes	0	An Karneval tragen die Kinder Kostüme.	At carnival the children wear costumes.
+2	Krieg	war	0	Der Krieg endete im Mai 1945.	The war ended in May 1945.
+2	Kritik	criticism	0	Kritik an der Regierung ist erlaubt.	Criticism of the government is allowed.
+2	kritisieren	to criticize	0	Die Presse darf die Regierung kritisieren.	The press may criticise the government.
+2	Kultur	culture	0	Jedes Land hat eine eigene Kultur.	Every country has its own culture.
+2	Kürbisse	pumpkins	0	Im Herbst schmücken wir Kürbisse.	In autumn we decorate pumpkins.
+2	lange	long (time)	0	Die Sitzung dauert lange.	The session lasts a long time.
+2	Leistung	performance; benefit, service	0	Die Versicherung bezahlt eine Leistung.	The insurance pays a benefit.
+2	Leiter	leader, head; ladder	0	Der Leiter der Schule heißt Herr Meier.	The head of the school is called Mr Meier.
+2	letzten	last	0	Im letzten Jahr war eine Wahl.	Last year there was an election.
+2	Lohnsteuer	wage/income tax	0	Die Lohnsteuer geht an das Finanzamt.	The wage tax goes to the tax office.
+2	Ludwig	Ludwig (first name: Erhard)	0	Ludwig Erhard war Bundeskanzler.	Ludwig Erhard was Federal Chancellor.
+2	Luxemburg	Luxembourg	0	Luxemburg ist ein kleines Nachbarland.	Luxembourg is a small neighbouring country.
+2	Maik	Maik (first name)	0	Maik geht heute zur Arbeit.	Maik is going to work today.
+2	Masken	masks	0	An Karneval tragen viele Menschen Masken.	At carnival many people wear masks.
+2	Mieter	tenant	0	Der Mieter bezahlt jeden Monat die Miete.	The tenant pays the rent every month.
+2	Migranten	migrants (m.)	0	Viele Migranten leben in Deutschland.	Many migrants live in Germany.
+2	Migrantinnen	migrants (f.)	0	Die Migrantinnen lernen Deutsch.	The migrant women are learning German.
+2	Mindestanteil	minimum share/percentage	0	Eine Partei braucht einen Mindestanteil von fünf Prozent.	A party needs a minimum share of five percent.
+2	Moschee	mosque	0	Die Moschee ist ein Haus für Gebete.	The mosque is a house for prayers.
+2	Männer	men	0	Männer und Frauen sind gleich.	Men and women are equal.
+2	München	Munich	0	München ist die Hauptstadt von Bayern.	Munich is the capital of Bavaria.
+2	Nachbarn	neighbors	0	Meine Nachbarn sind sehr nett.	My neighbours are very nice.
+2	nachholen	to catch up on, to make up for	0	Man kann das Abitur später nachholen.	You can catch up on the Abitur later.
+2	Nazi	Nazi	0	Die Nazi-Zeit dauerte von 1933 bis 1945.	The Nazi period lasted from 1933 to 1945.
+2	Niedersachsen	Lower Saxony (federal state)	0	Hannover liegt in Niedersachsen.	Hanover is in Lower Saxony.
+2	normalerweise	normally, usually	0	Normalerweise ist die Wahl am Sonntag.	Normally the election is on a Sunday.
+2	November	November	0	Im November wird es früh dunkel.	In November it gets dark early.
+2	offiziell	official(ly)	0	Der Tag ist offiziell ein Feiertag.	The day is officially a public holiday.
+2	oft	often	0	Ich gehe oft ins Restaurant.	I often go to a restaurant.
+2	Oktober	October	0	Der 3. Oktober ist der Tag der Deutschen Einheit.	3 October is the Day of German Unity.
+2	Opfer	victim(s), sacrifice	0	Wir erinnern an die Opfer des Krieges.	We remember the victims of the war.
+2	Organ	organ, (state) body	0	Der Bundestag ist ein Organ des Staates.	The Bundestag is a body of the state.
+2	Passkontrolle	passport control	0	Am Flughafen gibt es eine Passkontrolle.	At the airport there is a passport control.
+2	Pfarramt	parish office	0	Das Pfarramt ist neben der Kirche.	The parish office is next to the church.
+2	Pfingsten	Pentecost, Whitsun	0	An Pfingsten haben viele Menschen frei.	At Pentecost many people have a day off.
+2	Pflegeversicherung	long-term care insurance	0	Die Pflegeversicherung hilft alten Menschen.	Long-term care insurance helps old people.
+2	Planwirtschaft	planned economy	0	Die DDR hatte eine Planwirtschaft.	The GDR had a planned economy.
+2	Premierminister	prime minister	0	Großbritannien hat einen Premierminister.	Great Britain has a prime minister.
+2	Privatuniversität	private university	0	Eine Privatuniversität kostet viel Geld.	A private university costs a lot of money.
+2	Problemen	problems	0	Bei Problemen hilft das Amt.	In case of problems the office helps.
+2	Prozess	trial; process	0	Der Prozess vor Gericht dauert lange.	The trial in court takes a long time.
+2	Regeln	rules	0	Alle müssen die Regeln kennen.	Everyone has to know the rules.
+2	Reineke	Reineke (surname; Reineke Fuchs)	0	Reineke Fuchs ist eine alte Geschichte.	Reineke Fuchs is an old story.
+2	reisen	to travel	0	In Europa kann man frei reisen.	In Europe you can travel freely.
+2	Restaurant	restaurant	0	Das Restaurant ist heute geöffnet.	The restaurant is open today.
+2	richtet	judges; directs	0	Das Gericht richtet nach dem Gesetz.	The court judges according to the law.
+2	richtig	correct, right	0	Diese Antwort ist richtig.	This answer is correct.
+2	Rollstuhl	wheelchair	0	Der Mann im Rollstuhl braucht einen Aufzug.	The man in the wheelchair needs a lift.
+2	Rumänien	Romania	0	Rumänien ist ein Land in Europa.	Romania is a country in Europe.
+2	rund	around, approximately; round	0	In Deutschland leben rund 83 Millionen Menschen.	Around 83 million people live in Germany.
+2	Römischen	Roman (Treaties of Rome)	0	Die Römischen Verträge kamen 1957.	The Treaties of Rome came in 1957.
+2	sagen	to say	0	Jeder darf seine Meinung sagen.	Everyone may say their opinion.
+2	Schichtarbeiter	shift worker	0	Ein Schichtarbeiter arbeitet auch in der Nacht.	A shift worker also works at night.
+2	Schleswig-Holstein	Schleswig-Holstein (federal state)	0	Kiel liegt in Schleswig-Holstein.	Kiel is in Schleswig-Holstein.
+2	schmücken	to decorate	0	Wir schmücken den Tannenbaum.	We decorate the Christmas tree.
+2	schnell	fast, quick(ly)	0	Das Amt arbeitet sehr schnell.	The office works very fast.
+2	Schulabschluss	school-leaving qualification	0	Ohne Schulabschluss ist es schwieriger.	Without a school-leaving qualification it is more difficult.
+2	Schulpolitik	education policy	0	Die Schulpolitik machen die Länder.	Education policy is made by the federal states.
+2	schwarz-rot-gold	black-red-gold (German flag)	0	Die Flagge ist schwarz-rot-gold.	The flag is black-red-gold.
+2	Schwarzarbeiter	illicit/undeclared worker	0	Ein Schwarzarbeiter bezahlt keine Steuern.	An undeclared worker pays no taxes.
+2	Schweden	Sweden	0	Schweden liegt im Norden von Europa.	Sweden is in the north of Europe.
+2	Schweigepflicht	duty of confidentiality	0	Der Arzt hat eine Schweigepflicht.	The doctor has a duty of confidentiality.
+2	schwieriger	more difficult	0	Diese Aufgabe ist schwieriger.	This task is more difficult.
+2	Schöffe	lay judge (m.)	0	Ein Schöffe hilft dem Richter im Gericht.	A lay judge helps the judge in court.
+2	Schöffin	lay judge (f.)	0	Meine Nachbarin ist Schöffin am Gericht.	My neighbour is a lay judge at the court.
+2	Schüler	pupil, student	0	Der Schüler lernt für die Schule.	The pupil studies for school.
+2	Senator	senator	0	Hamburg hat einen Senator für Schulen.	Hamburg has a senator for schools.
+2	Soldatinnen	(female) soldiers	0	Soldatinnen und Soldaten sind bei der Bundeswehr.	Female and male soldiers are in the Bundeswehr.
+2	spenden	to donate	0	Viele Menschen spenden Geld.	Many people donate money.
+2	spielen	to play	0	Die Kinder spielen im Garten.	The children play in the garden.
+2	Sportler	athlete	0	Der Sportler trainiert jeden Tag.	The athlete trains every day.
+2	Stasi	Stasi (GDR secret police)	0	Die Stasi war die Geheimpolizei der DDR.	The Stasi was the secret police of the GDR.
+2	Stellvertreter	deputy, representative	0	Der Stellvertreter kommt, wenn der Chef fehlt.	The deputy comes when the boss is absent.
+2	Steuern	taxes	0	Wir bezahlen Steuern an den Staat.	We pay taxes to the state.
+2	Steuerzahler	taxpayer	0	Der Steuerzahler bezahlt die Schulen.	The taxpayer pays for the schools.
+2	Stimmabgabe	casting of votes	0	Die Stimmabgabe ist geheim.	The casting of votes is secret.
+2	Strafe	punishment, penalty	0	Für die Tat gibt es eine Strafe.	There is a punishment for the deed.
+2	Straftäter	offender, criminal	0	Der Straftäter kommt vor Gericht.	The offender goes to court.
+2	Straßburg	Strasbourg	0	Das Europäische Parlament ist in Straßburg.	The European Parliament is in Strasbourg.
+2	Städte	cities	0	Berlin und Hamburg sind große Städte.	Berlin and Hamburg are big cities.
+2	Sybille	Sybille (first name)	0	Sybille arbeitet im Rathaus.	Sybille works at the town hall.
+2	Tannenbaum	fir/Christmas tree	0	Zu Weihnachten steht ein Tannenbaum im Haus.	At Christmas a fir tree stands in the house.
+2	Tod	death	0	Nach dem Tod von Adenauer kam Erhard.	After Adenauer's death came Erhard.
+2	tragen	to carry; to wear	0	Die Bürger tragen die Kosten mit.	The citizens help to carry the costs.
+2	Tschechien	Czech Republic	0	Tschechien ist ein Nachbarland von Deutschland.	The Czech Republic is a neighbouring country of Germany.
+2	tätig	active, working	0	Sie ist im Ehrenamt tätig.	She is active in voluntary work.
+2	Tür	door	0	Bitte machen Sie die Tür zu.	Please close the door.
+2	Türkei	Turkey	0	Viele Gastarbeiter kamen aus der Türkei.	Many guest workers came from Turkey.
+2	Uhr	clock; o'clock	0	Das Amt macht um 16 Uhr zu.	The office closes at 4 o'clock.
+2	unantastbar	inviolable (human dignity)	0	Die Würde des Menschen ist unantastbar.	Human dignity is inviolable.
+2	Ungarn	Hungary	0	Ungarn liegt in Europa.	Hungary is in Europe.
+2	Universität	university	0	Nach dem Abitur geht er an die Universität.	After the Abitur he goes to university.
+2	Unternehmer	entrepreneur	0	Der Unternehmer hat eine eigene Firma.	The entrepreneur has his own company.
+2	verbieten	to forbid, to ban	0	Der Staat kann eine Partei verbieten.	The state can ban a party.
+2	Verbrechen	crime	0	Ein Verbrechen wird bestraft.	A crime is punished.
+2	verhaftet	arrested	0	Der Mann wurde von der Polizei verhaftet.	The man was arrested by the police.
+2	Vernichtung	extermination, destruction	0	Die Vernichtung der Juden war ein Verbrechen.	The extermination of the Jews was a crime.
+2	Versammlungsfreiheit	freedom of assembly	0	Die Versammlungsfreiheit steht im Grundgesetz.	Freedom of assembly is in the Basic Law.
+2	verschiedene	different, various	0	Es gibt verschiedene Parteien.	There are various parties.
+2	Versicherung	insurance	0	Die Versicherung bezahlt den Schaden.	The insurance pays for the damage.
+2	versorgt	provided for, cared for	0	Kranke Menschen werden gut versorgt.	Sick people are well cared for.
+2	Versorgung	supply, provision, care	0	Die Versorgung im Alter ist wichtig.	Provision in old age is important.
+2	vertreten	to represent	0	Die Abgeordneten vertreten das Volk.	The members of parliament represent the people.
+2	verändert	changed	0	Die Wahl hat viel verändert.	The election changed a lot.
+2	Vietnam	Vietnam	0	Viele Menschen kamen aus Vietnam in die DDR.	Many people came from Vietnam to the GDR.
+2	volljährig	of legal age (18+)	0	Mit 18 Jahren ist man volljährig.	At 18 you are of legal age.
+2	Vorschlag	proposal, suggestion	0	Der Vorschlag kommt vom Bundespräsidenten.	The proposal comes from the Federal President.
+2	Weihnachten	Christmas	0	An Weihnachten feiert die Familie zusammen.	At Christmas the family celebrates together.
+2	wende	(I) turn (to); die Wende = the 1989 turnaround	0	Ich wende mich an das Amt.	I turn to the office for help.
+2	West-Berlin	West Berlin	0	West-Berlin gehörte nicht zur DDR.	West Berlin did not belong to the GDR.
+2	wichtig	important	0	Diese Frage ist sehr wichtig.	This question is very important.
+2	Wochen	weeks	0	Der Urlaub dauert zwei Wochen.	The holiday lasts two weeks.
+2	Wohnort	place of residence	0	Mein Wohnort ist Nürnberg.	My place of residence is Nuremberg.
+2	Wohnung	apartment, flat	0	Die Wohnung hat drei Zimmer.	The flat has three rooms.
+2	Womit	with what	0	Womit kann ich Ihnen helfen?	With what can I help you?
