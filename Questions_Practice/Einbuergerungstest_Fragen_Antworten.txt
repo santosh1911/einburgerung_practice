@@ -1657,7 +1657,7 @@ D_EN: all people
 LOESUNG: d - alle Menschen / all people
 
 === FRAGE 119 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wahlen in Deutschland sind frei. Was bedeutet das?
 FRAGE_EN: Elections in Germany are free. What does that mean?
 A_DE: Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen.
@@ -1671,7 +1671,7 @@ D_EN: I can freely decide where I want to go to vote.
 LOESUNG: c - Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte. / Every person can decide without compulsion whether they want to vote and whom they want to vote for.
 
 === FRAGE 120 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Das Wahlsystem in Deutschland ist ein …
 FRAGE_EN: The electoral system in Germany is a …
 A_DE: Zensuswahlrecht.
@@ -1699,7 +1699,7 @@ D_EN: guideline.
 LOESUNG: a - 5%-Hürde. / 5% threshold.
 
 === FRAGE 122 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …
 FRAGE_EN: Which principle do elections in Germany follow? Elections in Germany are …
 A_DE: frei, gleich, geheim.
@@ -1727,7 +1727,7 @@ D_EN: attendance check in the Bundesrat for votes
 LOESUNG: c - Mindestanteil an Wählerstimmen, um ins Parlament zu kommen / minimum share of voter votes to enter parliament
 
 === FRAGE 124 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Die Bundestagswahl in Deutschland ist die Wahl …
 FRAGE_EN: The federal election (Bundestagswahl) in Germany is the election …
 A_DE: der Bundeskanzlerin/des Bundeskanzlers.
@@ -1741,7 +1741,7 @@ D_EN: of the Federal President.
 LOESUNG: c - des Parlaments für Deutschland. / of the parliament for Germany.
 
 === FRAGE 125 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, …
 FRAGE_EN: In a democracy, one function of regular elections is …
 A_DE: die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben.
@@ -1755,7 +1755,7 @@ D_EN: to give the poor more power.
 LOESUNG: b - nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen. / to enable a change of government according to the will of the majority of voters.
 
 === FRAGE 126 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
 FRAGE_EN: What do citizens eligible to vote in Germany receive before an election?
 A_DE: eine Wahlbenachrichtigung von der Gemeinde
@@ -1783,7 +1783,7 @@ D_EN: the small parties do not have enough money to pay the politicians.
 LOESUNG: c - viele kleine Parteien die Regierungsbildung erschweren. / many small parties make forming a government more difficult.
 
 === FRAGE 128 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
 FRAGE_EN: Members of parliament elected by the citizens are called …
 A_DE: Abgeordnete.
@@ -1797,7 +1797,7 @@ D_EN: minister presidents.
 LOESUNG: a - Abgeordnete. / deputies/members of parliament (Abgeordnete).
 
 === FRAGE 129 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Vom Volk gewählt wird in Deutschland …
 FRAGE_EN: Elected by the people in Germany is/are …
 A_DE: die Bundeskanzlerin/der Bundeskanzler.
@@ -1825,7 +1825,7 @@ D_EN: Ballot paper 4
 LOESUNG: a - Stimmzettel 1 / Ballot paper 1
 
 === FRAGE 131 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
 FRAGE_EN: In Germany, a mayor is …
 A_DE: die Leiterin/der Leiter einer Schule.
@@ -1937,7 +1937,7 @@ D_EN: report the employer to the police
 LOESUNG: c - Kündigungsschutzklage erheben / file an unfair dismissal claim (Kündigungsschutzklage)
 
 === FRAGE 139 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …
 FRAGE_EN: When does a court trial take place in Germany? When someone …
 A_DE: zu einer anderen Religion übertritt.
@@ -1951,7 +1951,7 @@ D_EN: has parked their car incorrectly and it is towed away.
 LOESUNG: b - eine Straftat begangen hat und angeklagt wird. / has committed a criminal offense and is charged.
 
 === FRAGE 140 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
 FRAGE_EN: What does a lay judge (Schöffin/Schöffe) do in Germany? He/she …
 A_DE: entscheidet mit Richterinnen/Richtern über Schuld und Strafe.
@@ -1965,7 +1965,7 @@ D_EN: defends the accused.
 LOESUNG: a - entscheidet mit Richterinnen/Richtern über Schuld und Strafe. / decides together with judges on guilt and punishment.
 
 === FRAGE 141 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?
 FRAGE_EN: Who advises people on legal questions in Germany and represents them in court?
 A_DE: eine Rechtsanwältin/ein Rechtsanwalt
@@ -1979,7 +1979,7 @@ D_EN: a public prosecutor
 LOESUNG: a - eine Rechtsanwältin/ein Rechtsanwalt / a lawyer
 
 === FRAGE 142 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
 FRAGE_EN: What is the main task of a judge in Germany? A judge …
 A_DE: vertritt Bürgerinnen und Bürger vor einem Gericht.
@@ -2007,7 +2007,7 @@ D_EN: legislative.
 LOESUNG: a - Judikative. / judiciary.
 
 === FRAGE 144 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Eine Richterin/ein Richter gehört in Deutschland zur …
 FRAGE_EN: In Germany, a judge belongs to the …
 A_DE: vollziehenden Gewalt.
@@ -2049,7 +2049,7 @@ D_EN: trial (Prozess)
 LOESUNG: d - Prozess / trial (Prozess)
 
 === FRAGE 147 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
 FRAGE_EN: What is the work of a judge in Germany?
 A_DE: Deutschland regieren
@@ -2091,7 +2091,7 @@ D_EN: playing football against Jews.
 LOESUNG: c - den Holocaust leugnen / denying the Holocaust
 
 === FRAGE 150 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 FRAGE_EN: A court lay judge (Gerichtsschöffin/Gerichtsschöffe) in Germany is …
 A_DE: die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.
