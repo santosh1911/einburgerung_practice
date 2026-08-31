@@ -145,7 +145,7 @@ D_EN: fines (monetary penalties)
 LOESUNG: d - die Geldstrafe / fines (monetary penalties)
 
 === FRAGE 11 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wie wird die Verfassung der Bundesrepublik Deutschland genannt?
 FRAGE_EN: What is the constitution of the Federal Republic of Germany called?
 A_DE: Grundgesetz
@@ -187,7 +187,7 @@ D_EN: all members of parliament who do not belong to the governing party/parties
 LOESUNG: d - alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören. / all members of parliament who do not belong to the governing party/parties.
 
 === FRAGE 14 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Meinungsfreiheit in Deutschland heißt, dass ich …
 FRAGE_EN: Freedom of opinion in Germany means that I …
 A_DE: Passanten auf der Straße beschimpfen darf.
@@ -229,7 +229,7 @@ D_EN: when criticizing the state
 LOESUNG: a - bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen / when publicly spreading false claims about individual persons
 
 === FRAGE 17 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Die deutschen Gesetze verbieten …
 FRAGE_EN: German laws prohibit …
 A_DE: Meinungsfreiheit der Einwohnerinnen und Einwohner.
@@ -453,7 +453,7 @@ D_EN: jurisdiction (the judiciary)
 LOESUNG: c - Presse / the press
 
 === FRAGE 33 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welche Aussage ist richtig? In Deutschland …
 FRAGE_EN: Which statement is correct? In Germany …
 A_DE: sind Staat und Religionsgemeinschaften voneinander getrennt.
@@ -481,7 +481,7 @@ D_EN: a welfare state
 LOESUNG: c - eine Monarchie / a monarchy
 
 === FRAGE 35 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Womit finanziert der deutsche Staat die Sozialversicherung?
 FRAGE_EN: How does the German state finance social insurance?
 A_DE: Kirchensteuer
@@ -509,7 +509,7 @@ D_EN: liability insurance
 LOESUNG: a - die Krankenversicherung / health insurance
 
 === FRAGE 37 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wie werden die Regierungschefinnen/Regierungschefs der meisten Bundesländer in Deutschland genannt?
 FRAGE_EN: What are the heads of government of most federal states in Germany called?
 A_DE: Erste Ministerin/Erster Minister
@@ -565,7 +565,7 @@ D_EN: Germany, united fatherland …
 LOESUNG: b - Einigkeit und Recht und Freiheit … / Unity and justice and freedom …
 
 === FRAGE 41 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Warum gibt es in einer Demokratie mehr als eine Partei?
 FRAGE_EN: Why is there more than one party in a democracy?
 A_DE: weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden
@@ -579,7 +579,7 @@ D_EN: to stimulate economic competition
 LOESUNG: a - weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden / because this way the different opinions of the citizens are represented
 
 === FRAGE 42 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer beschließt in Deutschland ein neues Gesetz?
 FRAGE_EN: Who passes a new law in Germany?
 A_DE: die Regierung
@@ -607,7 +607,7 @@ D_EN: if its program proposes a new direction
 LOESUNG: b - wenn sie gegen die Verfassung kämpft / if it fights against the constitution
 
 === FRAGE 44 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wen kann man als Bürgerin/Bürger in Deutschland nicht direkt wählen?
 FRAGE_EN: Whom can citizens in Germany not elect directly?
 A_DE: Abgeordnete des EU-Parlaments
@@ -621,7 +621,7 @@ D_EN: members of the Bundestag
 LOESUNG: b - Die Bundespräsidentin/den Bundespräsidenten / the Federal President
 
 === FRAGE 45 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Zu welcher Versicherung gehört die Pflegeversicherung?
 FRAGE_EN: To which insurance does long-term care insurance belong?
 A_DE: Sozialversicherung
@@ -649,7 +649,7 @@ D_EN: It produces cars and buses.
 LOESUNG: a - Er baut Straßen und Schulen. / It builds roads and schools.
 
 === FRAGE 47 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?
 FRAGE_EN: The German state has many tasks. Which task is not one of them?
 A_DE: Er bezahlt für alle Staatsangehörigen Urlaubsreisen.
@@ -663,7 +663,7 @@ D_EN: It supports athletes.
 LOESUNG: a - Er bezahlt für alle Staatsangehörigen Urlaubsreisen. / It pays for vacation trips for all citizens.
 
 === FRAGE 48 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?
 FRAGE_EN: Which body is not one of Germany's constitutional bodies?
 A_DE: der Bundesrat
@@ -677,7 +677,7 @@ D_EN: the government
 LOESUNG: c - die Bürgerversammlung / the citizens' assembly
 
 === FRAGE 49 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer bestimmt in Deutschland die Schulpolitik?
 FRAGE_EN: Who determines school policy in Germany?
 A_DE: die Lehrer und Lehrerinnen
@@ -691,7 +691,7 @@ D_EN: the universities
 LOESUNG: b - die Bundesländer / the federal states
 
 === FRAGE 50 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Die Wirtschaftsform in Deutschland nennt man …
 FRAGE_EN: The economic system in Germany is called …
 A_DE: freie Zentralwirtschaft.
@@ -705,7 +705,7 @@ D_EN: planned economy.
 LOESUNG: b - soziale Marktwirtschaft. / social market economy.
 
 === FRAGE 51 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Zu einem demokratischen Rechtsstaat gehört es nicht, dass …
 FRAGE_EN: It is not part of a democratic state under the rule of law that …
 A_DE: Menschen sich kritisch über die Regierung äußern können.
@@ -719,7 +719,7 @@ D_EN: someone commits a crime and is therefore arrested.
 LOESUNG: c - Menschen von einer Privatpolizei ohne Grund verhaftet werden. / people are arrested by a private police force without reason.
 
 === FRAGE 52 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was bedeutet "Volkssouveränität"? Alle Staatsgewalt geht vom ...
 FRAGE_EN: What does "popular sovereignty" mean? All state power emanates from the …
 A_DE: Volke aus.
@@ -747,7 +747,7 @@ D_EN: The state must abide by the laws.
 LOESUNG: d - Der Staat muss die Gesetze einhalten. / The state must abide by the laws.
 
 === FRAGE 54 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was ist keine staatliche Gewalt in Deutschland?
 FRAGE_EN: What is not a state power in Germany?
 A_DE: Legislative
@@ -761,7 +761,7 @@ D_EN: directive
 LOESUNG: d - Direktive / directive
 
 === FRAGE 55 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was zeigt dieses Bild?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
 FRAGE_EN: What does this picture show?
 A_DE: den Bundestagssitz in Berlin
@@ -775,7 +775,7 @@ D_EN: the Federal Chancellery in Berlin
 LOESUNG: a - den Bundestagssitz in Berlin / the seat of the Bundestag in Berlin
 
 === FRAGE 56 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welches Amt gehört in Deutschland zur Gemeindeverwaltung?
 FRAGE_EN: Which office belongs to the municipal administration in Germany?
 A_DE: Pfarramt
@@ -789,7 +789,7 @@ D_EN: Foreign Office
 LOESUNG: b - Ordnungsamt / public order office (Ordnungsamt)
 
 === FRAGE 57 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?
 FRAGE_EN: Who is usually elected President of the German Bundestag?
 A_DE: die/der älteste Abgeordnete im Parlament
@@ -803,7 +803,7 @@ D_EN: a member of the strongest parliamentary group
 LOESUNG: d - eine Abgeordnete/ein Abgeordneter der stärksten Fraktion / a member of the strongest parliamentary group
 
 === FRAGE 58 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?
 FRAGE_EN: Who appoints the ministers of the federal government in Germany?
 A_DE: die Präsidentin/der Präsident des Bundesverfassungsgerichtes
@@ -831,7 +831,7 @@ D_EN: about 1700 years ago
 LOESUNG: d - vor etwa 1700 Jahren / about 1700 years ago
 
 === FRAGE 60 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: In Deutschland gehören der Bundestag und der Bundesrat zur …
 FRAGE_EN: In Germany, the Bundestag and the Bundesrat belong to the …
 A_DE: Exekutive.
@@ -845,7 +845,7 @@ D_EN: judiciary.
 LOESUNG: b - Legislative. / legislative.
 
 === FRAGE 61 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was bedeutet "Volkssouveränität"?
 FRAGE_EN: What does "popular sovereignty" mean?
 A_DE: Die Königin/der König herrscht über das Volk.
@@ -873,7 +873,7 @@ D_EN: federal election (Bundestagswahl)
 LOESUNG: b - Landtagswahl / state parliament election (Landtagswahl)
 
 === FRAGE 63 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was gehört in Deutschland nicht zur Exekutive?
 FRAGE_EN: What is not part of the executive in Germany?
 A_DE: die Polizei
@@ -901,7 +901,7 @@ D_EN: federation, states, and municipalities.
 LOESUNG: d - Bund, Länder und Kommunen. / federation, states, and municipalities.
 
 === FRAGE 65 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Es gehört nicht zu den Aufgaben des Deutschen Bundestages, …
 FRAGE_EN: It is not one of the tasks of the German Bundestag to …
 A_DE: Gesetze zu entwerfen.
@@ -915,7 +915,7 @@ D_EN: form the federal cabinet.
 LOESUNG: d - das Bundeskabinett zu bilden. / form the federal cabinet.
 
 === FRAGE 66 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welche Städte haben die größten jüdischen Gemeinden in Deutschland?
 FRAGE_EN: Which cities have the largest Jewish communities in Germany?
 A_DE: Berlin und München
@@ -929,7 +929,7 @@ D_EN: Worms and Speyer
 LOESUNG: a - Berlin und München / Berlin and Munich
 
 === FRAGE 67 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?
 FRAGE_EN: What is above all a task of the federal states in Germany?
 A_DE: Verteidigungspolitik
@@ -1027,7 +1027,7 @@ D_EN: The Left and CDU/CSU.
 LOESUNG: a - CDU/CSU und AfD. / CDU/CSU and AfD.
 
 === FRAGE 74 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=yes; difficult=yes
 FRAGE_DE: Wie heißt das Parlament für ganz Deutschland?
 FRAGE_EN: What is the parliament for all of Germany called?
 A_DE: Bundesversammlung
@@ -1041,7 +1041,7 @@ D_EN: Federal Court of Justice (Bundesgerichtshof)
 LOESUNG: c - Bundestag / Bundestag
 
 === FRAGE 75 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wie heißt Deutschlands heutiges Staatsoberhaupt?
 FRAGE_EN: What is the name of Germany's current head of state?
 A_DE: Frank-Walter Steinmeier
@@ -1069,7 +1069,7 @@ D_EN: Christian Democratic Union
 LOESUNG: d - Christlich Demokratische Union / Christian Democratic Union
 
 === FRAGE 77 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was ist die Bundeswehr?
 FRAGE_EN: What is the Bundeswehr?
 A_DE: die deutsche Polizei
@@ -1097,7 +1097,7 @@ D_EN: Socially Just Party of Germany
 LOESUNG: c - Sozialdemokratische Partei Deutschlands / Social Democratic Party of Germany
 
 === FRAGE 79 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was bedeutet die Abkürzung FDP in Deutschland?
 FRAGE_EN: What does the abbreviation FDP mean in Germany?
 A_DE: Friedliche Demonstrative Partei
@@ -1111,7 +1111,7 @@ D_EN: Free Democratic Party
 LOESUNG: d - Freie Demokratische Partei / Free Democratic Party
 
 === FRAGE 80 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?
 FRAGE_EN: Which court in Germany is responsible for the interpretation of the Basic Law?
 A_DE: Oberlandesgericht
@@ -1125,7 +1125,7 @@ D_EN: Administrative Court
 LOESUNG: c - Bundesverfassungsgericht / Federal Constitutional Court
 
 === FRAGE 81 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?
 FRAGE_EN: Who elects the Federal Chancellor in Germany?
 A_DE: der Bundesrat
@@ -1139,7 +1139,7 @@ D_EN: the Bundestag
 LOESUNG: d - der Bundestag / the Bundestag
 
 === FRAGE 82 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer leitet das deutsche Bundeskabinett?
 FRAGE_EN: Who heads the German federal cabinet?
 A_DE: die Bundestagspräsidentin/der Bundestagspräsident
@@ -1153,7 +1153,7 @@ D_EN: the Federal Chancellor
 LOESUNG: d - die Bundeskanzlerin/der Bundeskanzler / the Federal Chancellor
 
 === FRAGE 83 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?
 FRAGE_EN: Who elects the German Federal Chancellor?
 A_DE: das Volk
@@ -1167,7 +1167,7 @@ D_EN: the federal government
 LOESUNG: c - der Bundestag / the Bundestag
 
 === FRAGE 84 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …
 FRAGE_EN: What is the main task of the German Federal President? He/she …
 A_DE: regiert das Land.
@@ -1181,7 +1181,7 @@ D_EN: monitors compliance with the laws.
 LOESUNG: c - repräsentiert das Land. / represents the country.
 
 === FRAGE 85 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer bildet den deutschen Bundesrat?
 FRAGE_EN: Who forms the German Bundesrat?
 A_DE: die Abgeordneten des Bundestages
@@ -1195,7 +1195,7 @@ D_EN: the party members
 LOESUNG: c - die Regierungsvertreter der Bundesländer / the government representatives of the federal states
 
 === FRAGE 86 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?
 FRAGE_EN: Who elects the Federal President in Germany?
 A_DE: die Bundesversammlung
@@ -1209,7 +1209,7 @@ D_EN: the Federal Constitutional Court
 LOESUNG: a - die Bundesversammlung / the Federal Assembly (Bundesversammlung)
 
 === FRAGE 87 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?
 FRAGE_EN: Who is the head of state of the Federal Republic of Germany?
 A_DE: die Bundeskanzlerin/der Bundeskanzler
@@ -1223,7 +1223,7 @@ D_EN: the President of the Bundestag
 LOESUNG: b - die Bundespräsidentin/der Bundespräsident / the Federal President
 
 === FRAGE 88 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Die parlamentarische Opposition im Deutschen Bundestag …
 FRAGE_EN: The parliamentary opposition in the German Bundestag …
 A_DE: kontrolliert die Regierung.
@@ -1237,7 +1237,7 @@ D_EN: proposes the heads of government of the states.
 LOESUNG: a - kontrolliert die Regierung. / controls (scrutinizes) the government.
 
 === FRAGE 89 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?
 FRAGE_EN: What do you call the association of members of a party in parliament in Germany?
 A_DE: Verband
@@ -1251,7 +1251,7 @@ D_EN: opposition
 LOESUNG: c - Fraktion / parliamentary group (Fraktion)
 
 === FRAGE 90 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch …
 FRAGE_EN: The German federal states participate in federal legislation through …
 A_DE: den Bundesrat.
@@ -1265,7 +1265,7 @@ D_EN: the federal government.
 LOESUNG: a - den Bundesrat. / the Bundesrat.
 
 === FRAGE 91 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=yes
 FRAGE_DE: In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …
 FRAGE_EN: In Germany, a change of government in a federal state can affect federal politics. Governing becomes …
 A_DE: schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.
@@ -1363,7 +1363,7 @@ D_EN: housing benefit
 LOESUNG: a - Sozialversicherung / social insurance
 
 === FRAGE 98 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=yes
 FRAGE_DE: Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
 FRAGE_EN: If members of the German Bundestag change their parliamentary group, …
 A_DE: dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.
@@ -1657,7 +1657,7 @@ D_EN: all people
 LOESUNG: d - alle Menschen / all people
 
 === FRAGE 119 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wahlen in Deutschland sind frei. Was bedeutet das?
 FRAGE_EN: Elections in Germany are free. What does that mean?
 A_DE: Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen.
@@ -1671,7 +1671,7 @@ D_EN: I can freely decide where I want to go to vote.
 LOESUNG: c - Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte. / Every person can decide without compulsion whether they want to vote and whom they want to vote for.
 
 === FRAGE 120 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Das Wahlsystem in Deutschland ist ein …
 FRAGE_EN: The electoral system in Germany is a …
 A_DE: Zensuswahlrecht.
@@ -1699,7 +1699,7 @@ D_EN: guideline.
 LOESUNG: a - 5%-Hürde. / 5% threshold.
 
 === FRAGE 122 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …
 FRAGE_EN: Which principle do elections in Germany follow? Elections in Germany are …
 A_DE: frei, gleich, geheim.
@@ -1727,7 +1727,7 @@ D_EN: attendance check in the Bundesrat for votes
 LOESUNG: c - Mindestanteil an Wählerstimmen, um ins Parlament zu kommen / minimum share of voter votes to enter parliament
 
 === FRAGE 124 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=yes; difficult=yes
 FRAGE_DE: Die Bundestagswahl in Deutschland ist die Wahl …
 FRAGE_EN: The federal election (Bundestagswahl) in Germany is the election …
 A_DE: der Bundeskanzlerin/des Bundeskanzlers.
@@ -1755,7 +1755,7 @@ D_EN: to give the poor more power.
 LOESUNG: b - nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen. / to enable a change of government according to the will of the majority of voters.
 
 === FRAGE 126 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
 FRAGE_EN: What do citizens eligible to vote in Germany receive before an election?
 A_DE: eine Wahlbenachrichtigung von der Gemeinde
@@ -1783,7 +1783,7 @@ D_EN: the small parties do not have enough money to pay the politicians.
 LOESUNG: c - viele kleine Parteien die Regierungsbildung erschweren. / many small parties make forming a government more difficult.
 
 === FRAGE 128 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
 FRAGE_EN: Members of parliament elected by the citizens are called …
 A_DE: Abgeordnete.
@@ -1797,7 +1797,7 @@ D_EN: minister presidents.
 LOESUNG: a - Abgeordnete. / deputies/members of parliament (Abgeordnete).
 
 === FRAGE 129 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Vom Volk gewählt wird in Deutschland …
 FRAGE_EN: Elected by the people in Germany is/are …
 A_DE: die Bundeskanzlerin/der Bundeskanzler.
@@ -1825,7 +1825,7 @@ D_EN: Ballot paper 4
 LOESUNG: a - Stimmzettel 1 / Ballot paper 1
 
 === FRAGE 131 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
 FRAGE_EN: In Germany, a mayor is …
 A_DE: die Leiterin/der Leiter einer Schule.
@@ -1937,7 +1937,7 @@ D_EN: report the employer to the police
 LOESUNG: c - Kündigungsschutzklage erheben / file an unfair dismissal claim (Kündigungsschutzklage)
 
 === FRAGE 139 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …
 FRAGE_EN: When does a court trial take place in Germany? When someone …
 A_DE: zu einer anderen Religion übertritt.
@@ -1951,7 +1951,7 @@ D_EN: has parked their car incorrectly and it is towed away.
 LOESUNG: b - eine Straftat begangen hat und angeklagt wird. / has committed a criminal offense and is charged.
 
 === FRAGE 140 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
 FRAGE_EN: What does a lay judge (Schöffin/Schöffe) do in Germany? He/she …
 A_DE: entscheidet mit Richterinnen/Richtern über Schuld und Strafe.
@@ -1979,7 +1979,7 @@ D_EN: a public prosecutor
 LOESUNG: a - eine Rechtsanwältin/ein Rechtsanwalt / a lawyer
 
 === FRAGE 142 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
 FRAGE_EN: What is the main task of a judge in Germany? A judge …
 A_DE: vertritt Bürgerinnen und Bürger vor einem Gericht.
@@ -2007,7 +2007,7 @@ D_EN: legislative.
 LOESUNG: a - Judikative. / judiciary.
 
 === FRAGE 144 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Eine Richterin/ein Richter gehört in Deutschland zur …
 FRAGE_EN: In Germany, a judge belongs to the …
 A_DE: vollziehenden Gewalt.
@@ -2049,7 +2049,7 @@ D_EN: trial (Prozess)
 LOESUNG: d - Prozess / trial (Prozess)
 
 === FRAGE 147 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
 FRAGE_EN: What is the work of a judge in Germany?
 A_DE: Deutschland regieren
@@ -2091,7 +2091,7 @@ D_EN: playing football against Jews.
 LOESUNG: c - den Holocaust leugnen / denying the Holocaust
 
 === FRAGE 150 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 FRAGE_EN: A court lay judge (Gerichtsschöffin/Gerichtsschöffe) in Germany is …
 A_DE: die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.
@@ -2301,7 +2301,7 @@ D_EN: Hitler becomes Reich President and has all parties banned.
 LOESUNG: c - Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört. / Jewish shops and synagogues are destroyed by National Socialists and their supporters.
 
 === FRAGE 165 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?
 FRAGE_EN: What was the name of the first Federal Chancellor of the Federal Republic of Germany?
 A_DE: Konrad Adenauer
@@ -2315,7 +2315,7 @@ D_EN: Willy Brandt
 LOESUNG: a - Konrad Adenauer / Konrad Adenauer
 
 === FRAGE 166 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Bei welchen Demonstrationen in Deutschland riefen die Menschen "Wir sind das Volk"?
 FRAGE_EN: At which demonstrations in Germany did people shout "We are the people" ("Wir sind das Volk")?
 A_DE: beim Arbeiteraufstand 1953 in der DDR
@@ -2357,7 +2357,7 @@ D_EN: Japan
 LOESUNG: d - Japan / Japan
 
 === FRAGE 169 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wann wurde die Bundesrepublik Deutschland gegründet?
 FRAGE_EN: When was the Federal Republic of Germany founded?
 A_DE: 1939
@@ -2385,7 +2385,7 @@ D_EN: the protection of human dignity
 LOESUNG: a - das Verbot von Parteien / the banning of parties
 
 === FRAGE 171 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Soziale Marktwirtschaft bedeutet, die Wirtschaft …
 FRAGE_EN: Social market economy means the economy …
 A_DE: steuert sich allein nach Angebot und Nachfrage.
@@ -2399,7 +2399,7 @@ D_EN: is guided by supply and demand, but the state ensures social balance.
 LOESUNG: d - richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich. / is guided by supply and demand, but the state ensures social balance.
 
 === FRAGE 172 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In welcher Besatzungszone wurde die DDR gegründet? In der …
 FRAGE_EN: In which occupation zone was the GDR founded? In the …
 A_DE: amerikanischen Besatzungszone
@@ -2483,7 +2483,7 @@ D_EN: Frankfurt/Oder
 LOESUNG: b - Berlin / Berlin
 
 === FRAGE 178 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
 FRAGE_EN: From June 1948 to May 1949, the citizens of West Berlin were supplied by an airlift. Which circumstance was responsible for this?
 A_DE: Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger.
@@ -2567,7 +2567,7 @@ D_EN: 1980s
 LOESUNG: b - 50er Jahre / 1950s
 
 === FRAGE 184 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?
 FRAGE_EN: On which legal basis was the State of Israel founded?
 A_DE: eine Resolution der Vereinten Nationen
@@ -2595,7 +2595,7 @@ D_EN: of Europe against the USA
 LOESUNG: a - des Warschauer Pakts gegen den Westen / of the Warsaw Pact against the West
 
 === FRAGE 186 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?
 FRAGE_EN: In 1953 there was an uprising in the GDR which for a long time was commemorated by a public holiday in the Federal Republic of Germany. When was that?
 A_DE: 1. Mai
@@ -2609,7 +2609,7 @@ D_EN: 9 November
 LOESUNG: b - 17. Juni / 17 June
 
 === FRAGE 187 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?
 FRAGE_EN: Which German state had a black-red-gold flag with hammer, compass, and wreath of grain?
 A_DE: Preußen
@@ -2623,7 +2623,7 @@ D_EN: GDR
 LOESUNG: d - DDR / GDR
 
 === FRAGE 188 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In welchem Jahr wurde die Mauer in Berlin gebaut?
 FRAGE_EN: In which year was the Wall built in Berlin?
 A_DE: 1953
@@ -2665,7 +2665,7 @@ D_EN: German Democratic Republic
 LOESUNG: d - Deutsche Demokratische Republik / German Democratic Republic
 
 === FRAGE 191 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wann wurde die Mauer in Berlin für alle geöffnet?
 FRAGE_EN: When was the Wall in Berlin opened for everyone?
 A_DE: 1987
@@ -2679,7 +2679,7 @@ D_EN: 1995
 LOESUNG: b - 1989 / 1989
 
 === FRAGE 192 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
 FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
 A_DE: Brandenburg
@@ -2791,7 +2791,7 @@ D_EN: the Ministry of Public Education.
 LOESUNG: b - das Ministerium für Staatssicherheit. / the Ministry for State Security.
 
 === FRAGE 200 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
 FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
 A_DE: Hessen
@@ -2861,7 +2861,7 @@ D_EN: The GDR occupied the Federal Republic of Germany.
 LOESUNG: b - Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten. / Today's five eastern federal states acceded to the Federal Republic of Germany.
 
 === FRAGE 205 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch …
 FRAGE_EN: With the accession of the GDR to the Federal Republic of Germany, the new federal states now also belong …
 A_DE: zur Europäischen Union.
@@ -2903,7 +2903,7 @@ D_EN: the European Alliance
 LOESUNG: c - im Warschauer Pakt / the Warsaw Pact
 
 === FRAGE 208 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was war die "Stasi"?
 FRAGE_EN: What was the "Stasi"?
 A_DE: der Geheimdienst im "Dritten Reich"
@@ -3001,7 +3001,7 @@ D_EN: black-yellow-red
 LOESUNG: a - schwarz-rot-gold / black-red-gold
 
 === FRAGE 215 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wer wird als "Kanzler der Deutschen Einheit" bezeichnet?
 FRAGE_EN: Who is referred to as the "Chancellor of German Unity"?
 A_DE: Gerhard Schröder
@@ -3183,7 +3183,7 @@ D_EN: Sweden
 LOESUNG: b - Dänemark / Denmark
 
 === FRAGE 228 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?
 FRAGE_EN: What is the accession of the GDR to the Federal Republic of Germany in 1990 generally called?
 A_DE: NATO-Osterweiterung
@@ -3239,7 +3239,7 @@ D_EN: The term means the union of European states into the EU.
 LOESUNG: d - Der Begriff meint den Zusammenschluss europäischer Staaten zur EU. / The term means the union of European states into the EU.
 
 === FRAGE 232 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wer wird bei der Europawahl gewählt?
 FRAGE_EN: Who is elected in the European elections?
 A_DE: die Europäische Kommission
@@ -3281,7 +3281,7 @@ D_EN: Strasbourg
 LOESUNG: d - Straßburg / Strasbourg
 
 === FRAGE 235 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
 FRAGE_EN: The then French President François Mitterrand and the then German Federal Chancellor Helmut Kohl jointly commemorate the dead of both world wars in Verdun. Which goal of the European Union becomes clear at this meeting?
 A_DE: Freundschaft zwischen England und Deutschland
@@ -3309,7 +3309,7 @@ D_EN: 27
 LOESUNG: d - 27 / 27
 
 === FRAGE 237 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: 2007 wurde das 50-jährige Jubiläum der "Römischen Verträge" gefeiert. Was war der Inhalt der Verträge?
 FRAGE_EN: In 2007, the 50th anniversary of the "Treaties of Rome" was celebrated. What was the content of the treaties?
 A_DE: Beitritt Deutschlands zur NATO
@@ -3505,7 +3505,7 @@ D_EN: are a member of a party.
 LOESUNG: b - gut ausgebildet ist. / are well educated/trained.
 
 === FRAGE 251 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wenn man in Deutschland ein Kind schlägt, …
 FRAGE_EN: If you hit a child in Germany, …
 A_DE: geht das niemanden etwas an.
@@ -3561,7 +3561,7 @@ D_EN: The spouses live their own lives separately for at least one year. After t
 LOESUNG: d - Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich. / The spouses live their own lives separately for at least one year. After that, divorce is possible.
 
 === FRAGE 255 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
 FRAGE_EN: In Germany, parents can receive help with parenting problems from the …
 A_DE: Ordnungsamt.
@@ -3603,7 +3603,7 @@ D_EN: a private university.
 LOESUNG: b - einem Abendgymnasium. / an evening high school (Abendgymnasium).
 
 === FRAGE 258 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was darf das Jugendamt in Deutschland?
 FRAGE_EN: What is the youth welfare office (Jugendamt) allowed to do in Germany?
 A_DE: Es entscheidet, welche Schule das Kind besucht.
@@ -3631,7 +3631,7 @@ D_EN: health insurance.
 LOESUNG: b - Lehrstellensuche. / the search for an apprenticeship.
 
 === FRAGE 260 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In Deutschland hat ein Kind in der Schule …
 FRAGE_EN: In Germany, a child at school has …
 A_DE: Recht auf unbegrenzte Freizeit.
@@ -3659,7 +3659,7 @@ D_EN: a private university.
 LOESUNG: b - einem Abendgymnasium. / an evening high school (Abendgymnasium).
 
 === FRAGE 262 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?
 FRAGE_EN: What does the principle of equal treatment mean in Germany?
 A_DE: Niemand darf z.B. wegen einer Behinderung benachteiligt werden.
@@ -3701,7 +3701,7 @@ D_EN: at Pentecost
 LOESUNG: a - am Rosenmontag / on Rose Monday (Rosenmontag, carnival)
 
 === FRAGE 265 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
 FRAGE_EN: Where do you first have to go in Germany if you want to get married?
 A_DE: zum Einwohnermeldeamt
@@ -3855,7 +3855,7 @@ D_EN: the support of a lawyer
 LOESUNG: d - die Unterstützung einer Anwältin/eines Anwalts / the support of a lawyer
 
 === FRAGE 276 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?
 FRAGE_EN: What should you do if you are treated badly by your contact person at a German public authority?
 A_DE: Ich kann nichts tun.
@@ -3911,7 +3911,7 @@ D_EN: the address of the nearest public order office.
 LOESUNG: c - Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen. / rules that all residents must observe.
 
 === FRAGE 280 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie …
 FRAGE_EN: If you want to challenge an incorrect tax assessment in Germany, you must …
 A_DE: nichts machen.
@@ -3967,7 +3967,7 @@ D_EN: I take the bill to the tax office.
 LOESUNG: b - Ich lege Widerspruch bei der Behörde ein. / I lodge an objection (Widerspruch) with the authority.
 
 === FRAGE 284 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
 FRAGE_EN: What you have to be able to do for work will change very quickly in the future. What can you do?
 A_DE: Es ist egal, was man lernt.
@@ -3981,7 +3981,7 @@ D_EN: Everyone must stop working earlier because everything is changing.
 LOESUNG: b - Erwachsene müssen auch nach der Ausbildung immer weiter lernen. / Adults must also keep learning after their training.
 
 === FRAGE 285 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?
 FRAGE_EN: Ms. Frost works as a permanently employed staff member in an office. What does she not have to pay from her salary?
 A_DE: Lohnsteuer
@@ -4009,7 +4009,7 @@ D_EN: the company management
 LOESUNG: a - der Betriebsrat / the works council (Betriebsrat)
 
 === FRAGE 287 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
 FRAGE_EN: You want to end your employment with a company in Germany. What must you observe?
 A_DE: die Gehaltszahlungen
@@ -4051,7 +4051,7 @@ D_EN: he has no experience in the profession.
 LOESUNG: c - er eine dunkle Haut hat. / he has dark skin.
 
 === FRAGE 290 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?
 FRAGE_EN: You bought a television in Germany. At home you unpack the television, but it doesn't work. The television is broken. What can you do?
 A_DE: eine Anzeige schreiben
@@ -4065,7 +4065,7 @@ D_EN: extend the warranty
 LOESUNG: b - den Fernseher reklamieren / make a complaint / claim about the television (reklamieren)
 
 === FRAGE 291 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …
 FRAGE_EN: Why do you have to state in your tax return in Germany whether you belong to a church or not? Because …
 A_DE: es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.
@@ -4079,7 +4079,7 @@ D_EN: the church is responsible for the tax return.
 LOESUNG: a - es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist. / there is a church tax linked to income and wage tax.
 
 === FRAGE 292 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
 FRAGE_EN: People in Germany live according to the principle of religious tolerance. What does that mean?
 A_DE: Es dürfen keine Moscheen gebaut werden.
@@ -4163,7 +4163,7 @@ D_EN: Turkey
 LOESUNG: d - Türkei / Turkey
 
 === FRAGE 298 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In der DDR lebten vor allem Migrantinnen und Migranten aus …
 FRAGE_EN: In the GDR, migrants lived mainly from …
 A_DE: Vietnam, Polen, Mosambik.
@@ -4177,7 +4177,7 @@ D_EN: North Korea, Mexico, Egypt.
 LOESUNG: a - Vietnam, Polen, Mosambik. / Vietnam, Poland, Mozambique.
 
 === FRAGE 299 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
 FRAGE_EN: Foreign workers who were recruited by the Federal Republic of Germany in the 1950s and 1960s were called …
 A_DE: Schwarzarbeiterinnen/Schwarzarbeiter.
@@ -4191,7 +4191,7 @@ D_EN: shift workers (Schichtarbeiter).
 LOESUNG: b - Gastarbeiterinnen/Gastarbeiter. / guest workers (Gastarbeiter).
 
 === FRAGE 300 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
 FRAGE_EN: From which country did the first guest workers come to the Federal Republic of Germany?
 A_DE: Italien
