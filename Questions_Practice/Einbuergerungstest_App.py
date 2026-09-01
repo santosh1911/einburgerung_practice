@@ -30,6 +30,7 @@ Run:  python3 Einbuergerungstest_App.py
 import os
 import sys
 import re
+import random
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
 
@@ -166,8 +167,12 @@ class App:
         self.idx = 0
         # practice mode: "all" | "marked" | "difficult"
         # self.active is the list of real question indices currently in scope.
+        # mode can also be "test" (30 random questions with scoring)
         self.mode = "all"
         self.active = list(range(self.n))
+        self.test_size = 30        # number of questions drawn for a test
+        # order of the practice deck: "seq" = as in the .txt file, or "random"
+        self.order = "seq"
         self.lang = "de"           # "de" or "en"
         self.selected = tk.IntVar(value=-1)   # 0-3, -1 = nothing chosen
         # remember per-question: chosen option and whether it was confirmed
@@ -235,12 +240,32 @@ class App:
             ttk.Radiobutton(mode, text=label, value=val, variable=self.mode_var,
                             command=self.change_mode,
                             style="TRadiobutton").pack(side="left", padx=(10, 0))
+        ttk.Button(mode, text="📝 Test starten (30)", command=self.start_test,
+                   style="Big.TButton").pack(side="left", padx=(20, 0))
         self.mode_count_lbl = ttk.Label(mode, text="", foreground="#555",
                                         font=self.font_base)
         self.mode_count_lbl.pack(side="right")
+        self.order_btn = ttk.Button(mode, text="Reihenfolge: der Reihe nach",
+                                    command=self.toggle_order, style="Big.TButton")
+        self.order_btn.pack(side="right", padx=(0, 12))
+
+        # test control bar (only shown while a test is running); packed above
+        # the question via _show_test_bar().
+        self.test_bar = ttk.Frame(self.root, padding=(pad, 6, pad, 0))
+        self.test_progress_lbl = ttk.Label(self.test_bar, text="",
+                                            font=self.font_bold,
+                                            foreground="#0b5cad")
+        self.test_progress_lbl.pack(side="left")
+        ttk.Button(self.test_bar, text="Test auswerten",
+                   command=self.evaluate_test,
+                   style="Big.TButton").pack(side="left", padx=(16, 0))
+        ttk.Button(self.test_bar, text="Test beenden",
+                   command=self.end_test,
+                   style="Big.TButton").pack(side="left", padx=8)
 
         # question text
         qframe = ttk.Frame(self.root, padding=(pad, pad, pad, 0))
+        self.qframe = qframe
         qframe.pack(fill="x")
         self.q_text = tk.Text(qframe, height=4, wrap="word", relief="flat",
                               font=self.font_q, background=self.root.cget("bg"),
@@ -329,6 +354,8 @@ class App:
             self.result_lbl.config(text="")
 
         self._update_flag_labels()
+        if self.mode == "test":
+            self._update_test_progress()
 
     def _update_flag_labels(self):
         q = self.cur()
@@ -349,7 +376,11 @@ class App:
 
     def _update_counter(self):
         q = self.cur()
-        if self.mode == "all":
+        if self.mode == "test":
+            self.counter_lbl.config(
+                text="Test-Frage %d / %d   (Frage %d)"
+                % (self._pos() + 1, len(self.active), q.num))
+        elif self.mode == "all":
             self.counter_lbl.config(text="Frage %d / %d" % (q.num, self.n))
         else:
             name = "gemerkt" if self.mode == "marked" else "schwierig"
@@ -364,15 +395,52 @@ class App:
     # ---- practice mode / filtering --------------------------------------
     def _compute_active(self, mode):
         if mode == "marked":
-            return [k for k, q in enumerate(self.questions) if q.marked]
-        if mode == "difficult":
-            return [k for k, q in enumerate(self.questions) if q.difficult]
-        return list(range(self.n))
+            idxs = [k for k, q in enumerate(self.questions) if q.marked]
+        elif mode == "difficult":
+            idxs = [k for k, q in enumerate(self.questions) if q.difficult]
+        else:
+            idxs = list(range(self.n))
+        if self.order == "random":
+            idxs = idxs[:]          # don't mutate anything shared
+            random.shuffle(idxs)
+        return idxs
+
+    def toggle_order(self):
+        if self.mode == "test":
+            messagebox.showinfo(
+                "Nicht im Test",
+                "Die Reihenfolge betrifft nur den Übungsmodus, "
+                "nicht den Test.")
+            return
+        self.order = "random" if self.order == "seq" else "seq"
+        self._update_order_btn()
+        cur_idx = self.idx
+        self.active = self._compute_active(self.mode)
+        # keep the current question if it's still in the deck
+        if cur_idx in self.active:
+            self.idx = cur_idx
+        elif self.active:
+            self.idx = self.active[0]
+        self.show_question()
+
+    def _update_order_btn(self):
+        if self.order == "random":
+            self.order_btn.config(text="Reihenfolge: zufällig 🔀")
+        else:
+            self.order_btn.config(text="Reihenfolge: der Reihe nach")
 
     def change_mode(self):
         new_mode = self.mode_var.get()
-        if new_mode == self.mode:
+        if new_mode == self.mode or new_mode == "":
             return
+        if self.mode == "test":
+            if not messagebox.askyesno(
+                    "Test beenden",
+                    "Es läuft ein Test. Zum Wechseln wird der Test beendet. "
+                    "Fortfahren?"):
+                self.mode_var.set("")   # keep radios cleared, stay in test
+                return
+            self._hide_test_bar()
         new_active = self._compute_active(new_mode)
         if not new_active:
             label = "gemerkten" if new_mode == "marked" else "schwierigen"
@@ -388,6 +456,86 @@ class App:
         if self.idx not in self.active:
             self.idx = self.active[0]
         self.show_question()
+
+    # ---- test mode -------------------------------------------------------
+    def start_test(self):
+        if self.mode == "test":
+            if not messagebox.askyesno(
+                    "Neuer Test",
+                    "Es läuft bereits ein Test. Einen neuen Test starten?"):
+                return
+        if self.n < self.test_size:
+            messagebox.showinfo(
+                "Zu wenige Fragen",
+                "Es sind nur %d Fragen vorhanden." % self.n)
+            return
+        picks = random.sample(range(self.n), self.test_size)
+        # fresh scoring: forget any previously stored answers for these
+        for k in picks:
+            self.state.pop(k, None)
+        self.mode = "test"
+        self.active = picks
+        self.mode_var.set("")          # clear the practice-mode radios
+        self.idx = self.active[0]
+        self.selected.set(-1)
+        self._show_test_bar()
+        self.show_question()
+
+    def _test_score(self):
+        """Return (correct, answered, total) for the current test deck."""
+        total = len(self.active)
+        answered = 0
+        correct = 0
+        for k in self.active:
+            chosen, confirmed = self.state.get(k, (-1, False))
+            if confirmed and chosen >= 0:
+                answered += 1
+                if chosen == LETTERS.index(self.questions[k].answer):
+                    correct += 1
+        return correct, answered, total
+
+    def evaluate_test(self):
+        correct, answered, total = self._test_score()
+        pct = (correct / total * 100) if total else 0
+        pass_mark = max(1, round(total * 0.5))   # 50 % of the deck (15 of 30)
+        passed = correct >= pass_mark
+        verdict = "BESTANDEN ✅" if passed else "NICHT bestanden ❌"
+        messagebox.showinfo(
+            "Testergebnis",
+            "Ergebnis: %d von %d richtig  (%.0f %%)\n"
+            "Beantwortet: %d von %d\n\n"
+            "%s   (bestanden ab %d richtigen)\n\n"
+            "Hinweis: Der offizielle Einbürgerungstest hat 33 Fragen; "
+            "zum Bestehen sind 17 richtige Antworten nötig."
+            % (correct, total, pct, answered, total, verdict, pass_mark))
+
+    def end_test(self):
+        if not messagebox.askyesno("Test beenden", "Test wirklich beenden?"):
+            return
+        self._hide_test_bar()
+        self.mode = "all"
+        self.mode_var.set("all")
+        self.active = self._compute_active("all")
+        if self.idx not in self.active:
+            self.idx = 0
+        self.show_question()
+
+    def _show_test_bar(self):
+        if not self.test_bar.winfo_ismapped():
+            self.test_bar.pack(fill="x", before=self.qframe)
+        self._update_test_progress()
+
+    def _hide_test_bar(self):
+        if self.test_bar.winfo_ismapped():
+            self.test_bar.pack_forget()
+
+    def _update_test_progress(self):
+        if self.mode != "test":
+            return
+        correct, answered, total = self._test_score()
+        self.test_progress_lbl.config(
+            text="📝 Test  ·  Frage %d / %d  ·  beantwortet %d / %d  ·  richtig %d"
+            % (self._pos() + 1, total, answered, total, correct))
 
     # ---- navigation ------------------------------------------------------
     def _pos(self):
@@ -414,6 +562,11 @@ class App:
         self.go_pos(self._pos() + delta)
 
     def jump_to(self):
+        if self.mode == "test":
+            messagebox.showinfo(
+                "Nicht im Test",
+                "Während des Tests ist die Sprungfunktion deaktiviert.")
+            return
         val = self.jump_var.get().strip()
         if not val.isdigit():
             messagebox.showinfo("Hinweis", "Bitte eine Zahl zwischen 1 und %d eingeben." % self.n)
@@ -443,6 +596,8 @@ class App:
             return
         self.state[self.idx] = (chosen, True)
         self._render_result(revealing=True)
+        if self.mode == "test":
+            self._update_test_progress()
 
     def _render_result(self, revealing=False):
         q = self.cur()

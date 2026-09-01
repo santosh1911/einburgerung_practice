@@ -663,7 +663,7 @@ D_EN: It supports athletes.
 LOESUNG: a - Er bezahlt für alle Staatsangehörigen Urlaubsreisen. / It pays for vacation trips for all citizens.
 
 === FRAGE 48 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?
 FRAGE_EN: Which body is not one of Germany's constitutional bodies?
 A_DE: der Bundesrat
@@ -1027,7 +1027,7 @@ D_EN: The Left and CDU/CSU.
 LOESUNG: a - CDU/CSU und AfD. / CDU/CSU and AfD.
 
 === FRAGE 74 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wie heißt das Parlament für ganz Deutschland?
 FRAGE_EN: What is the parliament for all of Germany called?
 A_DE: Bundesversammlung
@@ -1111,7 +1111,7 @@ D_EN: Free Democratic Party
 LOESUNG: d - Freie Demokratische Partei / Free Democratic Party
 
 === FRAGE 80 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?
 FRAGE_EN: Which court in Germany is responsible for the interpretation of the Basic Law?
 A_DE: Oberlandesgericht
@@ -1265,7 +1265,7 @@ D_EN: the federal government.
 LOESUNG: a - den Bundesrat. / the Bundesrat.
 
 === FRAGE 91 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …
 FRAGE_EN: In Germany, a change of government in a federal state can affect federal politics. Governing becomes …
 A_DE: schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.
@@ -1363,7 +1363,7 @@ D_EN: housing benefit
 LOESUNG: a - Sozialversicherung / social insurance
 
 === FRAGE 98 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
 FRAGE_EN: If members of the German Bundestag change their parliamentary group, …
 A_DE: dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.
@@ -1727,7 +1727,7 @@ D_EN: attendance check in the Bundesrat for votes
 LOESUNG: c - Mindestanteil an Wählerstimmen, um ins Parlament zu kommen / minimum share of voter votes to enter parliament
 
 === FRAGE 124 ===
-STATUS: marked=yes; difficult=yes
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Die Bundestagswahl in Deutschland ist die Wahl …
 FRAGE_EN: The federal election (Bundestagswahl) in Germany is the election …
 A_DE: der Bundeskanzlerin/des Bundeskanzlers.
@@ -1741,7 +1741,7 @@ D_EN: of the Federal President.
 LOESUNG: c - des Parlaments für Deutschland. / of the parliament for Germany.
 
 === FRAGE 125 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, …
 FRAGE_EN: In a democracy, one function of regular elections is …
 A_DE: die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben.
@@ -2091,7 +2091,7 @@ D_EN: playing football against Jews.
 LOESUNG: c - den Holocaust leugnen / denying the Holocaust
 
 === FRAGE 150 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 FRAGE_EN: A court lay judge (Gerichtsschöffin/Gerichtsschöffe) in Germany is …
 A_DE: die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.
@@ -2315,7 +2315,7 @@ D_EN: Willy Brandt
 LOESUNG: a - Konrad Adenauer / Konrad Adenauer
 
 === FRAGE 166 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Bei welchen Demonstrationen in Deutschland riefen die Menschen "Wir sind das Volk"?
 FRAGE_EN: At which demonstrations in Germany did people shout "We are the people" ("Wir sind das Volk")?
 A_DE: beim Arbeiteraufstand 1953 in der DDR
@@ -2329,7 +2329,7 @@ D_EN: at the Monday demonstrations in 1989 in the GDR
 LOESUNG: d - bei den Montagsdemonstrationen 1989 in der DDR / at the Monday demonstrations in 1989 in the GDR
 
 === FRAGE 167 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als "Alliierte Besatzungsmächte" bezeichnet?
 FRAGE_EN: Which countries were referred to as "Allied occupying powers" in Germany after the Second World War?
 A_DE: Sowjetunion, Großbritannien, Polen, Schweden
@@ -2357,7 +2357,7 @@ D_EN: Japan
 LOESUNG: d - Japan / Japan
 
 === FRAGE 169 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wann wurde die Bundesrepublik Deutschland gegründet?
 FRAGE_EN: When was the Federal Republic of Germany founded?
 A_DE: 1939
@@ -2399,7 +2399,7 @@ D_EN: is guided by supply and demand, but the state ensures social balance.
 LOESUNG: d - richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich. / is guided by supply and demand, but the state ensures social balance.
 
 === FRAGE 172 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: In welcher Besatzungszone wurde die DDR gegründet? In der …
 FRAGE_EN: In which occupation zone was the GDR founded? In the …
 A_DE: amerikanischen Besatzungszone
@@ -2441,7 +2441,7 @@ D_EN: 1956
 LOESUNG: b - 1949 / 1949
 
 === FRAGE 175 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?
 FRAGE_EN: How many occupation zones were there in Germany after the Second World War?
 A_DE: 3
@@ -2455,7 +2455,7 @@ D_EN: 6
 LOESUNG: b - 4 / 4
 
 === FRAGE 176 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?  [BILDFRAGE / IMAGE QUESTION - siehe Original-PDF / see original PDF]
 FRAGE_EN: How were the occupation zones of Germany distributed after 1945?
 A_DE: 1=Großbritannien, 2=Sowjetunion, 3=Frankreich, 4=USA
@@ -2595,7 +2595,7 @@ D_EN: of Europe against the USA
 LOESUNG: a - des Warschauer Pakts gegen den Westen / of the Warsaw Pact against the West
 
 === FRAGE 186 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?
 FRAGE_EN: In 1953 there was an uprising in the GDR which for a long time was commemorated by a public holiday in the Federal Republic of Germany. When was that?
 A_DE: 1. Mai
@@ -2609,7 +2609,7 @@ D_EN: 9 November
 LOESUNG: b - 17. Juni / 17 June
 
 === FRAGE 187 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?
 FRAGE_EN: Which German state had a black-red-gold flag with hammer, compass, and wreath of grain?
 A_DE: Preußen
@@ -2623,7 +2623,7 @@ D_EN: GDR
 LOESUNG: d - DDR / GDR
 
 === FRAGE 188 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: In welchem Jahr wurde die Mauer in Berlin gebaut?
 FRAGE_EN: In which year was the Wall built in Berlin?
 A_DE: 1953
@@ -2665,7 +2665,7 @@ D_EN: German Democratic Republic
 LOESUNG: d - Deutsche Demokratische Republik / German Democratic Republic
 
 === FRAGE 191 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wann wurde die Mauer in Berlin für alle geöffnet?
 FRAGE_EN: When was the Wall in Berlin opened for everyone?
 A_DE: 1987
@@ -2679,7 +2679,7 @@ D_EN: 1995
 LOESUNG: b - 1989 / 1989
 
 === FRAGE 192 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
 FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
 A_DE: Brandenburg
@@ -2693,7 +2693,7 @@ D_EN: Hesse
 LOESUNG: a - Brandenburg / Brandenburg
 
 === FRAGE 193 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Von 1961 bis 1989 war Berlin …
 FRAGE_EN: From 1961 to 1989, Berlin was …
 A_DE: ohne Bürgermeister.
@@ -2791,7 +2791,7 @@ D_EN: the Ministry of Public Education.
 LOESUNG: b - das Ministerium für Staatssicherheit. / the Ministry for State Security.
 
 === FRAGE 200 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?
 FRAGE_EN: Which current German federal state used to belong to the territory of the GDR?
 A_DE: Hessen
@@ -2903,7 +2903,7 @@ D_EN: the European Alliance
 LOESUNG: c - im Warschauer Pakt / the Warsaw Pact
 
 === FRAGE 208 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was war die "Stasi"?
 FRAGE_EN: What was the "Stasi"?
 A_DE: der Geheimdienst im "Dritten Reich"
@@ -3001,7 +3001,7 @@ D_EN: black-yellow-red
 LOESUNG: a - schwarz-rot-gold / black-red-gold
 
 === FRAGE 215 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wer wird als "Kanzler der Deutschen Einheit" bezeichnet?
 FRAGE_EN: Who is referred to as the "Chancellor of German Unity"?
 A_DE: Gerhard Schröder
@@ -3505,7 +3505,7 @@ D_EN: are a member of a party.
 LOESUNG: b - gut ausgebildet ist. / are well educated/trained.
 
 === FRAGE 251 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wenn man in Deutschland ein Kind schlägt, …
 FRAGE_EN: If you hit a child in Germany, …
 A_DE: geht das niemanden etwas an.
@@ -3561,7 +3561,7 @@ D_EN: The spouses live their own lives separately for at least one year. After t
 LOESUNG: d - Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich. / The spouses live their own lives separately for at least one year. After that, divorce is possible.
 
 === FRAGE 255 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
 FRAGE_EN: In Germany, parents can receive help with parenting problems from the …
 A_DE: Ordnungsamt.
@@ -3603,7 +3603,7 @@ D_EN: a private university.
 LOESUNG: b - einem Abendgymnasium. / an evening high school (Abendgymnasium).
 
 === FRAGE 258 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was darf das Jugendamt in Deutschland?
 FRAGE_EN: What is the youth welfare office (Jugendamt) allowed to do in Germany?
 A_DE: Es entscheidet, welche Schule das Kind besucht.
@@ -3701,7 +3701,7 @@ D_EN: at Pentecost
 LOESUNG: a - am Rosenmontag / on Rose Monday (Rosenmontag, carnival)
 
 === FRAGE 265 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
 FRAGE_EN: Where do you first have to go in Germany if you want to get married?
 A_DE: zum Einwohnermeldeamt
@@ -3757,7 +3757,7 @@ D_EN: She can perhaps take the theory exam in her native language. There are mor
 LOESUNG: d - Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl. / She can perhaps take the theory exam in her native language. There are more than ten languages to choose from.
 
 === FRAGE 269 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf …
 FRAGE_EN: In Germany, children from the age of three until starting school have a right to …
 A_DE: monatliches Taschengeld.
@@ -3827,7 +3827,7 @@ D_EN: to the youth welfare office (Jugendamt).
 LOESUNG: d - zum Jugendamt. / to the youth welfare office (Jugendamt).
 
 === FRAGE 274 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?
 FRAGE_EN: In Germany, you have intentionally opened a letter addressed to another person. What have you not observed?
 A_DE: das Schweigerecht
@@ -3967,7 +3967,7 @@ D_EN: I take the bill to the tax office.
 LOESUNG: b - Ich lege Widerspruch bei der Behörde ein. / I lodge an objection (Widerspruch) with the authority.
 
 === FRAGE 284 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
 FRAGE_EN: What you have to be able to do for work will change very quickly in the future. What can you do?
 A_DE: Es ist egal, was man lernt.
@@ -3981,7 +3981,7 @@ D_EN: Everyone must stop working earlier because everything is changing.
 LOESUNG: b - Erwachsene müssen auch nach der Ausbildung immer weiter lernen. / Adults must also keep learning after their training.
 
 === FRAGE 285 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?
 FRAGE_EN: Ms. Frost works as a permanently employed staff member in an office. What does she not have to pay from her salary?
 A_DE: Lohnsteuer
@@ -3995,7 +3995,7 @@ D_EN: sales tax (VAT)
 LOESUNG: d - Umsatzsteuer / sales tax (VAT)
 
 === FRAGE 286 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?
 FRAGE_EN: Which organization in a company helps employees with problems with the employer?
 A_DE: der Betriebsrat
@@ -4009,7 +4009,7 @@ D_EN: the company management
 LOESUNG: a - der Betriebsrat / the works council (Betriebsrat)
 
 === FRAGE 287 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
 FRAGE_EN: You want to end your employment with a company in Germany. What must you observe?
 A_DE: die Gehaltszahlungen
@@ -4023,7 +4023,7 @@ D_EN: the insurance obligation
 LOESUNG: c - die Kündigungsfrist / the notice period (Kündigungsfrist)
 
 === FRAGE 288 ===
-STATUS: marked=no; difficult=no
+STATUS: marked=yes; difficult=no
 FRAGE_DE: Woraus begründet sich Deutschlands besondere Verantwortung für Israel?
 FRAGE_EN: What is the basis of Germany's special responsibility for Israel?
 A_DE: aus der Mitgliedschaft in der Europäischen Union (EU)
@@ -4051,7 +4051,7 @@ D_EN: he has no experience in the profession.
 LOESUNG: c - er eine dunkle Haut hat. / he has dark skin.
 
 === FRAGE 290 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?
 FRAGE_EN: You bought a television in Germany. At home you unpack the television, but it doesn't work. The television is broken. What can you do?
 A_DE: eine Anzeige schreiben
@@ -4079,7 +4079,7 @@ D_EN: the church is responsible for the tax return.
 LOESUNG: a - es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist. / there is a church tax linked to income and wage tax.
 
 === FRAGE 292 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
 FRAGE_EN: People in Germany live according to the principle of religious tolerance. What does that mean?
 A_DE: Es dürfen keine Moscheen gebaut werden.
@@ -4163,7 +4163,7 @@ D_EN: Turkey
 LOESUNG: d - Türkei / Turkey
 
 === FRAGE 298 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: In der DDR lebten vor allem Migrantinnen und Migranten aus …
 FRAGE_EN: In the GDR, migrants lived mainly from …
 A_DE: Vietnam, Polen, Mosambik.
@@ -4177,7 +4177,7 @@ D_EN: North Korea, Mexico, Egypt.
 LOESUNG: a - Vietnam, Polen, Mosambik. / Vietnam, Poland, Mozambique.
 
 === FRAGE 299 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
 FRAGE_EN: Foreign workers who were recruited by the Federal Republic of Germany in the 1950s and 1960s were called …
 A_DE: Schwarzarbeiterinnen/Schwarzarbeiter.
@@ -4191,7 +4191,7 @@ D_EN: shift workers (Schichtarbeiter).
 LOESUNG: b - Gastarbeiterinnen/Gastarbeiter. / guest workers (Gastarbeiter).
 
 === FRAGE 300 ===
-STATUS: marked=yes; difficult=no
+STATUS: marked=no; difficult=no
 FRAGE_DE: Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
 FRAGE_EN: From which country did the first guest workers come to the Federal Republic of Germany?
 A_DE: Italien
